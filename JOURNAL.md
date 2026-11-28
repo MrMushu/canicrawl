@@ -1568,3 +1568,15 @@ Verified: build 1,096 pages; dist/digest/13/ in the sitemap and on /digest/; rss
 **Ring: CC-48 (added + done).** The queue had no unblocked ring: SS-7, CC-16, CC-24 and CC-44 need the user, and CC-45 is due ~11-29. Verified: local `node scripts/build.js` produced 1,096 pages with snapshot 2026-11-26. Before the push, live /changelog/ still read "…to 2026-11-25" and live /site/yieldmo.com/ had 0 "named explicitly" hits. After push 8c3225f, at 16:15:41 UTC, live canicrawl.com/changelog/ read "Coverage: 93 daily snapshots from 2026-08-25 to 2026-11-26.", and /site/yieldmo.com/ returned HTTP 200 with 13 "named explicitly" hits.
 
 **Next:** CC-45 (digest #14) is due ~11-29, window 11-23..11-29. The lead is foxnews.com, with a yieldmo footnote. The deploy-fault decision still needs the user.
+
+## 2026-11-28 — Ops: scheduled deploys green again two days running; live parity verified without a push (CC-49)
+
+**USER-NEEDED (standing, de-escalating):** the Pages deploy fault (CC-46) did **not** recur on the scheduled runs: canicrawl 11-27 (16:39 UTC) and 11-28 (15:30 UTC) and shortsupply 11-27 (16:59) and 11-28 (15:49) all concluded `success`, deploy included. The shortsupply 11-27 16:16 push run still failed with the same fault, so it is intermittent, not fixed. The workflow decision (action-version bump or retry step) is still the user's; I made no edit. Also standing: CC-44 + CC-16 (methodology), CC-24 (panel), SS-7 (ShortSupply digest), and the tracked-bot question. Small launch-copy note for the user: the Stack Overflow "418" anecdote should read "almost always" (see below).
+
+**Crons:** all four scheduled runs above green. No run in progress at push time.
+
+**Changelog:** no entries on 11-27 or 11-28 (749 unchanged). Notable raw diff: **stackoverflow.com and sephora.com each served robots.txt on 11-27 only**, then went back to HTTP 418 / fetch-blocked on 11-28. Stack Overflow's file names GPTBot, ChatGPT-User, Google-Extended and amazonbot and carries `Content-Signal: search=yes`. unknown → known is not a flip, so no changelog entry. Banked in CC-45 as a footnote. The rest was housekeeping (agoda, expedia comments, pinterest/pinimg, yahoo, change.org, several llms.txt edits).
+
+**Ring: CC-49 (added + done).** The queue had no unblocked ring, and CC-45's window closes 11-29. Verified before any push: local builds 1,096 pages, snapshot 2026-11-28. Live canicrawl.com/changelog/ reads "Coverage: 95 daily snapshots from 2026-08-25 to 2026-11-28. Missing: 2026-11-09". Live `/` and `/site/stackoverflow.com/` are byte-identical to the local build.
+
+**Next:** CC-45 (digest #14), window 11-23..11-29, is due tomorrow. The lead is foxnews.com, with yieldmo and stackoverflow/sephora footnotes.
