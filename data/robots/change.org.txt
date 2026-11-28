@@ -61,8 +61,8 @@ Disallow: /member/offer$
 Disallow: /member/offer?*
 Disallow: /member/subscribe$
 Disallow: /member/subscribe?*
-Disallow: /member/v2/thank_you$
-Disallow: /member/v2/thank_you?*
+Disallow: /member/thank_you$
+Disallow: /member/thank_you?*
 Disallow: /member?*
 Disallow: /nonprofit/claim/*$
 Disallow: /nonprofit/claim/*?*
@@ -222,8 +222,8 @@ Disallow: /member/offer$
 Disallow: /member/offer?*
 Disallow: /member/subscribe$
 Disallow: /member/subscribe?*
-Disallow: /member/v2/thank_you$
-Disallow: /member/v2/thank_you?*
+Disallow: /member/thank_you$
+Disallow: /member/thank_you?*
 Disallow: /member?*
 Disallow: /nonprofit/claim/*$
 Disallow: /nonprofit/claim/*?*
