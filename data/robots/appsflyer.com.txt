@@ -100,7 +100,7 @@ Disallow: /benchmarks/fr/*/
 Disallow: /pricing/v1/
 
 # BEGIN ora — managed by Agent Front. Edit in Studio, not here.
-# 0 crawler rule(s) · generated 2026-11-15T21:03:22.591Z
+# 0 crawler rule(s) · generated 2026-11-29T13:12:11.275Z
 
 Sitemap: https://appsflyer.com/sitemap.xml
 
