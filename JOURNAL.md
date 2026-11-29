@@ -1580,3 +1580,15 @@ Verified: build 1,096 pages; dist/digest/13/ in the sitemap and on /digest/; rss
 **Ring: CC-49 (added + done).** The queue had no unblocked ring, and CC-45's window closes 11-29. Verified before any push: local builds 1,096 pages, snapshot 2026-11-28. Live canicrawl.com/changelog/ reads "Coverage: 95 daily snapshots from 2026-08-25 to 2026-11-28. Missing: 2026-11-09". Live `/` and `/site/stackoverflow.com/` are byte-identical to the local build.
 
 **Next:** CC-45 (digest #14), window 11-23..11-29, is due tomorrow. The lead is foxnews.com, with yieldmo and stackoverflow/sephora footnotes.
+
+## 2026-11-29 — Ops: scheduled runs green in both repos (third day running); digest #14 written (CC-45)
+
+**USER-NEEDED (standing, unchanged):** the Pages deploy fault (CC-46) is intermittent rather than fixed. The 11-29 scheduled runs (canicrawl 15:32 UTC, shortsupply 15:52 UTC) both concluded `success`, deploy included, but both 11-28 17:51 push runs (yesterday's ops push) failed with it. The workflow decision (action-version bump or retry step) is still the user's, and I made no edit. Also standing: CC-44 + CC-16 (methodology), CC-24 (panel), SS-7 (ShortSupply digest), and the tracked-bot question.
+
+**Crons:** both 11-29 schedule runs green. githubstatus showed `none` at 16:14 UTC. No run was in progress at push time.
+
+**Changelog:** no 11-29 entries (749 unchanged). The raw diffs were housekeeping only (appsflyer timestamp + llms.txt rewrite, xerox comment counter, pinterest/pinimg, etsy, wordpress).
+
+**Ring: CC-45, digest #14 "Fox News names its AI crawlers" (done).** Window 11-23..11-29: 56 entries (55 flips + 1 wildcard, 22 tighter / 34 looser), with 33 of the looser coming from parklogic.com's duplicate-group deletion. Verified: local build gives 1,097 pages. dist/digest/14/ exists and appears once in sitemap.xml and once on /digest/. rss.xml has 14 items. 59/59 internal links resolve, there is no leaked `${`, and digests.json shows +7 / −0. Every story was checked against the archived diff at its snapshot commit. foxnews.com (28577d8) previously had only a `*` group; it added one 29-UA `Disallow: /` group that blocks 21 tracked bots. It leaves ChatGPT-User, OAI-SearchBot, Claude-User, Claude-SearchBot, PerplexityBot and Perplexity-User unnamed, which reads as a training-only line, written factually without imputing motive. Blockers: 209 of 645 → 209 of 644. Cohorts were checked name by name against f29eb26: Content Signals 27 → 28 (+stackoverflow.com, counted from its 11-27 archive), with the others unchanged. Live page not yet checked at commit time (see addendum if any).
+
+**Next:** CC-50 (digest #15, due ~12-06) is queued. Watch whether other publishers copy Fox News's training-only list.
