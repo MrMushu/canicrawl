@@ -1594,3 +1594,15 @@ Verified: build 1,096 pages; dist/digest/13/ in the sitemap and on /digest/; rss
 **Next:** CC-50 (digest #15, due ~12-06) is queued. Watch whether other publishers copy Fox News's training-only list.
 
 **Addendum (post-push, same session):** live canicrawl.com/digest/14/ returned HTTP 200 with the title "Fox News names its AI crawlers" at 16:18:28 UTC. Live /digest/rss.xml has 14 items. The push-triggered deploy succeeded this time.
+
+## 2026-11-30 — Ops: 11-29 runs all green in both repos; 11-30 crons not yet run; CC-51 live parity + drift dry run
+
+**USER-NEEDED (standing, unchanged):** CC-46 Pages deploy fault is intermittent rather than fixed (last failure: shortsupply 11-28 17:51 push run). The workflow decision is still the user's, and I made no edit. Also standing: CC-44 + CC-16 (methodology), CC-24 (panel), SS-7 (ShortSupply digest), and the tracked-bot question.
+
+**Crons:** canicrawl 11-29 schedule (15:32 UTC) and both 11-29 push runs were `success`. No 11-30 schedule run existed at 16:14 UTC; that is late but consistent with the past week's ~9 h lag, so it is not yet a failure. githubstatus indicator `none`. `git pull` was already up to date, so there was no 11-30 snapshot.
+
+**Changelog:** there were no new entries to skim (749 unchanged since 11-28).
+
+**Ring: CC-51 (done, no code change).** Verified: local build gives 1,097 pages, snapshot 2026-11-29. Live `/`, `/changelog/` and `/digest/14/` each returned HTTP 200 and are byte-identical to the local dist/. The read-only `node scripts/rebuild-changelog.js` gave 749 → 747, dropping only the 2 known paloaltonetworks.com entries (CC-40), so there is no new drift.
+
+**Next:** CC-50 (digest #15, window 11-30..12-06, due ~12-06). The next session should confirm that the 11-30 schedule runs landed (if neither run exists by the next session, apply the "No scheduled run created" playbook).
