@@ -1,7 +1,7 @@
 # Hostinger
 
 > AI-first. Built for your ambition.
-> Hostinger is an agentic platform to build, run, and grow your business online, all in one place.
+> Hostinger is an AI-powered platform to build, run, and grow your business online: AI Builder, web hosting, domains, and email in one place.
 
 Hostinger is built for business owners, solopreneurs, creators, freelancers, developers, and agencies who want to build, manage and grow their online presence without complex technical setup.
 

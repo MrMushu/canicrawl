@@ -1,0 +1,124 @@
+# Substack
+
+> Substack is a media platform where writers, podcasters, video creators, and media companies build independent businesses around their work. Publish, grow an audience, connect with subscribers, and get paid directly—all in one place.
+
+Substack combines publishing tools with a network that helps people discover your work through recommendations, Notes, collaborations, and the Substack app. You own your content and subscriber list, choose what to publish, and decide which work is free or paid.
+
+Substack is free to start, with no monthly platform subscription fee. When you enable paid subscriptions, you keep 90% of subscription revenue, minus payment-processing fees.
+
+## When to use Substack
+
+- Start a publication and deliver writing to subscribers by email, on the web, and in the Substack app. [Get started](https://substack.com/get-started.md)
+- Host a podcast, distribute episodes to listening apps, and build a community with a companion newsletter and paid subscriptions. [Podcasting](https://substack.com/podcasts.md)
+- Publish videos, offer paid exclusives, and connect with subscribers through live video. [Video](https://substack.com/video.md)
+- Grow an audience through recommendations, Notes, referrals, collaborations, and discovery in the Substack network. [Growth tools](https://substack.com/growthfeatures.md)
+- Build direct relationships with subscribers through comments, Chat, and community discussions. [Features](https://substack.com/features.md)
+- Earn directly from your audience with paid subscriptions, choosing which work to make free and which to reserve for paying subscribers. [Going paid](https://substack.com/going-paid.md)
+- Run a media business with multiple contributors, newsletters, podcasts, and subscriber communities. [Media founders](https://substack.com/startups.md)
+- Bring an existing publication, subscriber list, or podcast to Substack. [Switch to Substack](https://substack.com/switch.md)
+- Read, watch, and listen to creators, discover new voices, and participate in their communities. [Substack app](https://substack.com/app.md)
+
+## How agents should use this site
+
+- Use the grouped directory below to find the relevant product, use-case, guide, or comparison page.
+- Read the linked Markdown page for detailed capabilities, requirements, pricing, and qualifications.
+- When explaining subscription economics, distinguish Substack’s platform fee from payment-processing fees. [Paid subscriptions](https://substack.com/going-paid.md)
+- When comparing platforms, preserve the conditions and limitations in the comparison rather than relying on a headline alone.
+- For setup instructions and troubleshooting, consult the [Substack Help Center](https://support.substack.com/).
+
+## How to read this site as a machine
+
+The marketing pages in the directory below have plain Markdown versions.
+Append `.md` to an indexed page’s URL. For example:
+`https://substack.com/podcasts` → `https://substack.com/podcasts.md`.
+
+These Markdown versions preserve substantive page content while removing
+navigation, forms, decorative elements, and JavaScript. They are generated
+from the corresponding marketing pages and updated with changes to those pages.
+
+Use this file to select individual pages to read. For the complete collection
+in one document, use [llms-full.txt](https://substack.com/llms-full.txt).
+
+This directory covers Substack’s own marketing pages. It is not an index of
+individual creators’ publications, posts, or subscriber-only content.
+
+## Overview
+
+- [About Substack](https://substack.com/about.md): Learn how Substack supports paid publishing with its revenue model, audience network, multimedia and community tools, legal support, and examples of creators and publications.
+- [Substack features](https://substack.com/features.md): Explore Substack’s publishing, newsletter, podcast, video, discovery, payment, customization, and migration features, plus pricing, data ownership, mobile apps, and creator-support FAQs.
+
+## Getting started
+
+- [Distribute your podcast on Substack](https://substack.com/distribute-podcasts-to-substack.md): Learn how to distribute an existing podcast on Substack without changing hosts, RSS feeds, or ads, including setup, automatic syncing, archive imports, and subscriber community features.
+- [How to start a Substack](https://substack.com/get-started.md): Learn the basics of starting a Substack, preparing your publication, announcing its launch, and exploring tools for audience growth and paid subscriptions.
+- [Move from Ghost to Substack](https://substack.com/ghost.md): Learn about moving from Ghost to Substack, including importing content and payments, pricing, audience growth, subscriber ownership, and support for posts, podcasts, video, and community.
+- [Paid subscriptions](https://substack.com/going-paid.md): Learn how Substack paid subscriptions work, what creators keep after fees, how subscriptions compare with advertising, and examples of creator earnings and audience growth.
+- [Guide to going paid](https://substack.com/going-paid-guide.md): Learn how to plan, launch, and grow a paid Substack publication, including goal-setting, publication strategy, design, free audience growth, and subscriber conversion benchmarks.
+- [Switch to Substack](https://substack.com/switch.md): Learn which platforms Substack supports for imports, how switching works, its ownership and paid-publishing benefits, and examples of writers who moved their publications.
+
+## Publishing and growth
+
+- [Substack app](https://substack.com/app.md): Discover the Substack app for iOS and Android, with video, podcasts, writing, discussions, subscription posts, and chats hosted by writers and creators.
+- [Grow your audience](https://substack.com/growthfeatures.md): Learn how Substack supports audience growth through recommendations, creator collaborations, referrals, Boost, app discovery, and SEO, with platform statistics and creator testimonials.
+- [Podcasting](https://substack.com/podcasts.md): Learn about Substack's podcast hosting, subscription fees, audience ownership, recording and distribution tools, migration options, and comparisons with other podcast platforms.
+- [Video creators on Substack](https://substack.com/tiktok.md): Learn how Substack presents its offering for TikTok and video creators, including subscriptions, live video, chat, discovery, and examples of creators on the platform.
+- [Video](https://substack.com/video.md): Learn about Substack’s video creator tools, featured shows, podcast distribution, subscription fees, viewing options, and audience growth, with links to setup guides and support.
+
+## Who Substack is for
+
+- [Authors](https://substack.com/book.md): Learn how authors and publishers can use Substack to connect with readers and promote books, with ownership details, author testimonials, setup steps, and book-marketing resources.
+- [Comic book creators](https://substack.com/comic-book-creators.md): Learn how comic book creators use Substack to distribute comics, retain content and adaptation rights, and earn subscription revenue, with examples of featured creators.
+- [Food writers](https://substack.com/food-writers.md): Learn how Substack supports food writers with publishing tools, reader communities, and paid subscriptions, with examples of food newsletters and links to creator growth stories.
+- [Bloggers](https://substack.com/for-bloggers.md): Learn how Substack supports blogging through web and email publishing, paid subscriptions, and content imports, with examples of established bloggers and resources for growing a publication.
+- [Finance writers](https://substack.com/investing-and-business.md): Learn how Substack supports finance writers with subscription publishing, audience growth, content ownership, creator examples, and a comparison with Seeking Alpha and blogs.
+- [Local news](https://substack.com/local-news.md): Learn how Substack supports local news publishers through free publishing, paid subscriptions, editorial independence, and community features, with examples of local publications and its 10% revenue fee.
+- [Media founders](https://substack.com/startups.md): Learn how Substack supports media founders with publishing tools, subscriptions, audience growth, ownership, migration assistance, and examples of established media businesses.
+
+## Podcasting guides
+
+- [How to Start a Podcast: A Step-by-Step Guide](https://substack.com/how-to-start-a-podcast.md): Learn the nine steps to launch a podcast, from choosing a topic and equipment to recording, hosting, distribution, audience growth, and monetization, with Substack features, costs, and FAQs.
+- [How to get your podcast on Apple Podcasts](https://substack.com/how-to-start-a-podcast/apple-podcasts.md): Learn how to submit a Substack podcast to Apple Podcasts, meet feed and artwork requirements, manage updates, troubleshoot delays, and give paid subscribers access through private RSS feeds.
+- [How much does it cost to start a podcast?](https://substack.com/how-to-start-a-podcast/cost.md): Compare free, basic, and full-studio podcast budgets, equipment and hosting prices, music licensing, guest and video costs, and Substack’s paid-subscription fees.
+- [Podcast cover art: examples, sizes, and templates](https://substack.com/how-to-start-a-podcast/cover-art.md): Learn podcast cover art sizes, formats, design principles, free template options, image-rights checks, and how to upload and verify show and episode artwork on Substack.
+- [How to edit a podcast with free software](https://substack.com/how-to-start-a-podcast/editing.md): Learn to edit a podcast for free with Audacity or GarageBand, including cutting mistakes, reducing noise, balancing voices, exporting audio, and publishing with transcripts on Substack.
+- [Podcast equipment for beginners: what you need](https://substack.com/how-to-start-a-podcast/equipment.md): Learn what equipment beginners need for a podcast, including free phone setups, USB versus XLR microphones, solo and two-person budgets, accessories, and recording on Substack.
+- [How to start a podcast for free](https://substack.com/how-to-start-a-podcast/for-free.md): Learn how to launch a podcast for free using existing equipment, compare recording and editing tools, publish on Substack and podcast apps, and understand free-plan limits and optional costs.
+- [How to grow a podcast audience](https://substack.com/how-to-start-a-podcast/grow-audience.md): Learn how to grow a podcast through subscriptions, clips, creator collaborations, Recommendations, search, and community, and track results with Substack’s analytics.
+- [How to make money podcasting](https://substack.com/how-to-start-a-podcast/make-money.md): Learn how podcasts earn through subscriptions, sponsorships, ads, and products, with Substack setup steps, fees, income examples, listening options, and monetization FAQs.
+- [How to move your podcast to Substack](https://substack.com/how-to-start-a-podcast/move-your-podcast.md): Learn how to move a podcast to Substack, redirect RSS feeds, preserve listeners, transfer email and paid subscribers, and keep an existing host if preferred.
+- [How to start a paid podcast](https://substack.com/how-to-start-a-podcast/paid-podcast.md): Learn how to start a paid podcast on Substack, choose subscription benefits, set prices, publish previews, deliver episodes to listening apps, and convert free listeners into paying subscribers.
+- [Podcast ideas and topics for your first show](https://substack.com/how-to-start-a-podcast/podcast-ideas.md): Explore podcast ideas across 11 interests, examples of existing shows, ways to validate a niche, and advice for planning your first five episodes and building a sustainable premise.
+- [Podcast name ideas: how to name your show](https://substack.com/how-to-start-a-podcast/podcast-names.md): Learn how to brainstorm podcast names, compare naming styles, check availability and trademarks, test readability and recall, and finalize or change your show’s name.
+- [Podcast script templates and examples](https://substack.com/how-to-start-a-podcast/podcast-script.md): Learn how to script solo, interview, and co-host podcasts with reusable templates, intro and outro examples, episode structure, timing guidance, and tips for turning scripts into recording outlines.
+- [How to record a podcast: a beginner's guide](https://substack.com/how-to-start-a-podcast/recording.md): Learn how to record a first podcast, choose a setup, prepare your room and microphone, test audio, and record solo or remote interviews with Substack’s free Recording Studio.
+- [What is a podcast RSS feed? How to create and use one](https://substack.com/how-to-start-a-podcast/rss-feed.md): Learn what podcast RSS feeds contain, how to create and distribute one on Substack, how private feeds work, and how to troubleshoot updates or move an existing show.
+- [How to get your podcast on Spotify](https://substack.com/how-to-start-a-podcast/spotify.md): Learn how to connect a Substack podcast to Spotify, manage existing listings, offer paid episodes, upload video, and track listeners, including fees and distribution limitations.
+- [How to start a video podcast](https://substack.com/how-to-start-a-podcast/video-podcast.md): Learn how to plan, equip, record, edit, and distribute a video podcast with Substack, including guest limits, equipment costs, YouTube and Spotify publishing, and monetization options.
+
+## Comparisons
+
+- [Best free podcast hosting](https://substack.com/best-free-podcast-hosting.md): Compare eight free podcast hosts by publishing limits, video, distribution, analytics, audience tools, and revenue fees, with guidance on choosing a host, launching a show, and switching platforms.
+- [Best podcast hosting](https://substack.com/best-podcast-hosting.md): Compare 16 podcast hosting platforms by pricing, free-plan limits, video distribution, analytics, monetization, audience ownership, and community features, with Substack's recommendations and FAQs.
+- [Substack vs. Acast](https://substack.com/substack-vs-acast.md): Compare Substack and Acast for podcast hosting, subscription fees, ads, audience ownership, video, community tools, and migration, including plan limits and FAQs.
+- [Substack vs. beehiiv](https://substack.com/substack-vs-beehiiv.md): Substack’s comparison with beehiiv covers pricing, newsletter tools, podcast hosting limits, audience growth, community features, subscriber ownership, migration, and advertising options.
+- [Substack vs. Buzzsprout](https://substack.com/substack-vs-buzzsprout.md): Compare Substack and Buzzsprout for podcast hosting, pricing, subscription fees, audience ownership, community tools, video distribution, and the steps to move a show to Substack.
+- [Substack vs. Captivate.fm](https://substack.com/substack-vs-captivate.md): Compare Substack and Captivate.fm podcast hosting costs, membership fees, video distribution, audience ownership, community tools, and steps for moving a show to Substack.
+- [Substack vs. Libsyn](https://substack.com/substack-vs-libsyn.md): Compare Substack and Libsyn for podcast hosting, pricing, subscriptions, audience ownership, video, community tools, and distribution, with migration steps and answers to common questions.
+- [Substack vs. Patreon](https://substack.com/substack-vs-patreon.md): Substack’s comparison with Patreon covers podcast hosting, publishing, audience growth, community tools, pricing, subscriber ownership, migration limitations, and common creator questions.
+- [Substack vs. Podbean](https://substack.com/substack-vs-podbean.md): Compare Substack and Podbean’s podcast hosting, subscription fees, audience ownership, community tools, video features, and free-plan limits, plus steps for moving a show to Substack.
+- [Substack vs. Riverside](https://substack.com/substack-vs-riverside.md): Compare Substack and Riverside for podcast hosting, pricing, listener payments, recording, analytics, distribution, and community, with feature tables, migration steps, and FAQs.
+- [Substack vs. RSS.com](https://substack.com/substack-vs-rss-com.md): Compare Substack and RSS.com for podcast hosting, pricing, subscriptions, video, audience ownership, and community tools, with feature tables, FAQs, and migration steps.
+- [Substack vs. Spotify for Creators](https://substack.com/substack-vs-spotify.md): Compare Substack and Spotify for Creators on podcast hosting, fees, audience ownership, video distribution, community tools, and migration, including limits on transferring paid members.
+- [Substack vs. Spreaker](https://substack.com/substack-vs-spreaker.md): Compare Substack and Spreaker for podcast hosting, including fees, supporter payments, advertising, video, community tools, audience ownership, and steps for moving a show.
+- [Substack vs. Supercast](https://substack.com/substack-vs-supercast.md): Compare Substack and Supercast for podcast hosting, subscription fees, discovery, community, distribution, and audience ownership, with migration steps and FAQs.
+- [Substack vs. Supporting Cast](https://substack.com/substack-vs-supporting-cast.md): Compare Substack and Supporting Cast for podcast pricing, hosting, discovery, audience ownership, and distribution, with feature tables, migration steps, and FAQs.
+- [Substack vs. Transistor.fm](https://substack.com/substack-vs-transistor.md): Compare Substack and Transistor.fm for podcast hosting, pricing, paid subscriptions, community tools, distribution, analytics, and the steps for moving a show to Substack.
+- [Substack vs. YouTube](https://substack.com/substack-vs-youtube.md): Compare Substack and YouTube for podcasting, including subscription fees, audience ownership, hosting, distribution, community tools, and how to use both platforms together.
+
+## Resources
+
+- [Brand assets](https://substack.com/brand.md): Find Substack logo and wordmark downloads, brand usage rules, media attribution requirements, press contact information, and legal restrictions on using its trademarks.
+- [Community and programs](https://substack.com/community-and-programs.md): Learn about Substack’s writer community, peer programs, publishing resources, technical and billing assistance, and legal support through Substack Defender.
+- [Substack Defender](https://substack.com/defender.md): Learn how Substack Defender supports publishers facing legal threats, including eligibility, covered countries, case approval, legal-fee limits, and publisher experiences.
+- [Resource center](https://substack.com/resources.md): Find Substack guides and creator advice on publishing, growing an audience, paid subscriptions, podcasting, fostering community, and managing a media business.
+- [Brand partnerships](https://substack.com/sponsorships.md): Learn about Substack’s brand partnership initiative, audience reach, sponsorship formats, and partner perspectives on supporting creators alongside subscription revenue.

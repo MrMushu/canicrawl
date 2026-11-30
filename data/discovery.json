@@ -1,7 +1,7 @@
 {
- "date": "2026-11-29",
- "filesScanned": 619,
- "distinctTokens": 2854,
+ "date": "2026-11-30",
+ "filesScanned": 624,
+ "distinctTokens": 2855,
  "aiCandidates": [
   {
    "token": "Ai2Bot-Dolma",
@@ -35,7 +35,7 @@
   },
   {
    "token": "FirecrawlAgent",
-   "sites": 31,
+   "sites": 33,
    "sample": [
     "allrecipes.com",
     "bbc.co.uk",
@@ -114,32 +114,32 @@
    "aiHint": true
   },
   {
+   "token": "MistralAI-Training",
+   "sites": 12,
+   "sample": [
+    "airbnb.com",
+    "dailymail.co.uk",
+    "dailymail.com"
+   ],
+   "aiHint": true
+  },
+  {
+   "token": "MistralBot",
+   "sites": 12,
+   "sample": [
+    "corriere.it",
+    "dailymail.co.uk",
+    "dailymail.com"
+   ],
+   "aiHint": true
+  },
+  {
    "token": "Grok",
    "sites": 11,
    "sample": [
     "dailymail.co.uk",
     "dailymail.com",
     "google.co.uk"
-   ],
-   "aiHint": true
-  },
-  {
-   "token": "MistralAI-Training",
-   "sites": 10,
-   "sample": [
-    "airbnb.com",
-    "gamespot.com",
-    "google.co.uk"
-   ],
-   "aiHint": true
-  },
-  {
-   "token": "MistralBot",
-   "sites": 10,
-   "sample": [
-    "corriere.it",
-    "google.co.uk",
-    "google.com.br"
    ],
    "aiHint": true
   },
@@ -190,6 +190,16 @@
     "allrecipes.com",
     "bild.de",
     "investopedia.com"
+   ],
+   "aiHint": true
+  },
+  {
+   "token": "CohereBot",
+   "sites": 6,
+   "sample": [
+    "dailymail.co.uk",
+    "dailymail.com",
+    "ign.com"
    ],
    "aiHint": true
   },
@@ -254,16 +264,6 @@
    "aiHint": true
   },
   {
-   "token": "CohereBot",
-   "sites": 4,
-   "sample": [
-    "ign.com",
-    "lefigaro.fr",
-    "lemonde.fr"
-   ],
-   "aiHint": true
-  },
-  {
    "token": "Cloudflare-AI-Search",
    "sites": 4,
    "sample": [
@@ -317,7 +317,7 @@
  "topUntrackedAny": [
   {
    "token": "FacebookBot",
-   "sites": 84,
+   "sites": 85,
    "sample": [
     "allrecipes.com",
     "aol.com",
@@ -357,7 +357,7 @@
   },
   {
    "token": "Google-CloudVertexBot",
-   "sites": 61,
+   "sites": 62,
    "sample": [
     "allrecipes.com",
     "amazon.ca",
@@ -367,7 +367,7 @@
   },
   {
    "token": "FriendlyCrawler",
-   "sites": 55,
+   "sites": 56,
    "sample": [
     "allrecipes.com",
     "amazon.ca",
@@ -447,7 +447,7 @@
   },
   {
    "token": "ShapBot",
-   "sites": 40,
+   "sites": 42,
    "sample": [
     "allrecipes.com",
     "amazon.ca",
@@ -536,6 +536,16 @@
    "aiHint": false
   },
   {
+   "token": "FirecrawlAgent",
+   "sites": 33,
+   "sample": [
+    "allrecipes.com",
+    "bbc.co.uk",
+    "bbc.com"
+   ],
+   "aiHint": true
+  },
+  {
    "token": "ChatGLM-Spider",
    "sites": 33,
    "sample": [
@@ -544,16 +554,6 @@
     "amazon.co.uk"
    ],
    "aiHint": false
-  },
-  {
-   "token": "FirecrawlAgent",
-   "sites": 31,
-   "sample": [
-    "allrecipes.com",
-    "bbc.co.uk",
-    "bbc.com"
-   ],
-   "aiHint": true
   },
   {
    "token": "QualifiedBot",
@@ -606,12 +606,32 @@
    "aiHint": false
   },
   {
+   "token": "TavilyBot",
+   "sites": 26,
+   "sample": [
+    "academia.edu",
+    "amazon.ca",
+    "amazon.co.jp"
+   ],
+   "aiHint": false
+  },
+  {
    "token": "ExaSearchBot",
    "sites": 26,
    "sample": [
     "allrecipes.com",
     "bild.de",
     "bonappetit.com"
+   ],
+   "aiHint": false
+  },
+  {
+   "token": "LinkUpBot",
+   "sites": 26,
+   "sample": [
+    "allrecipes.com",
+    "amazon.ca",
+    "amazon.co.jp"
    ],
    "aiHint": false
   },
@@ -652,26 +672,6 @@
     "amazon.ca",
     "amazon.co.jp",
     "amazon.co.uk"
-   ],
-   "aiHint": false
-  },
-  {
-   "token": "TavilyBot",
-   "sites": 24,
-   "sample": [
-    "academia.edu",
-    "amazon.ca",
-    "amazon.co.jp"
-   ],
-   "aiHint": false
-  },
-  {
-   "token": "LinkUpBot",
-   "sites": 24,
-   "sample": [
-    "allrecipes.com",
-    "amazon.ca",
-    "amazon.co.jp"
    ],
    "aiHint": false
   },

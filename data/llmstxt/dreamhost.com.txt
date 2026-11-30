@@ -151,7 +151,7 @@ VPS hosting includes full root/sudo access and one-click deployment for popular 
 ### Platform Capabilities by Hosting Type
 - **Shared Hosting**: No root/sudo, no Docker, no Node.js, no PostgreSQL, memory-intensive apps restricted
 - **Managed VPS**: No root/sudo, persistent processes allowed, Node.js supported, custom Apache/Nginx config
-- **VPS**: Full root/sudo access, any Linux software installable, choice of Ubuntu 24.04, Debian 13, or AlmaLinux 9
+- **VPS**: Full root/sudo access, any Linux software installable, choice of Ubuntu 24.04, Debian 13, AlmaLinux 9, or Rocky Linux 10 or 9
 - **Dedicated with Admin**: Full root/sudo access, Docker/Kubernetes installable, all databases supported
 - **WordPress Multisite**: Subdomain setup requires VPS/Dedicated (wildcard DNS needed), subdirectory setup works on Shared
 
@@ -164,7 +164,7 @@ VPS hosting includes full root/sudo access and one-click deployment for popular 
 ## Technical Specifications
 
 ### Infrastructure
-- **Operating System**: Ubuntu LTS on managed hosting; Ubuntu 24.04, Debian 13, or AlmaLinux 9 on VPS
+- **Operating System**: Ubuntu LTS on managed hosting; Ubuntu 24.04, Debian 13, AlmaLinux 9, or Rocky Linux 10 or 9 on VPS
 - **Data Centers**: Ashburn, Virginia; Hillsboro, Oregon; Amsterdam, Netherlands; Singapore
 - **Web Servers**: Apache (shared hosting/DreamPress), Nginx (Managed VPS/Dedicated), your choice on VPS
 - **Bandwidth**: Unmetered on VPS with $0 overage charges
