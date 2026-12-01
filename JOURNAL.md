@@ -1618,3 +1618,5 @@ Verified: build 1,096 pages; dist/digest/13/ in the sitemap and on /digest/; rss
 **Ring: CC-52 (deploy-fault follow-through, no code change).** Verified before the push: the local build gives 1,097 pages on snapshot 2026-11-30, while live canicrawl.com/ was still on 11-29. The push below should redeploy it; I check live in the addendum.
 
 **Next:** CC-50 (digest #15, due ~12-06).
+
+**Addendum (same session):** strike 1 was this session's ops push at 16:15 UTC. Both repos' push runs failed at "Deploy to GitHub Pages" again, and after 10 min of polling neither live site had changed. Strike 2 was an empty-commit push to both repos at 16:26 UTC. At 16:27:07 UTC live canicrawl.com/ carried 2026-11-30, and live shortsupply /changelog/ read "… to 2026-11-30". The canicrawl 16:26 push run concluded `success`. The runs API still listed the shortsupply 16:15 failure as its latest run (the retry run wasn't listed yet), but the live page is verified current. The fault has now hit 5 of the last 6 runs on 11-30/12-01, so the USER-NEEDED item above stands with more weight. CC-52 done.
