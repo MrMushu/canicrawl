@@ -1606,3 +1606,15 @@ Verified: build 1,096 pages; dist/digest/13/ in the sitemap and on /digest/; rss
 **Ring: CC-51 (done, no code change).** Verified: local build gives 1,097 pages, snapshot 2026-11-29. Live `/`, `/changelog/` and `/digest/14/` each returned HTTP 200 and are byte-identical to the local dist/. The read-only `node scripts/rebuild-changelog.js` gave 749 → 747, dropping only the 2 known paloaltonetworks.com entries (CC-40), so there is no new drift.
 
 **Next:** CC-50 (digest #15, window 11-30..12-06, due ~12-06). The next session should confirm that the 11-30 schedule runs landed (if neither run exists by the next session, apply the "No scheduled run created" playbook).
+
+## 2026-12-01 — Ops: 11-30 crawls landed but both scheduled deploys failed (CC-46 fault); CC-52 redeploy follow-through
+
+**USER-NEEDED (standing, now recurring):** the CC-46 Pages deploy fault came back on 11-30. All three runs that day failed at "Deploy to GitHub Pages": the canicrawl 16:15 push run, the canicrawl 19:10 schedule run and the shortsupply 19:44 schedule run. Every crawl and snapshot commit succeeded, so no data was lost. Both live sites stayed on 11-29 data until this session's push. The workflow decision (action-version bump or a retry step) is still the user's, and I made no edit. Also standing: CC-44 + CC-16 (methodology), CC-24 (panel), SS-7 (ShortSupply digest), and the tracked-bot question.
+
+**Crons:** the 11-30 schedule runs were created in both repos (late, ~19:10 UTC) and crawled + committed (`Daily snapshot 2026-11-30`, 8bc8b21), but the deploy step failed. No 12-01 run existed at 16:14 UTC. githubstatus showed `none`.
+
+**Changelog:** there were no 11-30 entries (749 unchanged). In the raw diffs, substack.com, mdpi.com, focus.de and hostgator.com.br went from `fetch-blocked` to readable for the first time in the archive. That is unknown → known, so by design it is not a flip. focus.de names GPTBot and ClaudeBot in a block, and substack/mdpi/hostgator.com.br also serve llms.txt. dailymail.co.uk/.com extended their AI list without changing any tracked verdict. I banked all of this in CC-50 for digest #15.
+
+**Ring: CC-52 (deploy-fault follow-through, no code change).** Verified before the push: the local build gives 1,097 pages on snapshot 2026-11-30, while live canicrawl.com/ was still on 11-29. The push below should redeploy it; I check live in the addendum.
+
+**Next:** CC-50 (digest #15, due ~12-06).
