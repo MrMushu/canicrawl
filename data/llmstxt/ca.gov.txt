@@ -281,9 +281,9 @@ Department files include service summaries and featured FAQs; service files incl
 - [Child support self-service website](https://www.ca.gov/departments/211/services/1203/index.md): Department of Child Support Services
 - [Child support payments](https://www.ca.gov/departments/211/services/1214/index.md): Department of Child Support Services
 - [File a discrimination complaint](https://www.ca.gov/departments/215/services/27/index.md): Civil Rights Department
+- [Community conflict mediation services](https://www.ca.gov/departments/215/services/1316/index.md): Civil Rights Department
 - [Sexual Harassment Prevention Training](https://www.ca.gov/departments/215/services/1201/index.md): Civil Rights Department
 - [Pay data reporting](https://www.ca.gov/departments/215/services/1315/index.md): Civil Rights Department
-- [Community conflict mediation services](https://www.ca.gov/departments/215/services/1316/index.md): Civil Rights Department
 - [Coastal enhancement](https://www.ca.gov/departments/265/services/1234/index.md): State Coastal Conservancy
 - [Find CCC undocumented student resources](https://www.ca.gov/departments/167/services/1119/index.md): California Community Colleges
 - [Get home energy bill assistance](https://www.ca.gov/departments/199/services/1293/index.md): Department of Community Services and Development

@@ -1,5 +1,5 @@
 
-# Production version 2025-12-08
+# Production version 2026-11-25
 User-agent: GPTBot
 Disallow: /
 
@@ -34,5 +34,7 @@ Allow: /app-ads.txt
 
 User-agent: AmazonAdBot
 Crawl-Delay: 60
+
+License: https://www.dictionary.com/rsl.xml
 
 Sitemap: https://www.dictionary.com/sitemap_index.xml

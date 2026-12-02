@@ -21,7 +21,6 @@
 
 ## Investing — Stocks & ETFs
 - [Start Trading & Investing with Robinhood App (First Stock is on us)](https://robinhood.com/us/en/invest): Robinhood offers commission-free investing &  tools to help shape your financial future. Sign up today to start building your portfolio. Terms and fees apply.
-- [IPO Access. Buy shares at the IPO price | Robinhood](https://robinhood.com/us/en/ipo-access): No commission fees. No account minimums. Other fees may apply.
 - [Built For The Future of Trading | Robinhood](https://robinhood.com/us/en/about/trading): Robinhood’s intuitive design makes trading seamless. Spot opportunities and take control of your trades with tools like screeners, simulated returns, and strategy-builder. Sign up today. Terms and fees may apply.
 
 - [Robinhood Strategies | This Is More Than a "Robo Advisor"](https://robinhood.com/us/en/strategies): Define your financial goals and get a tailored, expert-managed portfolio. Follow current market trends, always know why your money moves, and invest with confidence.                                                                                                                           
@@ -41,14 +40,9 @@
 - [Robinhood Chain: Discover the ecosystem](https://robinhood.com/us/en/crypto/chain/ecosystem): Explore the ecosystem of Robinhood Chain across trading, lending, infrastructure, wallets, and more.
 - [Robinhood Wallet | Self-custody crypto wallet](https://robinhood.com/us/en/crypto/wallet): Own, manage, and store crypto in a secure wallet supporting Bitcoin, Ethereum, Solana, and more.
 
-- [Robinhood Connect is your low-cost crypto on-ramp](https://robinhood.com/us/en/on-ramp): Connect your customers to the world of web3 with ease.
 
 ## Retirement
 - [Robinhood Retirement | Claim up to $225 on annual contributions](https://robinhood.com/us/en/about/retirement): Earn a 3% boost on every annual contribution when you subscribe to Robinhood Gold. Limitations apply.
-
-## Robinhood Gold
-- [Robinhood Gold Membership: First 30 Days are free!](https://robinhood.com/us/en/gold): Supercharge your money with leading rates & financial perks usually reserved for the wealthy. Only $5/month to join Robinhood Gold! Terms apply.
-- [Robinhood Concierge](https://robinhood.com/us/en/concierge)
 
 ## Banking
 - [Robinhood Banking](https://robinhood.com/us/en/banking): Private banking, unlocked. Get 3.60% savings APY, estate planning, professional tax prep, access to events like the Met Gala, and more. Robinhood is a financial technology company, not a bank. Banking services are provided by Coastal Community Bank, member FDIC.
@@ -66,6 +60,30 @@
 
 ## Company
 - [Robinhood: 24/5 Commission-Free Stock Trading & Investing ](https://robinhood.com/us/en): Trade stocks on Robinhood with commission-free investing & advanced trading tools. Access fractional shares, real-time market data, and more. Terms and fees may apply.
+
+## More Pages
+- [Agentic Trading on Robinhood | Safe AI Trading Agents](https://robinhood.com/us/en/agents/external-agents): Connect AI agents to Robinhood with built-in safety controls. Trade in a dedicated agentic account to stay in control of every trade your agent makes.
+- [Robinhood Agents | Build Your AI Trading Agent](https://robinhood.com/us/en/agents/robinhood-agents): Build powerful trading agents with market data, specialized tools, and your choice of model—all in Robinhood.
+- [Boosted APY. Extra earnings | May 19 - June 8](https://robinhood.com/us/en/campaign/claim-your-slice-spring-2026): Claim your slice of $1,000,000. Subscription and terms apply.
+- [Robinhood Concierge](https://robinhood.com/us/en/campaign/concierge-at-hs)
+- [Robinhood Presents: YES/NO](https://robinhood.com/us/en/campaign/live-test): New features, driven by insight. Exciting updates powered by AI. New ways to track and trade event contracts. Take a look back at everything we announced at Robinhood Presents: YES/NO.
+
+- [Robinhood - Margin](https://robinhood.com/us/en/campaign/margin): Robinhood has one of the lowest margin rates among leading brokerages. Sign up to get started.
+- [Robinhood Presents: HOOD Summit ‘26: Engines of Creation](https://robinhood.com/us/en/campaign/presents): Tune in for the 2-day voyage with Robinhood Presents: HOOD Summit ‘26: Engines of Creation. Live from Houston, TX, Chairman & CEO Vlad Tenev will reveal revolutionary new technology that will put elite resources at your fingertips and launch you into the next dimension of trading tools.
+
+- [Robinhood Presents: HOOD Summit ‘26: Engines of Creation Schedule](https://robinhood.com/us/en/campaign/presents/schedule): Access the full lineup of top innovators and industry leaders taking the stage in Houson.
+- [Robinhood Presents: Take Flight](https://robinhood.com/us/en/campaign/robinhood-presents-takeflight): The next generation of family finance has landed. See everything we announced at the Take Flight event. 
+
+- [Robinhood Presents: YES/NO](https://robinhood.com/us/en/campaign/robinhood-presents-yes-no): New features, driven by insight. Exciting updates powered by AI. New ways to track and trade event contracts. Take a look back at everything we announced at Robinhood Presents: YES/NO.
+
+- [Stocks & Shares ISA: Commission-Free US Stocks & No Account Fees](https://robinhood.com/us/en/campaign/uk-robinhood-isa): Invest tax-free in a Stocks & Shares ISA with no account fees, commission-free US stock trading, low FX rates and FSCS protection on uninvested cash. Capital at risk. ISA and tax rules apply. Other costs and T&Cs apply.
+- [Robinhood Ventures Fund 1 433 disclosure](https://robinhood.com/us/en/campaign/ventures433disclosure): Robinhood Ventures Fund 1 433 disclosure
+- [Robinhood Concierge](https://robinhood.com/us/en/concierge)
+- [Robinhood Gold Membership: First 30 Days are free!](https://robinhood.com/us/en/gold): Supercharge your money with leading rates & financial perks usually reserved for the wealthy. Only $5/month to join Robinhood Gold! Terms apply.
+- [IPO Access. Buy shares at the IPO price | Robinhood](https://robinhood.com/us/en/ipo-access): No commission fees. No account minimums. Other fees may apply.
+- [Robinhood Connect is your low-cost crypto on-ramp](https://robinhood.com/us/en/on-ramp): Connect your customers to the world of web3 with ease.
+- [Robinhood Ventures: Invest in private companies](https://robinhood.com/us/en/ventures/rvi): Many companies stay private for years. Now, everyone can get exposure to some of them through Robinhood Ventures. 
+- [Robinhood Ventures Fund II: Early stage access is here](https://robinhood.com/us/en/ventures/rvii): Shares are now trading for Robinhood Ventures Fund II (RVII). Explore the portfolio of early and growth stage companies now.
 
 ## Legal & Disclosures
 - [Disclosure Library](https://robinhood.com/us/en/legal): Full library of Robinhood Financial LLC and Robinhood Crypto, LLC regulatory disclosures, agreements, and policies.

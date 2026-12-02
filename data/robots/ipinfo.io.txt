@@ -18,6 +18,8 @@ Disallow: /*/org$
 Disallow: /*/postal$
 Disallow: /*/timezone$
 
+Disallow: /AS*/*/*-
+
 Disallow: /signup?to=/*
 Disallow: /*?__hstc=*
 Disallow: /case-studies/

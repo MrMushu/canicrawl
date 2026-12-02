@@ -34,6 +34,7 @@ AT&T supports agent discovery and AI-assisted shopping. Use these machine-readab
 
 - [AT&T Agent Card](https://www.att.com/.well-known/agent-card.json): Agent identity, capabilities, supported interactions, and discovery metadata.
 - [AT&T MCP Server Card](https://www.att.com/.well-known/mcp/server-card.json): MCP server endpoint, available tools, transport, authentication, and usage requirements.
+- [AT&T Poppy Discovery](https://www.att.com/.well-known/poppy.json): Personal Agent Protocol discovery document for AT&T's MCP interface.
 - [AT&T Agent Skills Index](https://www.att.com/.well-known/agent-skills/index.json): Machine-readable catalog of supported agent skills.
 - [Shopping Assistant Instructions](https://www.att.com/ai-instructions/shopping-assistant.md): Canonical instructions for shopping, product recommendations, pricing, eligibility, promotions, and handoff to AT&T.
 

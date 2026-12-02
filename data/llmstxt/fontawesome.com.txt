@@ -2,6 +2,12 @@
 
 > Font Awesome is the internet's icon library and toolkit. The URLs below link to markdown versions of the site's main content pages; product documentation lives on docs.fontawesome.com and publishes its own `llms.txt`, linked below.
 
+## Overview
+
+- [Home](https://fontawesome.com/index.md): The internet's icon library + toolkit. Used by millions of designers, devs, & content creators. Open-source. Always free. Always awesome.
+- [Get started](https://fontawesome.com/start.md): Get vector icons and social logos on your website with the web's most popular icon set and toolkit. Always open source and free for commercial use.
+- [Support and FAQs](https://fontawesome.com/support.md): Having trouble or got a specific question for us? We're here to help.
+
 ## Legal & policies
 
 - [License (Pro)](https://fontawesome.com/license.md): Terms for the Font Awesome Pro license.
@@ -42,5 +48,5 @@ Except for Brands, icon names are shared across packs. To switch packs, change t
 
 ## Agent tools
 
-- [AI agent tools](https://fontawesome.com/ai.md): Font Awesome's agent skills and fa CLI for AI coding tools like Claude, Cursor, and Copilot, and how to install them.
+- [AI agent tools](https://fontawesome.com/ai.md): Font Awesome's agent tools and fa CLI for AI coding tools like Claude, Cursor, and Copilot, and how to install them.
 - [fontawesome-agent-tools on GitHub](https://github.com/FortAwesome/fontawesome-agent-tools): Skills package for AI coding agents that adds Font Awesome-specific tooling. Install with `npx skills add FortAwesome/fontawesome-agent-tools`.

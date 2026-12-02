@@ -105,6 +105,11 @@ New Relic provides comprehensive observability solutions for modern software tea
 - [Travel & Transportation](https://newrelic.com/customers?category=travel_transportation): Customer success stories in travel and transportation sector
 ## Resources
 
+### Datasheets
+- [New Relic Venetian Suite Meeting Location at AWS re:Invent](https://newrelic.com/resources/datasheets/aws-reinvent-meetings): New Relic at AWS re:Invent Meeting Suites at The Venetian - Location Map
+- [Why ServiceNow customers choose New Relic](https://newrelic.com/resources/datasheets/why-servicenow-customers-choose-new-relic): ServiceNow and New Relic Intelligent Observability Platform bring Automation and Intelligence to our customers for a best-in-class partnership.
+- [Observability for Luxury Retail](https://newrelic.com/resources/datasheets/observability-for-luxury-retail): Luxury brands are working toward a seamless digital and physical experience. While in-person experiences remain a cornerstone of luxury retail, the digital presence is increasingly important for reaching consumers, increasing engagement, and driving sales.
+
 ### Report
 - [The Observability Forecast 2026 | India ](https://newrelic.com/resources/report/the-observability-forecast-2026-india): Explore New Relic's Observability Forecast 2026 (India). Discover insights on AI agent monitoring, outage impacts, and ROI trends among 488 IT leaders.
 - [Observability Forecast for Financial Services ](https://newrelic.com/resources/report/state-of-observability-for-financial-services-report): Explore the State of Observability for Financial Services 2026 report. See how 156 financial services organizations are navigating an increasingly complex technology landscape. 
@@ -147,10 +152,6 @@ New Relic provides comprehensive observability solutions for modern software tea
 - [Observability at New Relic: Our Engineering Playbook for Hyperscale and Reliability](https://newrelic.com/resources/white-papers/observability-at-new-relic-our-engineering-playbook-for-hyperscale-and-reliability): Explore New Relic on New Relic, detailing how our internal teams achieve operational excellence and innovation through comprehensive observability.
 - [ Technical Advantage Whitepaper](https://newrelic.com/resources/white-papers/technical-advantage-whitepaper): Learn all about New Relic Database’s (NRDB) evolution and how its design has evolved to meet the demands of real-time analytics at scale.
 
-### Datasheets
-- [Why ServiceNow customers choose New Relic](https://newrelic.com/resources/datasheets/why-servicenow-customers-choose-new-relic): ServiceNow and New Relic Intelligent Observability Platform bring Automation and Intelligence to our customers for a best-in-class partnership.
-- [Observability for Luxury Retail](https://newrelic.com/resources/datasheets/observability-for-luxury-retail): Luxury brands are working toward a seamless digital and physical experience. While in-person experiences remain a cornerstone of luxury retail, the digital presence is increasingly important for reaching consumers, increasing engagement, and driving sales.
-
 ### Checklist
 - [AI-Powered DEM Solution Critical Capabilities Checklist](https://newrelic.com/resources/checklist/ai-powered-dem-solution-critical-capabilities-checklist): AI-Powered DEM Solution Critical Capabilities Checklist
 
@@ -162,11 +163,16 @@ New Relic provides comprehensive observability solutions for modern software tea
 
 ## Blog
 
+- [How we cut Claude Code costs by 71% with OpenTelemetry and New Relic](https://newrelic.com/blog/observability/how-we-cut-claude-code-costs-by-71-with-opentelemetry-and-newrelic): Learn how we used OpenTelemetry and New Relic to monitor Claude Code across our engineering org and cut cost per million tokens by 71% as usage grew.
 - [Automating the 2am triage: How Domino’s upleveled its AI for incident response](https://newrelic.com/blog/observability/dominos-ai-incident-response): By combining granular monitoring with strictly guardrailed AI runbooks, the 2am triage at Domino's has become automated and the execution, proactive.
 - [What is New Relic Compute? A Five-Minute Guide](https://newrelic.com/blog/observability/what-is-new-relic-compute): Learn what New Relic Compute is, what a CCU measures, what uses Compute, and where to see your usage before the invoice arrives.
 - [Leadership Spotlight: Hein Hellemons, CRO](https://newrelic.com/blog/news/leadership-spotlight-hein-hellemons-cro): New Relic CRO Hein Hellemons shares how to build a customer-obsessed GTM engine, win in the AI era, and foster a global sales culture built on trust.
+- [re:Invent—Announcing the next frontier of New Relic + AWS AI and SAP innovations ](https://newrelic.com/blog/news/reinvent-announcing-the-next-frontier-of-new-relic-aws-ai-and-sap-innovations): Discover New Relic’s latest AWS integrations: Preflight for Kiro IDE, Autopilot for AWS DevOps Agent, and Observability for SAP Solutions—Cloud Edition.
+- [Accelerate SAP Modernization on AWS with New Relic Observability](https://newrelic.com/blog/observability/new-relic-observability-sap-cloud-edition-ga): New Relic Observability for SAP Cloud Edition Is Generally Available.
 - [ Introducing New Relic Hybrid Telemetry for Go](https://newrelic.com/blog/news/introducing-new-relic-hybrid-telemetry-for-go): Combine OpenTelemetry spans with New Relic APM in three lines of Go code using nrotelhybrid, without changing existing transport pipelines.
+- [Manage observability as code with Terraform](https://newrelic.com/blog/observability/observability-as-code-terraform): Hand-built dashboards and alerts drift apart as teams grow. Learn how to manage observability as code with Terraform for review, consistency, and recovery.
 - [Govern Your Observability Spend So Your Teams Can Keep Building](https://newrelic.com/blog/observability/govern-observability-spend): Spend is rising and that’s fine if you can see it coming. Learn the four stages of governing New Relic usage: Set Up, Control, Track, and Optimize.
+- [Introducing New Relic AI playground and datasets](https://newrelic.com/blog/news/introducing-new-relic-ai-playground-and-datasets): urn live traces into test suites and A/B test prompts across LLMs with New Relic AI Playground and AI Datasets.
 - [Kubernetes Cost Optimization: Strategies and Tools to Cut Cloud Spend](https://newrelic.com/blog/infrastructure-monitoring/kubernetes-cost-optimization): Practical Kubernetes cost optimization strategies, including rightsizing and autoscaling, plus how to connect spend to the workloads actually driving it.
 - [What Is Cloud Cost Optimization? Strategies, Best Practices & Tools](https://newrelic.com/blog/infrastructure-monitoring/what-is-cloud-cost-optimization): Cloud cost optimization is the practice of reducing cloud spend without sacrificing performance. Learn the key strategies, common pitfalls, and how observability makes optimization continuous — not a one-time fix.
 - [Generative AI Monitoring: What to Track Once LLMs Are in Production](https://newrelic.com/blog/observability/generative-ai-monitoring): Learn what generative AI monitoring covers — hallucination detection, token cost, latency, and model comparison — and how to add it to your existing APM.
@@ -177,11 +183,6 @@ New Relic provides comprehensive observability solutions for modern software tea
 - [8 Best Error Tracking Tools for Developers in 2026](https://newrelic.com/blog/observability/error-tracking-tools): Compare the best error tracking tools for developers in 2026, from Sentry and Rollbar to New Relic, plus what to look for in grouping, context, and pricing.
 - [Find and fix hidden data loss in your OpenTelemetry Collector](https://newrelic.com/blog/apm/find-and-fix-hidden-data-loss-in-your-opentelemetry-collector): Your OpenTelemetry Collector can turn data away while error rates read 0%. Learn to spot it, find the cause, and fix it with Collector Observability.
 - [New Relic Observability for Microsoft Foundry](https://newrelic.com/blog/ai/new-relic-observability-for-microsoft-foundry): Bring traces, metrics, and logs from Microsoft Foundry AI agents and models into New Relic using OpenTelemetry, Azure Monitor, and APM agents.
-- [Scaling OpenTelemetry & Autonomous Kubernetes Ops at KubeCon NA 2026](https://newrelic.com/blog/observability/kubecon-na-2026-opentelemetry-autonomous-operations): Explore New Relic’s OpenTelemetry, autonomous operations, and Kubernetes observability at KubeCon NA 2026.
-- [Log Management vs SIEM: Understanding the Key Differences and Use Cases](https://newrelic.com/blog/log/log-management-vs-siem): Discover the differences between log management vs SIEM and learn when each tool is right for your team to improve visibility and security.
-- [DevOps Log Management: A Comprehensive Evaluation Guide](https://newrelic.com/blog/log/devops-log-management): Discover how effective devops log management helps you quickly troubleshoot incidents, reduce noise, and improve operational visibility with the right data.
-- [Monitor VMware vSphere Kubernetes Service (VKS) Clusters with New Relic](https://newrelic.com/blog/infrastructure-monitoring/vmware-vsphere-kubernetes-service-monitoring): New Relic is validated on VMware vSphere Kubernetes Service (VKS). See how platform teams on VCF monitor clusters, pods, and apps in one place.
-- [Datadog Pricing Explained: What Drives the Bill and How to Avoid Surprises](https://newrelic.com/blog/observability/datadog-pricing): Datadog charges separately for hosts, logs, and custom metrics, and the bill can grow fast. See how the pricing model works and what to check before you sign.
 ## Events
 
 - [Events](https://newrelic.com/events): The global virtual event for engineers making the next generation of modern software. Master Observability & level up your game.

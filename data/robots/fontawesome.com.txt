@@ -12,3 +12,5 @@ Disallow: /sessions/*
 Disallow: /kits/*
 Disallow: /admin/*
 Disallow: /affiliate/*
+
+Sitemap: https://fontawesome.com/sitemap.xml

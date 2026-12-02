@@ -6,6 +6,8 @@ Allow: /api/docs-og*
 Allow: /api/product-og*
 Allow: /api/dynamic-og*
 Allow: /api/model-og*
+Allow: /api/community-og*
+Allow: /api/survey-og*
 Allow: /api/www/avatar/*
 
 Disallow:

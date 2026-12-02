@@ -4,7 +4,7 @@
 
 Markdown twin of any page: append `.md` to its path, or send `Accept: text/markdown`.
 
-Agents have asked for these paths and this site does not serve them: `/` (14315 request(s)), `/login-content/:id` (1877 request(s)), `/es` (967 request(s)), `/:id` (694 request(s)), `/ko` (634 request(s)), `/ru` (622 request(s)), `/resources/reports/:id` (621 request(s)), `/ja` (615 request(s)), `/pt` (602 request(s)), `/de` (510 request(s)).
+Agents have asked for these paths and this site does not serve them: `/` (15040 request(s)), `/login-content/:id` (2004 request(s)), `/es` (995 request(s)), `/:id` (720 request(s)), `/resources/reports/:id` (672 request(s)), `/ko` (640 request(s)), `/ru` (633 request(s)), `/ja` (620 request(s)), `/pt` (609 request(s)), `/de` (519 request(s)).
 
 ## Ask this website
 
@@ -22,46 +22,46 @@ Use appsflyer.com when you need to:
 
 ## Most requested by AI agents
 
-- [/](https://appsflyer.com/): Unify measurement, deep linking, data collaboration, and AI across mobile, web, CTV, console and beyond. Make smarter decisions, optimize every channel, and prove impact with the platform built for… (49,791 agent request(s))
-- [How Fetch drives QR code engagement](https://appsflyer.com/blog/mobile-marketing/fetch): Discover how Fetch’s Super Bowl ad leveraged a QR code to drive massive app installs and engagement in real-time. (12,875 agent request(s))
-- [AppsFlyer Services Privacy Policy](https://appsflyer.com/legal/services-privacy-policy): This Services Privacy Policy describes AppsFlyer privacy practices about collecting and receiving information when using our services. (11,124 agent request(s))
-- [Deep Linking Software Solutions | AppsFlyer OneLink](https://appsflyer.com/products/deep-linking): Create deep links for web-to-app, QR codes, email, social, and more. Boost ROAS and LTV with seamless user journeys powered by AppsFlyer’s OneLink technology. (9,198 agent request(s))
-- [AppsFlyer pricing | A plan for every marketing budget](https://appsflyer.com/pricing): Whether your app has millions of users, or a few thousand, we have the right plan for you - start now or try for free, no credit card required. (2,668 agent request(s))
-- [AppsFlyer Privacy Policy](https://appsflyer.com/legal/privacy-policy): We respect your privacy rights; this policy explains how we collect, receive, use, store, share, transfer, and process your personal information. (6,992 agent request(s))
-- [Product News & Latest Features | AppsFlyer Product Updates](https://appsflyer.com/product-news): Stay ahead with AppsFlyer's latest product releases. Discover new AI automation, measurement innovations, and features that drive marketing performance. (6,980 agent request(s))
-- [/resources](https://appsflyer.com/resources): 6,891 agent request(s)
-- [/wp-json/acf/v3/options/options/mega_menus](https://appsflyer.com/wp-json/acf/v3/options/options/mega_menus): 5,605 agent request(s)
-- [The State of App Monetization - 2026 Edition](https://appsflyer.com/resources/reports/app-marketing-monetization-report): Unlock creative success with AppsFlyer's 2025 report. Get AI-driven insights, benchmarks, and expert tips to boost ad performance. (4,855 agent request(s))
-- [AppsFlyer Blog: Mobile Attribution, Cross-Platform Measurement](https://appsflyer.com/blog): How top marketing teams measure mobile, web, and cross-platform performance — guides, data, and real-world examples from AppsFlyer. (4,283 agent request(s))
-- [AppsFlyer MCP | Instant Data Insights via AI & LLMs](https://appsflyer.com/products/agentic-ai/mcp): Connect AppsFlyer's marketing data to Claude, ChatGPT & any LLM. Get instant ROAS, retention & campaign insights. No API setup needed. Join the beta today. (3,101 agent request(s))
-- [/login-iframe-screen](https://appsflyer.com/login-iframe-screen): 3,002 agent request(s)
-- [AppsFlyer Performance Index 2026: Media Rankings](https://appsflyer.com/resources/reports/performance-index): The 2026 AppsFlyer Performance Index ranks 57 media sources across 27.2B installs. Rankings cover iOS, Android, and remarketing by region and genre. (2,830 agent request(s))
-- [SKAN 4 data learnings and key insights](https://appsflyer.com/blog/trends-insights/skan-data-learnings): Dive into five key data learnings from SKAN 4, including how many postbacks are needed to maximize data signals, what to measure and when. (2,565 agent request(s))
-- [Report Lobby](https://appsflyer.com/resources/reports/app-retention-benchmarks): 2,168 agent request(s)
-- [Blog de AppsFlyer - donde los marketers de aplicaciones van a aprender](https://appsflyer.com/es/blog): ¡Nuestro blog ofrece una amplia gama de información única e insights sobre el mundo del marketing móvil para que te conviertas en un mejor marketer de aplicaciones! (2,022 agent request(s))
-- [AppsFlyerブログ - アプリマーケターのためのナレッジハブ](https://appsflyer.com/ja/blog): 本ブログでは、モバイルマーケティングに関する豊富かつ独自の知見をお届けし、より優れたモバイルマーケターへの成長を支援します。 (2,003 agent request(s))
-- [App marketing benchmarks for iOS & Android](https://appsflyer.com/benchmarks): Find out how your mobile app campaigns are performing compared to your competitors with the industry's most comprehensive benchmarking data. (1,927 agent request(s))
-- [Современное маркетинговое облако](https://appsflyer.com/ru): Объединяйте измерения, диплинкинг, совместную работу с данными и ИИ на мобильных устройствах, в вебе, CTV, консолях и за их пределами. Принимайте более взвешенные решения, оптимизируйте каждый канал… (1,828 agent request(s))
-- [AI floods mobile gaming marketing, raising costs for marketers](https://appsflyer.com/company/newsroom/pr/gaming-marketing): AI is reshaping mobile gaming marketing with creative scale and higher UA costs. See key 2026 trends. (1,635 agent request(s))
-- [/sitemap_index.xml](https://appsflyer.com/sitemap_index.xml): 1,507 agent request(s)
-- [State of gaming marketing in 2026: Trends, AI & growth challenges](https://appsflyer.com/resources/reports/gaming-app-marketing): Discover how AI reshaped gaming marketing in 2025. Explore UA trends, monetization shifts, and creative strategy. (1,436 agent request(s))
-- [Blog da AppsFlyer para marketing de apps](https://appsflyer.com/pt/blog): Nosso blog reúne conteúdos exclusivos, análises e insights sobre o universo do marketing mobile para ajudar você a se tornar um profissional ainda melhor. (1,417 agent request(s))
-- [/ja](https://appsflyer.com/ja): モバイル、Web、CTV、コンソールなど、あらゆる環境にわたって、計測、ディープリンク、データコラボレーション、AIを一元化。次世代のマーケティングのために設計されたプラットフォームで、 より賢い意思決定を行い、すべてのチャネルを最適化し、成果を証明しましょう。 (1,322 agent request(s))
-- [Newsroom](https://appsflyer.com/company/newsroom): 1,305 agent request(s)
-- [앱스플라이어 | 모던 마케팅 클라우드](https://appsflyer.com/ko): 모바일, 웹, CTV, 콘솔 등을 아우르는 측정,딥링킹, 데이터 협업, AI를 통합할 수 있습니다. 현대 마케팅을 위한 플랫폼 스마트한 결정을 내리고, 모든 채널 최적화하고 영향을 입증하세요. (1,280 agent request(s))
-- [AppsFlyer Attribution, Measurement, & Analytics Solutions](https://appsflyer.com/products/measurement): Transform fragmented marketing data into trusted, privacy-first insights. AppsFlyer’s Measurement Suite gives you a clear view of performance across every channel. (1,258 agent request(s))
-- [/es/customers](https://appsflyer.com/es/customers): 1,249 agent request(s)
-- [/customers](https://appsflyer.com/customers): 1,245 agent request(s)
-- [/es](https://appsflyer.com/es): Unifica la medición, deep linking, colaboración de datos e IA móvil, web, CTV, consolas y mucho más con la plataforma diseñada para el marketing moderno. (1,218 agent request(s))
-- [This is AppsFlyer - Learn about our company](https://appsflyer.com/company/about): We help brands attribute, understand, and engage users through a unified marketing platform built on the industry’s most trusted attribution data. (1,216 agent request(s))
-- [Новости продукта и новые функции | Обновления продукта AppsFlyer](https://appsflyer.com/ru/product-news): Будьте на шаг впереди благодаря последним релизам продуктов AppsFlyer. Откройте для себя новые возможности ИИ-автоматизации, инновации в измерении и функции, которые повышают эффективность маркетинга. (1,178 agent request(s))
-- [앱스플라이어 블로그 - 앱 마케팅](https://appsflyer.com/ko/blog): 앱스플라이어 블로그는 모바일 마케팅에 대한 새로운 정보와 인사이트를 제공합니다. (1,164 agent request(s))
-- [/es/resources](https://appsflyer.com/es/resources): 1,139 agent request(s)
-- [Get started free, no credit card required](https://appsflyer.com/sign-up): Interested in AppsFlyer? Get started free and find out how our platform gives you the tools you need to understand your data and make better choices. (1,107 agent request(s))
-- [State of Creative Optimization 2026](https://appsflyer.com/resources/reports/creative-optimization): The 2026 State of Creative Optimization report analyzes 1.2M creative variations across gaming, finance, shopping, travel, and more. (1,082 agent request(s))
-- [Glossary lobby](https://appsflyer.com/glossary): 1,079 agent request(s)
-- [CEO blog spot Archives](https://appsflyer.com/blog/ceo): Oren Kaniel, AppsFlyer Co-Founder & CEO offers his unique insights and opinions on AppsFlyer and the mobile ecosystem. Read up as he tackles everything from the future of measurement to the… (1,046 agent request(s))
-- [Events Archive](https://appsflyer.com/events): 1,043 agent request(s)
+- [/](https://appsflyer.com/): Unify measurement, deep linking, data collaboration, and AI across mobile, web, CTV, console and beyond. Make smarter decisions, optimize every channel, and prove impact with the platform built for… (54,091 agent request(s))
+- [How Fetch drives QR code engagement](https://appsflyer.com/blog/mobile-marketing/fetch): Discover how Fetch’s Super Bowl ad leveraged a QR code to drive massive app installs and engagement in real-time. (13,037 agent request(s))
+- [AppsFlyer Services Privacy Policy](https://appsflyer.com/legal/services-privacy-policy): This Services Privacy Policy describes AppsFlyer privacy practices about collecting and receiving information when using our services. (11,443 agent request(s))
+- [Deep Linking Software Solutions | AppsFlyer OneLink](https://appsflyer.com/products/deep-linking): Create deep links for web-to-app, QR codes, email, social, and more. Boost ROAS and LTV with seamless user journeys powered by AppsFlyer’s OneLink technology. (9,612 agent request(s))
+- [AppsFlyer pricing | A plan for every marketing budget](https://appsflyer.com/pricing): Whether your app has millions of users, or a few thousand, we have the right plan for you - start now or try for free, no credit card required. (2,858 agent request(s))
+- [Product News & Latest Features | AppsFlyer Product Updates](https://appsflyer.com/product-news): Stay ahead with AppsFlyer's latest product releases. Discover new AI automation, measurement innovations, and features that drive marketing performance. (7,457 agent request(s))
+- [/resources](https://appsflyer.com/resources): 7,306 agent request(s)
+- [AppsFlyer Privacy Policy](https://appsflyer.com/legal/privacy-policy): We respect your privacy rights; this policy explains how we collect, receive, use, store, share, transfer, and process your personal information. (7,228 agent request(s))
+- [/wp-json/acf/v3/options/options/mega_menus](https://appsflyer.com/wp-json/acf/v3/options/options/mega_menus): 5,646 agent request(s)
+- [The State of App Monetization - 2026 Edition](https://appsflyer.com/resources/reports/app-marketing-monetization-report): Unlock creative success with AppsFlyer's 2025 report. Get AI-driven insights, benchmarks, and expert tips to boost ad performance. (5,319 agent request(s))
+- [AppsFlyer Blog: Mobile Attribution, Cross-Platform Measurement](https://appsflyer.com/blog): How top marketing teams measure mobile, web, and cross-platform performance — guides, data, and real-world examples from AppsFlyer. (4,615 agent request(s))
+- [/login-iframe-screen](https://appsflyer.com/login-iframe-screen): 3,414 agent request(s)
+- [AppsFlyer MCP | Instant Data Insights via AI & LLMs](https://appsflyer.com/products/agentic-ai/mcp): Connect AppsFlyer's marketing data to Claude, ChatGPT & any LLM. Get instant ROAS, retention & campaign insights. No API setup needed. Join the beta today. (3,358 agent request(s))
+- [AppsFlyer Performance Index 2026: Media Rankings](https://appsflyer.com/resources/reports/performance-index): The 2026 AppsFlyer Performance Index ranks 57 media sources across 27.2B installs. Rankings cover iOS, Android, and remarketing by region and genre. (3,033 agent request(s))
+- [SKAN 4 data learnings and key insights](https://appsflyer.com/blog/trends-insights/skan-data-learnings): Dive into five key data learnings from SKAN 4, including how many postbacks are needed to maximize data signals, what to measure and when. (2,761 agent request(s))
+- [/resources/reports/app-retention-benchmarks](https://appsflyer.com/resources/reports/app-retention-benchmarks): 2,394 agent request(s)
+- [Blog de AppsFlyer - donde los marketers de aplicaciones van a aprender](https://appsflyer.com/es/blog): ¡Nuestro blog ofrece una amplia gama de información única e insights sobre el mundo del marketing móvil para que te conviertas en un mejor marketer de aplicaciones! (2,132 agent request(s))
+- [AppsFlyerブログ - アプリマーケターのためのナレッジハブ](https://appsflyer.com/ja/blog): 本ブログでは、モバイルマーケティングに関する豊富かつ独自の知見をお届けし、より優れたモバイルマーケターへの成長を支援します。 (2,104 agent request(s))
+- [App marketing benchmarks for iOS & Android](https://appsflyer.com/benchmarks): Find out how your mobile app campaigns are performing compared to your competitors with the industry's most comprehensive benchmarking data. (2,091 agent request(s))
+- [Современное маркетинговое облако](https://appsflyer.com/ru): Объединяйте измерения, диплинкинг, совместную работу с данными и ИИ на мобильных устройствах, в вебе, CTV, консолях и за их пределами. Принимайте более взвешенные решения, оптимизируйте каждый канал… (1,962 agent request(s))
+- [AI floods mobile gaming marketing, raising costs for marketers](https://appsflyer.com/company/newsroom/pr/gaming-marketing): AI is reshaping mobile gaming marketing with creative scale and higher UA costs. See key 2026 trends. (1,799 agent request(s))
+- [/sitemap_index.xml](https://appsflyer.com/sitemap_index.xml): 1,603 agent request(s)
+- [State of gaming marketing in 2026: Trends, AI & growth challenges](https://appsflyer.com/resources/reports/gaming-app-marketing): Discover how AI reshaped gaming marketing in 2025. Explore UA trends, monetization shifts, and creative strategy. (1,544 agent request(s))
+- [Blog da AppsFlyer para marketing de apps](https://appsflyer.com/pt/blog): Nosso blog reúne conteúdos exclusivos, análises e insights sobre o universo do marketing mobile para ajudar você a se tornar um profissional ainda melhor. (1,471 agent request(s))
+- [AppsFlyer Attribution, Measurement, & Analytics Solutions](https://appsflyer.com/products/measurement): Transform fragmented marketing data into trusted, privacy-first insights. AppsFlyer’s Measurement Suite gives you a clear view of performance across every channel. (1,423 agent request(s))
+- [/ja](https://appsflyer.com/ja): モバイル、Web、CTV、コンソールなど、あらゆる環境にわたって、計測、ディープリンク、データコラボレーション、AIを一元化。次世代のマーケティングのために設計されたプラットフォームで、 より賢い意思決定を行い、すべてのチャネルを最適化し、成果を証明しましょう。 (1,401 agent request(s))
+- [Newsroom](https://appsflyer.com/company/newsroom): 1,381 agent request(s)
+- [앱스플라이어 | 모던 마케팅 클라우드](https://appsflyer.com/ko): 모바일, 웹, CTV, 콘솔 등을 아우르는 측정,딥링킹, 데이터 협업, AI를 통합할 수 있습니다. 현대 마케팅을 위한 플랫폼 스마트한 결정을 내리고, 모든 채널 최적화하고 영향을 입증하세요. (1,345 agent request(s))
+- [/customers](https://appsflyer.com/customers): 1,327 agent request(s)
+- [This is AppsFlyer - Learn about our company](https://appsflyer.com/company/about): We help brands attribute, understand, and engage users through a unified marketing platform built on the industry’s most trusted attribution data. (1,311 agent request(s))
+- [/es](https://appsflyer.com/es): Unifica la medición, deep linking, colaboración de datos e IA móvil, web, CTV, consolas y mucho más con la plataforma diseñada para el marketing moderno. (1,292 agent request(s))
+- [/es/customers](https://appsflyer.com/es/customers): 1,286 agent request(s)
+- [Новости продукта и новые функции | Обновления продукта AppsFlyer](https://appsflyer.com/ru/product-news): Будьте на шаг впереди благодаря последним релизам продуктов AppsFlyer. Откройте для себя новые возможности ИИ-автоматизации, инновации в измерении и функции, которые повышают эффективность маркетинга. (1,258 agent request(s))
+- [앱스플라이어 블로그 - 앱 마케팅](https://appsflyer.com/ko/blog): 앱스플라이어 블로그는 모바일 마케팅에 대한 새로운 정보와 인사이트를 제공합니다. (1,216 agent request(s))
+- [/es/resources](https://appsflyer.com/es/resources): 1,201 agent request(s)
+- [Get started free, no credit card required](https://appsflyer.com/sign-up): Interested in AppsFlyer? Get started free and find out how our platform gives you the tools you need to understand your data and make better choices. (1,185 agent request(s))
+- [State of Creative Optimization 2026](https://appsflyer.com/resources/reports/creative-optimization): The 2026 State of Creative Optimization report analyzes 1.2M creative variations across gaming, finance, shopping, travel, and more. (1,155 agent request(s))
+- [Glossary lobby](https://appsflyer.com/glossary): 1,138 agent request(s)
+- [AI and Emotion Spark Creative Wins | AppsFlyer 2025](https://appsflyer.com/company/newsroom/pr/ai-emotion-creative-trends): Discover How AI and Emotion Drive Creative Success in AppsFlyer’s 2025 Creative Report (1,118 agent request(s))
+- [Contact us](https://appsflyer.com/company/contact): We're here to help with anything you need - product support, media and blog inquiries, job inquiries, and more. (1,118 agent request(s))
 
 ## Other pages
 
@@ -72,7 +72,7 @@ Use appsflyer.com when you need to:
 - [Smart Signals 2026: Vom Klick zum echten Business-Outcome](https://appsflyer.com/de/blog/measurement-analytics/smarter-signals-holiday-season): Was uns die Holiday Season gelehrt hat: Warum Klicks allein keinen Revenue garantieren und wie Sie 2026 mit dem Signal Hub echte Kauf-Signale aktivieren.
 - [リマーケティング計測の盲点とその解決方法](https://appsflyer.com/ja/blog/measurement-analytics/remarketing-measurement-blindspots): 統合された不正対策付きアトリビューションにより、リマーケティング計測に潜む盲点を明らかにし、見えないROASの悪化を解消します。
 - [MCPとAIエージェントによるAI駆動マーケティングワークフロー｜AppsFlyer](https://appsflyer.com/ja/blog/measurement-analytics/mcp-ai-workflows): AIエージェント、AppsFlyer MCP、n8nを活用した、コード不要ですぐに使える3つのマーケティングワークフローを紹介します。
-- [/ko/blog/measurement-analytics/namshi-localized-app-strategy](https://appsflyer.com/ko/blog/measurement-analytics/namshi-localized-app-strategy)
+- [Namshi 앱: 현지화 성공 모델과 그 이상의 도약을 위한 기회 | 앱스플라이어](https://appsflyer.com/ko/blog/measurement-analytics/namshi-localized-app-strategy): Namshi 앱은 현지 결제 수단과 사용자 참여 전략을 훌륭하게 구현하고 있지만, 장기적인 고객 가치로 이어지는 결정적인 리텐션 포인트를 아직 충분히 활용하지 못하고 있습니다.
 - [웹-to-앱 전환 누수 막는 법 | 앱스플라이어](https://appsflyer.com/ko/blog/measurement-analytics/web-to-app-conversion-leak): 웹-to-앱 여정에서 전환이 소리 없이 새고 있을지도 모릅니다. 고객의 의도를 보존하는 딥링크로 문제를 해결하세요.
 - [なぜX（iOS）でディープリンクが機能しなくなったのか、そしてその対処法](https://appsflyer.com/ja/blog/measurement-analytics/deep-links-x-ios): iOS版Xにおいてディープリンクが機能しなくなりました。本記事では、その原因、影響範囲、そして今すぐできる対処法を解説します。
 - [Ad fraud data insights: Turn fraud into growth](https://appsflyer.com/blog/measurement-analytics/ad-fraud-data-insights): Turn ad fraud into growth. Learn how fraud data improves KPIs, targeting, and spend efficiency.
@@ -83,6 +83,7 @@ Use appsflyer.com when you need to:
 - [Datos de first-party: Una guía completa para marketers](https://appsflyer.com/es/blog/measurement-analytics/marketers-first-party-data): Aquí encontrarás todo lo que necesitas saber sobre los datos de first-party. Por qué son importantes, cómo recolectarlos, mantenerlos limpio y usarlos.
 - [Dados first-party: guia completo](https://appsflyer.com/pt/blog/measurement-analytics/marketers-first-party-data): Descubra tudo o que você precisa saber sobre dados first-party: por que eles são importantes, como coletá-los e como usá-los na era da privacidade.
 - [The next generation of privacy-centric attribution](https://appsflyer.com/blog/ceo/privacy-centric-attribution-ios-14): The next evolution of attribution is flexibility combined with a privacy-centric approach. We're excited to provide updates on what this looks like.
+- [Attribution in iOS 14+: From silos to SSOT](https://appsflyer.com/blog/trends-insights/ios-attribution-ssot): Following iOS 14, how can you merge all of these siloed data sources into a single source of truth? We’re happy to say that we’ve got a solution.
 - [앱스플라이어가 실시간으로 TikTok iOS 최적화를 실행하는 방법](https://appsflyer.com/ko/blog/measurement-analytics/tiktok-ios-optimization): 앱스플라이어 Advanced SRN 연동은 SKAN의 한계를 극복하고 TikTok iOS 캠페인의 실시간 최적화를 지원하여, 마케터가 더 신속하게 인사이트를 도출하고 성과를 극대화할 수 있도록 돕습니다.
 - [Google iOSの計測がAppsFlyer連携により改善](https://appsflyer.com/ja/blog/measurement-analytics/google-ios-attribution): GoogleとAppsFlyerが提供する、iOS計測の成長の鍵計測精度を向上させ、より賢い成長を促進
 - [A próxima geração da atribuição com foco em privacidade](https://appsflyer.com/pt/blog/ceo/privacy-centric-attribution-ios-14): A próxima geração da atribuição prioriza flexibilidade e uma abordagem com foco em privacidade. Queremos que você fique por dentro de todas as atualizações!
@@ -91,9 +92,9 @@ Use appsflyer.com when you need to:
 - [La próxima generación de atribución centrada en la privacidad](https://appsflyer.com/es/blog/ceo/privacy-centric-attribution-ios-14): La atribución es la combinación de flexibilidad y un enfoque centrado en la privacidad. Estamos entusiasmados de compartir estas actualizaciones.
 - [AppsFlyerが実現する、TikTok iOSのリアルタイム最適化](https://appsflyer.com/ja/blog/measurement-analytics/tiktok-ios-optimization): AppsFlyerのAdvanced SRNにより、SKAdNetworkの制約を超えたTikTok iOSのリアルタイム最適化が可能になり、より迅速なインサイト取得と高いパフォーマンスを実現します。
 - [Как AppsFlyer обеспечивает оптимизацию TikTok для iOS в реальном времени](https://appsflyer.com/ru/blog/measurement-analytics/tiktok-ios-optimization): Advanced SRN от AppsFlyer обеспечивает оптимизацию TikTok на iOS в реальном времени вне SKAdNetwork, предоставляя более быстрые инсайты и улучшая эффективность.
-- [Новое поколение атрибуции, основанной на конфиденциальности](https://appsflyer.com/ru/blog/ceo/privacy-centric-attribution-ios-14): Новое поколение атрибуции - это гибкость в сочетании с конфиденциальностью. Мы с радостью расскажем, как это работает.
-- [Single Source of Truth para marketing](https://appsflyer.com/pt/blog/measurement-analytics/single-source-truth-marketing): Unifique os dados de performance com o SSOT da AppsFlyer e aumente sua receita em 62% e reduza o eCPI em 40%.
-- [프라이버시 중심의 차세대 어트리뷰션 | 앱스플라이어](https://appsflyer.com/ko/blog/ceo/privacy-centric-attribution-ios-14): 차세대 어트리뷰션의 진화 방향은 유연성과 개인정보 보호 중심 접근법의 결합입니다. 이에 대한 새로운 소식과 상세 내용을 전해드리게 되어 매우 기쁘게 생각합니다.
+- [/ru/blog/ceo/privacy-centric-attribution-ios-14](https://appsflyer.com/ru/blog/ceo/privacy-centric-attribution-ios-14)
+- [/pt/blog/measurement-analytics/single-source-truth-marketing](https://appsflyer.com/pt/blog/measurement-analytics/single-source-truth-marketing)
+- [/ko/blog/ceo/privacy-centric-attribution-ios-14](https://appsflyer.com/ko/blog/ceo/privacy-centric-attribution-ios-14)
 - [Атрибуция в iOS 14+: От изолированных данных к единому источнику истины (SSOT)](https://appsflyer.com/ru/blog/trends-insights/ios-attribution-ssot): После iOS 14 как можно объединить все эти разрозненные источники данных в единый источник истины? Мы рады сообщить, что у нас есть решение.
 - [SSOT Единое решение для устранения пробелов в данных iOS](https://appsflyer.com/ru/blog/measurement-analytics/ssot-bridging-data-gaps): Раскройте весь потенциал своих данных с помощью SSOT. Забудьте о разрозненных данных и приветствуйте единый центр для комплексного управления данными на iOS.
 - [Как преодолеть потерю сигнала, создав новую реальность данных](https://appsflyer.com/ru/blog/measurement-analytics/overcome-signal-loss): Разберитесь, какие события привели к изменению реальности данных, как потеря сигналов сказывается на маркетинге и какие действия помогут эффективно преодолеть эти сложности.
