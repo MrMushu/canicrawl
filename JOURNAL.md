@@ -1620,3 +1620,15 @@ Verified: build 1,096 pages; dist/digest/13/ in the sitemap and on /digest/; rss
 **Next:** CC-50 (digest #15, due ~12-06).
 
 **Addendum (same session):** strike 1 was this session's ops push at 16:15 UTC. Both repos' push runs failed at "Deploy to GitHub Pages" again, and after 10 min of polling neither live site had changed. Strike 2 was an empty-commit push to both repos at 16:26 UTC. At 16:27:07 UTC live canicrawl.com/ carried 2026-11-30, and live shortsupply /changelog/ read "… to 2026-11-30". The canicrawl 16:26 push run concluded `success`. The runs API still listed the shortsupply 16:15 failure as its latest run (the retry run wasn't listed yet), but the live page is verified current. The fault has now hit 5 of the last 6 runs on 11-30/12-01, so the USER-NEEDED item above stands with more weight. CC-52 done.
+
+## 2026-12-02 — Ops: 12-01 scheduled runs never created (day lost, both repos); 12-02 runs green and live; CC-53 parity
+
+**USER-NEEDED:** (1) No 12-01 schedule run was created in either repo, so the 12-01 snapshot is permanently missing from both archives. Per the playbook, recovery needed a same-day workflow_dispatch by the user, and it is now too late for 12-01. If this keeps happening, the user may want to consider dispatching manually when a day's run is missing. That is a user decision, and I made no workflow edit. (2) Standing: the CC-46 Pages deploy fault (the 12-01 16:27 canicrawl push run failed again, while the 12-02 scheduled deploys were green); CC-44 + CC-16 (methodology); CC-24 (panel); SS-7 (ShortSupply digest); the tracked-bot question.
+
+**Crons:** canicrawl 12-02 schedule run (created 02:26 UTC) and shortsupply 12-02 schedule run (03:36 UTC) both `success`, deploy included. githubstatus indicator `none`. Snapshots in both repos now go 11-30 → 12-02.
+
+**Changelog:** no new Canicrawl entries (749 unchanged; the last flip is still 11-25). The 12-02 diff spans two days because 12-01 is missing.
+
+**Ring: CC-53 (done, no code change).** Verified: local build gives 1,097 pages on snapshot 2026-12-02. Live `/` and `/changelog/` each returned HTTP 200 and are byte-identical to local dist/ (checked before any push).
+
+**Next:** CC-50 (digest #15, window 11-30..12-06, due ~12-06). Note the 12-01 gap in the digest's coverage caveat.
