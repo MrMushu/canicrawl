@@ -24,6 +24,7 @@ Allow: /*/blogs/*checkout
 Disallow: /admin
 Disallow: /cart/
 Disallow: /*/cart/
+Disallow: /buy/
 Disallow: /checkout
 Disallow: /*/checkout
 Disallow: /checkouts/

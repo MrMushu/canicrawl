@@ -29,43 +29,17 @@ Disallow: /video/embed/
 Disallow: /video/iframe/
 Disallow: /zephr/
 Crawl-delay: 1
-Allow: /
 
-User-agent: BingBot
-Content-signal: search=yes, ai-input=no, ai-train=no
-Disallow: /search/?*q=
-Disallow: /video/embed/
-Disallow: /video/iframe/
-Disallow: /zephr/
-Crawl-delay: 1
-Allow: /
-
+User-agent: bingbot
 User-agent: DuckDuckBot
-Content-signal: search=yes, ai-input=no, ai-train=no
-Disallow: /search/?*q=
-Disallow: /video/embed/
-Disallow: /video/iframe/
-Disallow: /zephr/
-Crawl-delay: 1
-Allow: /
-
 User-agent: Googlebot
+User-agent: Slurp
 Content-signal: search=yes, ai-input=no, ai-train=no
 Disallow: /search/?*q=
 Disallow: /video/embed/
 Disallow: /video/iframe/
 Disallow: /zephr/
 Crawl-delay: 1
-Allow: /
-
-User-agent: Yahoo! Slurp
-Content-signal: search=yes, ai-input=no, ai-train=no
-Disallow: /search/?*q=
-Disallow: /video/embed/
-Disallow: /video/iframe/
-Disallow: /zephr/
-Crawl-delay: 1
-Allow: /
 
 Sitemap: https://www.theatlantic.com/sitemap.xml
 Sitemap: https://www.theatlantic.com/sponsored/sitemap.xml

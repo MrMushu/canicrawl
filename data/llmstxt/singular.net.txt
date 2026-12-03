@@ -625,6 +625,7 @@ Used by leading mobile-first and enterprise brands, Singular provides actionable
 - [How Ecosia put privacy first with Singular](https://www.singular.net/case-study/how-ecosia-put-privacy-first-with-singular/): We sat down with Maria Brigida Deleonardis, Paid Growth Lead at Ecosia, to discuss why they partnered with Singular to...
 - [How East Side Games streamlined UA‑creative collaboration with Creative IQ](https://www.singular.net/case-study/east-side-games-creative-iq/)
 - [How Gameloft made its PC and console ad spend measurable with Singular](https://www.singular.net/case-study/how-gameloft-made-90-of-its-pc-and-console-ad-spend-measurable-with-singular/)
+- [How A Thinking Ape turns creative data into product decisions](https://www.singular.net/case-study/how-a-thinking-ape-turns-creative-data-into-product-decisions/)
 - [How Eightpoint significantly improved attribution accuracy for 30+ apps by migrating to Singular](https://www.singular.net/case-study/eightpoint-app-migration-singular/)
 - [Gamelight migrated to Singular, connected 65 ad networks, and cut 6 hours of weekly reporting, without losing a single data point.](https://www.singular.net/case-study/gamelight-user-acquisition-scaling/)
 - [Instabridge unlocks viral creative performance with Singular’s Creative IQ](https://www.singular.net/case-study/instabridge-creative-iq/)
@@ -1608,6 +1609,7 @@ You can't win in the hyper-competitive mobile market without good mobile app ret
 ## Case Study
 
 Naranja X, an Argentine fintech, switched MMPs to Singular and found the migration much less painful than expected. Mauro Montauti explains why technical support through the move decided it, and what changed for his team.
+
 
 
 

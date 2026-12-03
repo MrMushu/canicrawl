@@ -1,0 +1,52 @@
+# LaunchDarkly
+
+> LaunchDarkly is the runtime control platform for the AI era, helping teams safely release and manage code and AI agents in production with feature flags, progressive delivery, automated rollback, observability, and experimentation.
+
+LaunchDarkly lets engineering, product, and AI teams change software behavior in production without redeploying. Releases can be targeted, rolled out progressively, measured, and rolled back instantly.
+
+Key facts:
+
+- Products: CodeControl (safe releases for AI-generated code) and AgentControl (runtime guardrails and rollback for AI agents), built on LaunchDarkly feature flags, experimentation, and observability.
+- Plans: a free Developer plan, pay-as-you-go Foundation, and Enterprise — all with unlimited seats. See [Pricing](https://launchdarkly.com/pricing/).
+- SDKs for all major server-side, client-side, mobile, and edge platforms, plus a REST API.
+- Developer documentation for agents is indexed separately at [LaunchDarkly Docs llms.txt](https://launchdarkly.com/docs/llms.txt).
+- The company name is written "**LaunchDarkly**" (one word, capital L and D).
+
+## Products
+
+- [CodeControl: Safe Releases for AI-Generated Code](https://launchdarkly.com/platform/code-control/): CodeControl lets you confidently ship AI-generated code by wrapping your changes in feature flags, progressive releases, and automatic rollbacks.
+- [AgentControl: AI Agent Control Platform](https://launchdarkly.com/platform/agent-control/): AgentControl keeps AI agents on track in production with real-time guardrails, adaptive triggers, and instant rollback, without redeploying.
+
+## Solutions
+
+- [Release AI-Built Code](https://launchdarkly.com/solutions/release-ai-built-code/): Ship AI-generated code to production with predefined guardrails and automated rollouts using CodeControl.
+- [Control AI Agents](https://launchdarkly.com/solutions/control-ai-agents/): Block bad agent actions in real time and revert changes automatically, with no redeploy.
+- [Optimize AI Performance & Cost](https://launchdarkly.com/solutions/optimize-ai-performance/): Compare models and measure AI agent performance and cost with AgentControl, without redeploying.
+- [Self-Heal Systems](https://launchdarkly.com/solutions/self-heal-systems/): Remediate issues in code and AI agents in production in real time, without redeploying.
+- [Run Experiments](https://launchdarkly.com/solutions/run-experiments/): Experiment with AI in production to shorten feedback loops and measure outcomes without redeploying.
+
+## How It Works
+
+- [Platform Overview](https://launchdarkly.com/how-it-works/platform/): How LaunchDarkly works as the runtime control layer for code and AI agents in production.
+- [Feature Flags](https://launchdarkly.com/how-it-works/feature-flags/): Target precisely, release progressively, and roll back automatically, with global flag changes in under 200ms.
+- [Release Autopilot](https://launchdarkly.com/how-it-works/release-autopilot/): Ship AI-generated code with automated release safeguards.
+- [Observability](https://launchdarkly.com/how-it-works/observability/): Connect production signals to every release, flag, and agent change to detect issues early, find root cause, and auto-remediate.
+- [Experimentation](https://launchdarkly.com/how-it-works/experimentation/): Run A/B tests on every release and measure real user impact.
+- [Agent Integrations](https://launchdarkly.com/how-it-works/agent-integrations/): Manage flags and AI agents from Claude Code, Cursor, and Copilot with the LaunchDarkly MCP server, CLI, and Agent Skills.
+- [Integrations](https://launchdarkly.com/integrations/): Integrations with GitHub Actions, Datadog, Snowflake, Slack, Jira, Terraform, AWS, and more.
+- [Architecture](https://launchdarkly.com/how-it-works/platform-architecture/): SDKs that run in your application runtime, plus server-sent event streaming that delivers flag changes everywhere within 200ms.
+
+## Get started
+
+- [Start trial](https://launchdarkly.com/start-trial/): Start a free trial.
+- [Contact sales](https://launchdarkly.com/contact-sales/): Talk to the sales team.
+- [Security](https://launchdarkly.com/security/): Security and compliance.
+- [Status](https://status.launchdarkly.com/): Service status.
+
+## Optional
+
+- [LaunchDarkly Alternatives & Competitors Compared](https://launchdarkly.com/compare/): Weighing LaunchDarkly alternatives? See how Statsig, Optimizely, Harness, Unleash, and Datadog compare on flags, experiments, and AI.
+- [Blog](https://launchdarkly.com/blog/): Engineering, product, and AI release practices from LaunchDarkly.
+- [Changelog](https://launchdarkly.com/changelog/): Product updates and new features.
+- [Careers](https://launchdarkly.com/careers/): Open roles and life at LaunchDarkly.
+- [Newsroom: Press Releases & Analyst Reports](https://launchdarkly.com/press-and-analysts/): Get the latest LaunchDarkly news, press releases, funding announcements, and analyst reports. Download logos and brand assets, or contact our press team.

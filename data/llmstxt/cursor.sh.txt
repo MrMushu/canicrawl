@@ -358,6 +358,8 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [Models — Claude Opus 5.5](https://docs.grok.com/build/agents-window/models/claude-opus-5-5.md)
 - [Models — Gemini 4 Carbon](https://docs.grok.com/build/agents-window/models/gemini-4-carbon.md)
 - [Models — Muse Wonder](https://docs.grok.com/build/agents-window/models/muse-wonder.md)
+- [Models — GPT-6.2 Astra](https://docs.grok.com/build/agents-window/models/gpt-6-2-astra.md)
+- [Models — GPT-6.2 Sol](https://docs.grok.com/build/agents-window/models/gpt-6-2-sol.md)
 - [Plans and pricing](https://docs.grok.com/build/agents-window/account/teams/pricing.md)
 - [Plans and pricing — Pooled usage](https://docs.grok.com/build/agents-window/enterprise/pooled-usage.md)
 - [Plans and pricing — Legacy Grok Build plans](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans.md)

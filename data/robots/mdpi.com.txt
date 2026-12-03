@@ -99,8 +99,6 @@ Disallow: /journal/numbertheory$
 Disallow: /journal/numbertheory/*
 Disallow: /journal/afsd$
 Disallow: /journal/afsd/*
-Disallow: /journal/mutation$
-Disallow: /journal/mutation/*
 Disallow: /journal/xscience$
 Disallow: /journal/xscience/*
 Disallow: /journal/epilepsy$
@@ -211,6 +209,10 @@ Disallow: /journal/lightweightmater$
 Disallow: /journal/lightweightmater/*
 Disallow: /journal/wireltech$
 Disallow: /journal/wireltech/*
+Disallow: /journal/radiolres$
+Disallow: /journal/radiolres/*
+Disallow: /journal/afm$
+Disallow: /journal/afm/*
 Sitemap: https://www.mdpi.com/sitemap.xml
 Sitemap: https://www.mdpi.com/sitemap-static.xml
 Sitemap: https://www.mdpi.com/sitemap/sitemap.books.xml

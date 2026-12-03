@@ -49,6 +49,7 @@ Allow: /promotion/service/prime/tech-foresight/casestudies/case_002/$
 Allow: /promotion/service/prime/tech-foresight/casestudies/case_003/$
 Allow: /promotion/service/prime/veritas/$
 Allow: /promotion/service/prime/veritas/casestudies/case_001/$
+Allow: /promotion/service/nikkei_app/$
 
 User-agent: CCBot
 Disallow: /

@@ -91,7 +91,14 @@ Disallow: /jobs/*&cl=
 Disallow: /jobs/*?edu=
 Disallow: /jobs/*&edu=
 
-# PSP pagination test 11/20
+# PSP pagination
+Disallow: /jobs/*page=4
+Disallow: /jobs/*page=5
+Disallow: /jobs/*page=6
+Disallow: /jobs/*page=7
+Disallow: /jobs/*page=8
+Disallow: /jobs/*page=9
+Disallow: /jobs/*page=10
 Disallow: /jobs/*page=11
 Disallow: /jobs/*page=12
 Disallow: /jobs/*page=13

@@ -1285,6 +1285,7 @@
 - [Building the future of secure federal identity governance: FedRAMP milestones](https://www.okta.com/blog/product-innovation/okta-iga-for-federal-identity-security-fabric)
 - [What is identity governance and administration?](https://www.okta.com/blog/identity-security/identity-governance-and-administration)
 - [Analyzing how attackers use agentic offensive frameworks | Threat Intelligence](https://www.okta.com/blog/threat-intelligence/how-attackers-use-agentic-offensive-frameworks)
+- [Built for scale: Okta Workflows Dedicated Infrastructure now Generally Available](https://www.okta.com/blog/product-innovation/okta-workflows-dedicated-infrastructure-generally-available)
 - [How Okta Workflows scales enterprise IT and security operations](https://www.okta.com/blog/customers-and-partners/okta-workflows-identity-security)
 - [Securing human and agentic identity: Enterprise frameworks for 2027 and beyond](https://www.okta.com/blog/customers-and-partners/securing-human-agentic-identity-oktane-2026)
 - [How Okta Identity Governance helps you see, define, and control your entitlements](https://www.okta.com/blog/product-innovation/okta-identity-governance-entitlement-management)

@@ -53,6 +53,7 @@ DigitalOcean is a cloud platform for building, deploying and scaling application
 - [Model Library](https://www.digitalocean.com/products/model-library): Explore DigitalOcean Model Library. Compare models: OpenAI, Anthropic, Meta. Test in Model Playground. Deploy with Serverless or Dedicated Inference.
 - [Networking](https://www.digitalocean.com/products/networking): Excellent worldwide connectivity, robust networking products, Tier-1 bandwidth, and redundant 40G hypervisor connections.
 - [Partner Network Connect](https://www.digitalocean.com/products/networking/partner-network-connect)
+- [Secrets Manager](https://www.digitalocean.com/products/secrets): DigitalOcean Secrets Manager stores API keys, database credentials, and tokens in one place, with IAM access control and audit logs.
 - [Spaces](https://www.digitalocean.com/products/spaces): S3-compatible object storage with a built-in CDN that makes scaling easy, reliable, and affordable.
 - [Network File Storage](https://www.digitalocean.com/products/storage/network-file-storage): Simplify storage for data-heavy workloads with managed, high-performance NFS. Supports AI/ML, POSIX shares, snapshots, backup & recovery.
 - [Support](https://www.digitalocean.com/products/support): Open support requests, compare support plans and find troubleshooting articles for your DigitalOcean account and infrastructure.
@@ -81,6 +82,7 @@ DigitalOcean is a cloud platform for building, deploying and scaling application
 - [Managed Databases pricing](https://www.digitalocean.com/pricing/managed-databases)
 - [Microvms pricing](https://www.digitalocean.com/pricing/microvms)
 - [Network File Storage pricing](https://www.digitalocean.com/pricing/network-file-storage)
+- [Secrets pricing](https://www.digitalocean.com/pricing/secrets)
 - [Spaces Object Storage pricing](https://www.digitalocean.com/pricing/spaces-object-storage)
 - [Support pricing](https://www.digitalocean.com/pricing/support)
 - [Uptime Monitoring pricing](https://www.digitalocean.com/pricing/uptime-monitoring)

@@ -48,7 +48,7 @@ Disallow: */profile/ranks_badges?*forum_origin=*
 Disallow: */jobs?*
 Disallow: */jobs/apply/*
 Disallow: /web?*
-Disallow: /odoo
+Disallow: /odoo$
 Disallow: */appointment*?*domain=*
 Disallow: */appointment/*?timezone*
 Disallow: */customers?tag_id*
