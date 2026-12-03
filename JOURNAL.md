@@ -1632,3 +1632,15 @@ Verified: build 1,096 pages; dist/digest/13/ in the sitemap and on /digest/; rss
 **Ring: CC-53 (done, no code change).** Verified: local build gives 1,097 pages on snapshot 2026-12-02. Live `/` and `/changelog/` each returned HTTP 200 and are byte-identical to local dist/ (checked before any push).
 
 **Next:** CC-50 (digest #15, window 11-30..12-06, due ~12-06). Note the 12-01 gap in the digest's coverage caveat.
+
+## 2026-12-03 — Ops: 12-03 runs green and live; launchdarkly.com llms.txt; CC-54 parity
+
+**USER-NEEDED (standing, nothing new):** the CC-46 Pages deploy fault (the 12-02 16:15 shortsupply push run failed again, while every scheduled deploy since then has been green); CC-44 + CC-16 (methodology); CC-24 (panel); SS-7 (ShortSupply digest); the tracked-bot question. When a day's scheduled run is missing, recovering it still needs a same-day workflow_dispatch by the user.
+
+**Crons:** the canicrawl 12-03 schedule run (created 07:17 UTC) and the shortsupply 12-03 schedule run (08:17 UTC) both concluded `success`, deploy included. githubstatus indicator `none`.
+
+**Changelog:** 749 → 750. One entry: **launchdarkly.com published an llms.txt** (12-03). There are still no robots.txt verdict flips since 11-25. Bank this for digest #15 as a quiet week.
+
+**Ring: CC-54 (done, no code change).** Verified: local build gives 1,097 pages on snapshot 2026-12-03. Live `/`, `/changelog/` and `/site/launchdarkly.com/` each returned HTTP 200 and are byte-identical to local dist/.
+
+**Next:** CC-50 (digest #15, window 11-30..12-06, due ~12-06). It should mention the 12-01 coverage gap and the launchdarkly llms.txt.
