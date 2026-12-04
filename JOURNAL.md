@@ -1644,3 +1644,15 @@ Verified: build 1,096 pages; dist/digest/13/ in the sitemap and on /digest/; rss
 **Ring: CC-54 (done, no code change).** Verified: local build gives 1,097 pages on snapshot 2026-12-03. Live `/`, `/changelog/` and `/site/launchdarkly.com/` each returned HTTP 200 and are byte-identical to local dist/.
 
 **Next:** CC-50 (digest #15, window 11-30..12-06, due ~12-06). It should mention the 12-01 coverage gap and the launchdarkly llms.txt.
+
+## 2026-12-04 — Ops: 12-04 runs green (8.5 h late) and live; no flips; CC-55 parity
+
+**USER-NEEDED (standing, nothing new):** the CC-46 Pages deploy fault (the 12-03 16:14 canicrawl push run failed; the 12-04 scheduled deploy after it was green, so the site is current); CC-44 + CC-16 (methodology); CC-24 (panel); SS-7 (ShortSupply digest). Recovering a missing scheduled run still needs a same-day workflow_dispatch by the user.
+
+**Crons:** the canicrawl 12-04 schedule run was created at 14:49 UTC and the shortsupply one at 15:22 UTC, about 8.5 hours after the cron time. Both concluded `success`, deploy included. githubstatus indicator `none`. The 12-03 16:14 canicrawl push run (yesterday's ops commit) concluded `failure`; logs need auth, so the step was not read, but it matches the CC-46 pattern and the later scheduled deploy superseded it.
+
+**Changelog:** 750 → 750, no entries for 12-04. There are still no verdict flips since 11-25. Raw diffs banked into CC-50: lemonde.fr added `Disallow: /` groups for OctenSearchBot, RiverBot and SperidLabsResearchCrawler; wikihow.com added `Disallow: /` groups for Amzn-SearchBot and Amzn-User (none tracked, so no flip). yelp.com added a 14-name search/social group with /events/ path rules, tripadvisor.com dropped `adidxbot`, perplexity.ai added `/cos/` disallows; the rest is housekeeping (dell, etsy, kayak, meta, pinterest/pinimg, vercel sitemap, wordpress). llms.txt bodies changed at agora.io (+892 lines), cisco.com (+253), okta, fiverr, singular and others, with no presence change.
+
+**Ring: CC-55 (done, no code change).** Verified before any push: local build gives 1,097 pages on snapshot 2026-12-04, git clean after it. Live `/`, `/changelog/`, `/site/wikihow.com/` and `/site/lemonde.fr/` each returned HTTP 200 and are byte-identical to local dist/. The coverage line reads "100 daily snapshots from 2026-08-25 to 2026-12-04. Missing: 2026-11-09, 2026-12-01". Not checked: a real-browser render.
+
+**Next:** CC-50 (digest #15, window 11-30..12-06, due ~12-06). A quiet-week issue: the 12-01 gap, launchdarkly llms.txt, the 11-30 first-time-readable domains, and the lemonde/wikihow additions.
