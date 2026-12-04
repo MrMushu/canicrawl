@@ -41,12 +41,11 @@ Mistral AI is the European sovereign AI lab. Its catalog pairs the open-weight f
 
 ## Solutions by industry
 - [Financial services](https://mistral.ai/industry/financial-services/), [cybersecurity](https://mistral.ai/industry/cybersecurity/), [manufacturing](https://mistral.ai/industry/manufacturing/), [public sector](https://mistral.ai/industry/public-sector/), [all industries](https://mistral.ai/industry/)
-- [Coding](https://mistral.ai/solutions/coding/), [AI for Citizens](https://mistral.ai/solutions/ai-for-citizens) (sovereign AI for governments), [custom model training](https://mistral.ai/solutions/custom-model-training), [document AI](https://mistral.ai/solutions/document-ai), [AI transformation](https://mistral.ai/ai-transformation)
+- [Coding](https://mistral.ai/solutions/coding/), [AI for Citizens](https://mistral.ai/solutions/ai-for-citizens) (sovereign AI for governments), [custom model training](https://mistral.ai/solutions/custom-model-training), [document AI](https://mistral.ai/solutions/document-ai)
 
 ## Enterprise, developers, and support
 - [Pricing](https://mistral.ai/pricing): Free, Pro at $14.99/mo, Team at $24.99/user/mo, Enterprise custom.
 - [Partners](https://mistral.ai/partners): cloud providers (AWS, Azure, Google Cloud, Outscale), data and integration partners (Snowflake, Cloudera, SAP, MongoDB, IBM), NVIDIA, HUMAIN, Mozilla, Microsoft.
-- [Enterprise SLA](https://mistral.ai/terms/enterprise-service-level-and-support-schedule): uptime guarantees (up to 99.9%) and support tiers.
 - [Documentation](https://docs.mistral.ai), [Console / La Plateforme](https://console.mistral.ai), [Help Center](https://help.mistral.ai), [Trust Center](https://trust.mistral.ai), [Status page](https://status.mistral.ai)
 
 ## News and research

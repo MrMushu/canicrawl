@@ -207,6 +207,8 @@ New Relic provides comprehensive observability solutions for modern software tea
 - [New Relic Advance On Demand](https://newrelic.com/event/new-relic-advance-on-demand): Start your superhuman era with AI and observability on your side. Watch our flagship event, New Relic Advance, for keynotes, customer POV, and demos. 
 ## Quickstarts
 
+- [Linux (OpenTelemetry Collector)](https://newrelic.com/instant-observability/linux-otel): Your Linux hosts are the foundation everything else runs on. Losing visibility
+- [Windows (OpenTelemetry Collector)](https://newrelic.com/instant-observability/windows-otel): Your Windows hosts are the foundation everything else runs on. Losing visibility
 - [OpenAI Observability](https://newrelic.com/instant-observability/openai): Monitor your GPT-3 and GPT-4 Application Usage in New Relic
 - [MongoDB (Prometheus)](https://newrelic.com/instant-observability/mongodb-prometheus): MongoDB enables the unlimited virtual scaling of applications. Utilities like mongostat and mongotop offer immediate results but fail to provide insights into t...
 - [Amazon CloudFront web logs](https://newrelic.com/instant-observability/amazon-cloudfront-web-logs): Speeds up the distribution of web content served from Amazon Web Services.

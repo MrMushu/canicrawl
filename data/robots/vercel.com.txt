@@ -9,6 +9,7 @@ Allow: /api/model-og*
 Allow: /api/community-og*
 Allow: /api/survey-og*
 Allow: /api/www/avatar/*
+Allow: /api/v1/integrations/assets/*
 
 Disallow:
 Disallow: /api/
@@ -24,4 +25,4 @@ Disallow: /invites/
 
 
 
-Sitemap: https://vercel.com/sitemap.xml
+Sitemap: https://vercel.com/crawled-sitemap.xml

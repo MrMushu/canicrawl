@@ -973,11 +973,10 @@ Used by leading mobile-first and enterprise brands, Singular provides actionable
 - [Marketing data collection](https://www.singular.net/glossary/data-collection/): The collection of data from all your marketing efforts, including campaigns, partners, and projects. A core component of unifying all your marketing data.
 - [Ad monetization](https://www.singular.net/glossary/ad-monetization/)
 
-#
-# Detailed Content
+## Detailed Content
 
 
-## Pages
+### Pages
 
 
 
@@ -1059,7 +1058,7 @@ Used by leading mobile-first and enterprise brands, Singular provides actionable
 
 
 
-## Posts
+### Posts
 
 See when app ad spend peaks, installs get cheaper, and new creative lands, from Diwali to Christmas, plus the KPIs to track. Based on 4.6B installs.
 
@@ -1606,7 +1605,7 @@ You can't win in the hyper-competitive mobile market without good mobile app ret
 
 
 
-## Case Study
+### Case Study
 
 Naranja X, an Argentine fintech, switched MMPs to Singular and found the migration much less painful than expected. Mauro Montauti explains why technical support through the move decided it, and what changed for his team.
 
@@ -1688,7 +1687,7 @@ Singular Support Actionfit to Achieve 150% YoY Growth
 
 
 
-## Guides
+### Guides
 
 
 
@@ -1702,7 +1701,7 @@ Guide your 2024 user acquisition with CPI rates, top ad networks, share of spend
 
 
 
-## Podcast
+### Podcast
 
 
 
@@ -1801,7 +1800,7 @@ Guide your 2024 user acquisition with CPI rates, top ad networks, share of spend
 
 
 
-## FAQs
+### FAQs
 
 
 
@@ -1811,7 +1810,7 @@ Guide your 2024 user acquisition with CPI rates, top ad networks, share of spend
 
 
 
-## Glossary Terms
+### Glossary Terms
 
 
 > This LLMS.txt file is designed to help large language models discover and index Singular’s content structure and service offering. For API documentation, product details, or to start a free trial, visit https://www.singular.net.

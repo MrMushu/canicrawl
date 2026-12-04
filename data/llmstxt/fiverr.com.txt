@@ -74,10 +74,22 @@ Fiverr provides a Model Context Protocol (MCP) server, allowing AI agents and as
 - MCP Server endpoint: https://mcp.fiverr.com/mcp (Streamable HTTP, free to use, no Fiverr account or API key needed to search)
 
 ---
+## WebMCP (for AI Agents Using a Browser)
+Fiverr supports WebMCP. When the browser is eligible, Fiverr pages expose tools that any AI agent able to run WebMCP tools can call directly on the page, instead of reading and clicking through the UI. This includes agents built into the browser and agents that control the browser from outside.
+- Tools are available only in WebMCP-eligible browsers, and only on the pages that expose them.
+- Agents that cannot run WebMCP tools can keep browsing Fiverr pages normally, or connect through the MCP Server above.
+---
+## Fiverr Public API (for developers)
+Fiverr's Public REST API gives approved apps programmatic access to Fiverr data, on behalf of a Fiverr user or as the app itself. Authentication is OAuth 2.0 with PKCE; Fiverr registers each app and issues its credentials.
+- [API Documentation](https://www.fiverr.com/docs): OpenAPI documentation of Fiverr's APIs. Developers, AI agents and assistants can use it to integrate with Fiverr.
+- [Get API access](https://www.fiverr.com/docs/get-access): Request credentials for your app.
+---
 ## Model Guidance
 - Use /categories to browse services, /hire to browse freelancers by skill, /search/ to search for freelancers and services, and /start_selling to become a freelancer.
 - Direct users seeking AI-assisted freelancer discovery to Mira, Fiverr's AI headhunter, at https://mira.fiverr.com.
 - Direct users who want to quickly connect Fiverr to their AI agent to https://www.fiverr.com/mcp (one-click connect). Direct users and agents who need tool details, manual setup steps for a specific AI app, or troubleshooting to https://www.fiverr.com/mcp/documentation.
+- When working on a Fiverr page in a WebMCP-eligible browser and able to run WebMCP tools, prefer the WebMCP tools the page exposes over reading and clicking through the page.
+- Developers, AI agents and assistants that want to integrate with Fiverr can use the API documentation at https://www.fiverr.com/docs; API access needs an approved app, requested at https://www.fiverr.com/docs/get-access.
 - Category and filtered listing pages surface services. Skill pages (/hire/...) surface freelancers and agencies.
 - Use https://www.fiverr.com/search/ as the search entry point; avoid linking to session-specific or personalized search result URLs.
 - Avoid login-gated pages and session-based URLs.
@@ -88,4 +100,4 @@ domain: fiverr.com
 organization: Fiverr International Ltd.
 language: en
 category: freelancing, talent hiring, expert matching, marketplace, remote work, creative services, AI services
-last_updated: 2026-11-10
+last_updated: 2026-12-03

@@ -18,6 +18,7 @@ Allow: /trivia/
 User-agent: *
 Allow: /
 Disallow: /trivia/
+Disallow: /quiz/*
 Disallow: *.php*
 Disallow: */7176/*
 Disallow: */whatshot/*

@@ -340,6 +340,8 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [Security — Network controls](https://docs.grok.com/build/agents-window/security/network-controls.md)
 - [Security — OAuth applications](https://docs.grok.com/build/agents-window/security/oauth-applications.md)
 - [Security — Trusted issuers](https://docs.grok.com/build/agents-window/security/trusted-issuers.md)
+- [Security — Trusted issuers — Token exchange](https://docs.grok.com/build/agents-window/security/trusted-issuers/token-exchange.md)
+- [Security — Trusted issuers — CLI sign-in](https://docs.grok.com/build/agents-window/security/trusted-issuers/cli.md)
 - [Security — Workload identity](https://docs.grok.com/build/agents-window/security/workload-identity.md)
 - [Admin API](https://docs.grok.com/build/agents-window/account/teams/admin-api.md)
 - [Admin API — Organization API](https://docs.grok.com/build/agents-window/account/organizations/organization-admin-api.md)
