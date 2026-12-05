@@ -1,7 +1,7 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "filesScanned": 624,
- "distinctTokens": 2855,
+ "distinctTokens": 2857,
  "aiCandidates": [
   {
    "token": "Ai2Bot-Dolma",
@@ -280,6 +280,16 @@
     "academia.edu",
     "chatgpt.com",
     "launchpad.net"
+   ],
+   "aiHint": true
+  },
+  {
+   "token": "Google-GeminiNotebook",
+   "sites": 3,
+   "sample": [
+    "capcut.com",
+    "lefigaro.fr",
+    "lemonde.fr"
    ],
    "aiHint": true
   },
@@ -666,16 +676,6 @@
    "aiHint": false
   },
   {
-   "token": "Google-NotebookLM",
-   "sites": 25,
-   "sample": [
-    "amazon.ca",
-    "amazon.co.jp",
-    "amazon.co.uk"
-   ],
-   "aiHint": false
-  },
-  {
    "token": "Amzn-SearchBot",
    "sites": 24,
    "sample": [
@@ -687,6 +687,16 @@
   },
   {
    "token": "Devin",
+   "sites": 24,
+   "sample": [
+    "amazon.ca",
+    "amazon.co.jp",
+    "amazon.co.uk"
+   ],
+   "aiHint": false
+  },
+  {
+   "token": "Google-NotebookLM",
    "sites": 24,
    "sample": [
     "amazon.ca",

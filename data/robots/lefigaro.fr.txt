@@ -58,25 +58,19 @@ Allow: /bons-plans
 Allow: /elections/resultats
 Disallow: /
 
-User-agent: Claude-Web
-Allow: /voyages
-Allow: /bons-plans
-Allow: /elections/resultats
-Disallow: /
-
 User-agent: Claude-User
 Allow: /voyages
 Allow: /bons-plans
 Allow: /elections/resultats
 Disallow: /
 
-User-agent: GoogleAgent-Mariner
+User-agent: Google-Agent
 Allow: /voyages
 Allow: /bons-plans
 Allow: /elections/resultats
 Disallow: /
 
-User-agent: Google-NotebookLM
+User-agent: Google-GeminiNotebook
 Allow: /voyages
 Allow: /bons-plans
 Allow: /elections/resultats
@@ -98,12 +92,6 @@ User-agent: Gemini-Deep-Research
 Allow: /voyages
 Allow: /bons-plans
 Allow: /elections/resultats
-Disallow: /
-
-User-agent: CloudVertexBot
-Disallow: /
-
-User-agent: anthropic-ai
 Disallow: /
 
 User-agent: CCBot
@@ -503,6 +491,9 @@ Disallow: /
 User-agent: Webzio-Extended
 Disallow: /
 
+User-agent: WOXABot
+Disallow: /
+
 User-agent: WWW-Collector-E
 Disallow: /
 
@@ -578,6 +569,9 @@ User-agent: CopyRightCheck
 Disallow: /
 
 User-agent: Corporama
+Disallow: /
+
+User-agent: CorporateResearch
 Disallow: /
 
 User-agent: Digimind

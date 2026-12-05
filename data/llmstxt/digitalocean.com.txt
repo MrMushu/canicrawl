@@ -24,7 +24,7 @@ DigitalOcean is a cloud platform for building, deploying and scaling application
 - [Block Storage](https://www.digitalocean.com/products/block-storage): Network-based block devices that provide additional data storage for Droplets.
 - [Cloud Firewalls](https://www.digitalocean.com/products/cloud-firewalls): Network-based, stateful firewalls that restrict traffic to Droplets.
 - [Cloud Security Posture Management](https://www.digitalocean.com/products/cloud-security-posture-management)
-- [Cloudways](https://www.digitalocean.com/products/cloudways)
+- [Cloudways](https://www.digitalocean.com/products/cloudways): Get hosting that won't keep you up at night. Cloudways is fully managed VPS hosting, so you can focus on what matters most.
 - [Container Registry](https://www.digitalocean.com/products/container-registry): Use DigitalOcean's container registry to store and manage private container images for rapid deployment to Kubernetes.
 - [Data Services](https://www.digitalocean.com/products/data-services)
 - [DDoS Protection](https://www.digitalocean.com/products/ddos-protection): Always-on protection from distributed denial-of-service (DDoS) attacks for applicable DigitalOcean resources.
@@ -32,7 +32,7 @@ DigitalOcean is a cloud platform for building, deploying and scaling application
 - [Droplets CPU Optimized](https://www.digitalocean.com/products/droplets/cpu-optimized): The CPU-Optimized Droplet plans, one of the Droplet plan families alongside Basic, General Purpose and Memory-Optimized.
 - [Functions](https://www.digitalocean.com/products/functions)
 - [GPU Droplets](https://www.digitalocean.com/products/gpu-droplets)
-- [Identity Access Management](https://www.digitalocean.com/products/identity-access-management): Identity and access management for securing access to DigitalOcean infrastructure.
+- [Identity and Access Management](https://www.digitalocean.com/products/identity-access-management): Help secure your infrastructure with robust identity and access management
 - [AI Inference Engine](https://www.digitalocean.com/products/inference-engine): AI models with DigitalOcean's Inference Engine. Access serverless, batch, and dedicated inference with one API across text, image, audio, and video.
 - [Insights](https://www.digitalocean.com/products/insights): Detect, investigate, and monitor your agents, applications, and infrastructure in one place, with built-in telemetry from supported DigitalOcean products.
 - [Knowledge Bases](https://www.digitalocean.com/products/knowledge-bases)

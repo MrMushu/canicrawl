@@ -237,7 +237,6 @@ Sitemap: https://www.agora.io/sitemap.xml
 - [Upduo](https://www.agora.io/en/customers/upduo.md)
 - [VLMedia](https://www.agora.io/en/customers/vlmedia.md)
 - [Welcome](https://www.agora.io/en/customers/welcome.md)
-- [Whatnot](https://www.agora.io/en/customers/whatnot.md)
 
 ### Partners
 
@@ -554,10 +553,12 @@ Sitemap: https://www.agora.io/sitemap.xml
 - [Extensions Marketplace: How to Add Voice FX to Your Android Application Using Agora and Synervoz](https://www.agora.io/en/blog/extensions-marketplace-how-to-add-voice-fx-to-your-android-application-using-agora-and-synervoz.md)
 - [Fast Company’s World Changing Ideas 2022 - Agora’s Real-Time Engagement Platform](https://www.agora.io/en/blog/fast-companys-world-changing-ideas-2022-agoras-real-time-engagement-platform.md)
 - [Flexible, Simple, Powerful: Introducing SDK 4.0 for Voice and Video](https://www.agora.io/en/blog/flexible-simple-powerful-introducing-sdk-4-0-for-voice-and-video.md)
+- [From Big Game Sunday to Black Friday](https://www.agora.io/en/blog/from-big-game-sunday-to-black-friday.md)
 - [From Dark Matter to Voice AI: Deepgram’s Journey to Speech Recognition](https://www.agora.io/en/blog/from-dark-matter-to-voice-ai-deepgrams-journey-to-speech-recognition.md)
 - [From Idea to AI App: How Dify Simplifies AI Development](https://www.agora.io/en/blog/from-idea-to-ai-app-how-dify-simplifies-ai-development.md)
 - [From Live Captions to LLM Integration: Use Cases for Real-Time Speech to Text](https://www.agora.io/en/blog/from-live-captions-to-llm-integration-use-cases-for-real-time-speech-to-text.md)
 - [Gemini 3.8 Live vs. Extended Thinking: Which Is Better for Voice AI](https://www.agora.io/en/blog/gemini-3-8-live-vs-extended-thinking-which-is-better-for-voice-ai.md)
+- [Gemini 4 Live: Fast Enough to Talk, Smart Enough to Think](https://www.agora.io/en/blog/gemini-4-live-fast-enough-to-talk-smart-enough-to-think.md)
 - [Gemini Transcribe Is Getting Better at Hearing What Actually Matters](https://www.agora.io/en/blog/gemini-transcribe-is-getting-better-at-hearing-what-actually-matters.md)
 - [Get Started with Agora RESTful APIs](https://www.agora.io/en/blog/get-started-with-agora-restful-apis.md)
 - [Getting Started with Agora Engine and Magic Leap 2](https://www.agora.io/en/blog/getting-started-with-agora-engine-and-magic-leap-2.md)

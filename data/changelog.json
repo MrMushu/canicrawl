@@ -5891,6 +5891,22 @@
    "kind": "llmstxt",
    "from": false,
    "to": true
+  },
+  {
+   "date": "2026-12-05",
+   "domain": "lefigaro.fr",
+   "kind": "bot-flip",
+   "bot": "anthropic-ai",
+   "from": "blocked",
+   "to": "restricted"
+  },
+  {
+   "date": "2026-12-05",
+   "domain": "lefigaro.fr",
+   "kind": "bot-flip",
+   "bot": "Claude-Web",
+   "from": "blocked",
+   "to": "restricted"
   }
  ]
 }
