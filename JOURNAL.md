@@ -1672,3 +1672,21 @@ Verified: build 1,096 pages; dist/digest/13/ in the sitemap and on /digest/; rss
 **Found, queued as CC-57:** the changelog's "Index founded. First crawl: …" line is filled from the latest snapshot, so its percentages drift daily (32.5% → 32.9% between the 12-04 and 12-05 builds). Not fixed today (one ring per session).
 
 **Next:** CC-50 (digest #15, window 11-30..12-06) once the 12-06 snapshot is in. Start that session with the live byte-compare, since green runs no longer prove delivery. Then CC-57.
+
+## 2026-12-06 — Ops: 12-06 runs green and live; digest #15 "The quietest week so far" (CC-50)
+
+**USER-NEEDED (standing, nothing new):** the CC-46 Pages deploy fault (both 12-06 05:28 UTC ops push runs concluded `failure`; the 12-06 scheduled deploys after them were green and delivered); CC-44 + CC-16 (methodology); CC-24 (panel); SS-7 (ShortSupply digest). Recovering a missing scheduled run still needs a same-day workflow_dispatch by the user.
+
+**Crons:** the canicrawl 12-06 schedule run was created at 15:38 UTC and the shortsupply one at 15:57 UTC, about 9 hours after the cron time (third late day running). Both concluded `success`. githubstatus indicator `none`. Because a green run no longer proves delivery, I byte-compared before any push: live canicrawl.com `/`, `/changelog/` and `/digest/14/` each returned HTTP 200 and matched the local 12-06 build (`Last-Modified: 06 Dec 2026 15:42:00`).
+
+**Changelog:** 752 → 752, no entries for 12-06. Raw diffs: wix.com added two comment lines pointing at its llms.txt and llms-full.txt (used in #15); meta.com one sitemap line; pinterest/pinimg and wordpress housekeeping.
+
+**Ring: CC-50, digest #15 (done).** Window 11-30..12-06, 3 changelog entries (2 lefigaro.fr flips, 1 llms.txt), the smallest window of any issue (previous low 19, issue #8, counted from changelog.json). Sections: Le Figaro's retired Anthropic tokens; four sites readable for one day on 11-30; untracked-name additions at lemonde/wikihow/people; usatoday; wix; launchdarkly; cohorts; numbers. The issue states the 12-01 gap and the 14-hour stale deploy on 12-05.
+
+**Verified:** build gives 1,098 pages on snapshot 2026-12-06. dist/digest/15/index.html exists, is in the sitemap (1) and on /digest/ (1); digest/rss.xml has 15 items; 59 of 59 internal links resolve; no `${` in the page; digests.json diff is +7 lines, 0 removed. Numbers recomputed from the 11-29 and 12-06 snapshots and the archives at d8010d4 and HEAD: blockers 209 of 644 → 210 of 643 (32.7%), all reachability (+indeed.com, +gosuslugi.ru, −stbid.ru); cohorts 4 / 28 / 2 unchanged by name; llms.txt 135 → 136; radar 2,854 → 2,857 tokens, 31 → 32 candidates (+Google-GeminiNotebook). Full receipt on the CC-50 line in OPERATIONS.md.
+
+**Correction caught while verifying:** the 12-05 bank said usatoday.com "widened" its carve-outs with new paths. The archive shows no new path: it copied its existing twelve `Allow:` paths into more groups (each now appears 12 times, was 5 or 11). The issue prints the corrected version. I also wrote "18 named groups" for focus.de in a first draft and changed it to "18 User-agent lines", which is what I counted.
+
+**Not checked:** a real-browser render of /digest/15/. Live delivery of this push is checked in the addendum.
+
+**Next:** CC-57 (the "Index founded" line drift), then CC-58 (digest #16, due ~12-13).
