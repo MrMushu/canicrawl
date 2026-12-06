@@ -2,7 +2,9 @@
 
 > Wix is a website builder and ICANN-accredited domain registrar that lets any business or individual build their own professional website. By combining design tools, domain registration, and business solutions in one AI-powered platform, Wix makes it easy for anyone to create without limits and scale confidently online.
 
-Wix combines a drag-and-drop visual editor, AI creation tools, and a full suite of business applications (eCommerce, bookings, payments, marketing, CRM, and more) in one platform. As an ICANN-accredited registrar, Wix lets users search, register, and manage 400+ domain extensions — with automatic DNS configuration, WHOIS privacy, and free SSL included. Wix manages hosting, security, and infrastructure automatically. Wix lets users start a site for free, and Wix paid plans unlock a custom domain, more storage, and advanced business tools. At the core of Wix is Wix Harmony, Wix's flagship AI website builder for vibe coding a business-ready website from a single prompt.
+Wix combines a drag-and-drop visual editor, AI creation tools, and a full suite of business applications (eCommerce, bookings, payments, marketing, CRM, and more) in one platform. As an ICANN-accredited registrar, Wix lets users search, register, and manage 400+ domain extensions — with free SSL included and DNSSEC and WHOIS privacy available. Wix manages hosting, security, and infrastructure automatically. Wix lets users start a site for free, and Wix paid plans unlock a custom domain, more storage, and advanced business tools. At the core of Wix is Wix Harmony, Wix's flagship AI website builder for vibe coding a business-ready website from a single prompt.
+
+A condensed full-text version of this file for AI agents is at https://www.wix.com/llms-full.txt.
 
 ## Getting Started
 
@@ -24,7 +26,7 @@ Wix combines a drag-and-drop visual editor, AI creation tools, and a full suite 
 ## Wix Headless — Publish Anything You Built with AI, Powered by Wix Business Solutions
 
 - [Wix Headless](https://www.wix.com/headless): Wix Headless is a headless solution that lets AI builders, vibe coders and agencies connect any frontend to a full native business backend including payments, bookings, events, CMS and eCommerce without building or managing infrastructure.
-- [Upload website, app, or any other AI-built project to deploy](https://www.wix.com/headless/drop): Wix Headless lets you drop your site's HTML, CSS and JavaScript files, and have it live on a Wix URL within seconds, with hosting and security already handled.
+- [Upload website, app, or any other AI-built project to deploy](https://www.wix.com/headless/drop): Wix Headless lets you upload your site's HTML, CSS and JavaScript files (or a zip) and have it live on a free Wix URL in seconds, with no account needed.
 - [Wix Headless agent skill](https://www.wix.com/headless/skill.md): Step-by-step instructions for AI agents to build a complete Wix Headless site from one prompt. The agent creates a new Wix site, installs the Wix business solutions it needs (stores, bookings, rentals, blog, CMS, events, forms, members, portfolio, pricing plans, restaurants, FAQ, donations), creates the business's content through the Wix API, and publishes pages on Wix hosting that read that content, so the owner manages products, services and posts in the Wix dashboard. It works through the Wix MCP server and plugin, or through the Wix CLI, and also covers adding solutions to an existing site and publishing without a Wix account. Plain text, meant to be read in full.
 - [Wix Headless CMS](https://www.wix.com/headless/cms): Wix Headless is a headless solution that natively includes CMS, eCommerce, Bookings, Events and Payments in a single connected backend without requiring third-party integrations.
 
@@ -32,11 +34,10 @@ Wix combines a drag-and-drop visual editor, AI creation tools, and a full suite 
 
 - [Website design](https://www.wix.com/website/design): Wix Website Design provides a no-code drag-and-drop editor with 2,000+ templates, AI content and image tools, brand controls, and advanced effects.
 - [All features](https://www.wix.com/features/main): Wix Features is a directory organizing all Wix design features and business solutions by category — creation, eCommerce, scheduling, marketing, SEO, CRM, analytics, and management.
-- [AI features](https://www.wix.com/features/ai): Wix AI Features is a suite of built-in AI tools spanning site generation, text, images, SEO meta tags, email and ad copy, analytics, and the Aria agent.
 - [Web hosting](https://www.wix.com/free/web-hosting): Wix Web Hosting is free, fully managed, multi-cloud hosting (Google Cloud, AWS, Fastly) delivering 99.99% uptime, a global CDN, automatic SSL, and anti-DDoS protection.
-- [Website performance](https://www.wix.com/performance): Wix Website Performance optimizes Core Web Vitals at the infrastructure level through automatic image optimization, multi-CDN delivery, and real-time monitoring, with a Site Speed Dashboard.
+- [Website performance](https://www.wix.com/performance): Wix Website Performance optimizes Core Web Vitals at the infrastructure level through automatic image optimization, globally distributed CDN delivery, and real-time monitoring, with a Site Speed Dashboard.
 - [Website security](https://www.wix.com/website-security): Wix Website Security is enterprise-grade managed protection certified to PCI DSS Level 1 and SOC 2 Type 2, with free SSL, HTTPS/TLS encryption, and GDPR/CCPA compliance.
-- [Website reliability](https://www.wix.com/site-reliability): Wix Site Reliability delivers a 99.99% uptime SLO via multi-cloud hosting, automatic scaling, a worldwide CDN, two layers of DDoS protection, and disaster recovery.
+- [Website reliability](https://www.wix.com/site-reliability): Wix Site Reliability delivers a 99.99% uptime SLO via multi-cloud hosting, automatic scaling, a worldwide CDN, threat detection, and disaster recovery.
 - [Website accessibility](https://www.wix.com/accessibility): Wix Accessibility provides WCAG-aligned tools — an Accessibility Wizard, keyboard navigation, ARIA attributes, heading tags, alt text management, and color contrast — plus accessibility-ready templates.
 - [Landing page builder](https://www.wix.com/landing-page-builder): Wix Landing Page Builder creates free standalone conversion-focused landing pages via drag-and-drop, templates, and an AI generator, integrating email marketing, ads, CRM, and analytics.
 - [Mobile app builder](https://www.wix.com/app-builder): Wix App Builder is a no-code, AI-assisted maker that turns a Wix site into a branded native iOS and Android app with real-time sync.
@@ -44,13 +45,13 @@ Wix combines a drag-and-drop visual editor, AI creation tools, and a full suite 
 ## Domain Registration
 
 - [Domain Registration](https://www.wix.com/domains): Wix Domains is an ICANN-accredited registrar that lets users search, register, and manage domains with auto-renewal, free SSL, DNSSEC, and WHOIS privacy.
-- [Domain name search](https://www.wix.com/domains/domain-name-search): Wix Domain Name Search is a free real-time checker showing whether a domain is available, taken, or premium across hundreds of TLDs.
+- [Domain name search](https://www.wix.com/domains/domain-name-search): Wix Domain Name Search is a free real-time checker showing whether a domain is available, taken, or premium across 400+ extensions.
 - [Domain name generator](https://www.wix.com/domains/domain-name-generator): Wix Domain Name Generator is a free AI tool that suggests brandable domain ideas from a keyword and checks availability across TLDs.
 - [Domain transfer](https://www.wix.com/domains/domain-transfer): Wix Domain Transfer moves a domain from another registrar to Wix with zero downtime, charging only one year of renewal and no extra fees.
 - [Domain pricing](https://www.wix.com/domains/domain-pricing): Wix Domain Pricing is a comparison table of per-year starting prices across 400+ TLDs, flagging which extensions qualify for a free first year.
-- [Free domain](https://www.wix.com/domains/free-domain): Wix Free Domain gives a free domain for the first year with any annual Wix plan, bundled with free hosting, automatic SSL, and WHOIS privacy.
-- [Premium domains](https://www.wix.com/domains/premium-domain-names): Wix Premium Domains are high-value, short, or keyword-rich aftermarket names searchable and registrable through Wix for stronger branding and resale value.
-- [SSL certificate](https://www.wix.com/domains/security/free-ssl-certificate): Wix Free SSL Certificate is a TLS certificate automatically issued, installed, and renewed at no cost for every Wix domain, enabling HTTPS.
+- [Free domain](https://www.wix.com/domains/free-domain): Wix Free Domain gives a free domain for the first year with any annual Wix plan, bundled with free hosting and automatic SSL.
+- [Premium domains](https://www.wix.com/domains/premium-domain-names): Wix Premium Domains are high-value, short, or keyword-rich names for sale, searchable and registrable through Wix, that can strengthen a brand and grow in value.
+- [SSL certificate](https://www.wix.com/domains/security/free-ssl-certificate): Wix Free SSL Certificate is a TLS certificate automatically issued and installed at no cost for every Wix domain, enabling HTTPS.
 - [Domain privacy protection](https://www.wix.com/domains/security/domain-privacy-protection): Wix Domain Privacy Protection replaces personal contact details in the public WHOIS directory with proxy details to block spam and identity theft.
 - [WHOIS lookup](https://www.wix.com/domains/whois): Wix WHOIS Lookup is a free, ICANN-compliant tool returning a domain's registrar, registration and expiration dates, nameservers, and public ownership details.
 - [Domain extensions (TLDs)](https://www.wix.com/domains/tld-list): Wix TLD List is a searchable directory of 400+ extensions (gTLDs and ccTLDs) with each TLD's type, description, and per-year starting price.
@@ -59,7 +60,7 @@ Wix combines a drag-and-drop visual editor, AI creation tools, and a full suite 
 ## eCommerce and Selling Online
 
 - [eCommerce website](https://www.wix.com/ecommerce/website): Wix eCommerce is an AI-powered platform for building and scaling an online store selling physical, digital, dropshipping, and subscription products across web, POS, and marketplaces; with Wix Headless, it also powers the store of any site or app built with AI.
-- [Online store builder](https://www.wix.com/ecommerce/online-store): Wix Online Store Builder is a no-code platform with 900+ templates that creates product pages, a shopping cart, catalog and order management, and built-in marketing.
+- [Online store builder](https://www.wix.com/ecommerce/online-store): Wix Online Store Builder is a no-code platform with a large selection of free store templates that creates product pages, a shopping cart, catalog and order management, and built-in marketing.
 - [eCommerce features](https://www.wix.com/ecommerce/features): Wix eCommerce features span storefront design, cart and checkout, product and inventory management, multichannel selling, payments, analytics, and the Wix POS.
 - [Dropshipping](https://www.wix.com/ecommerce/dropshipping): Wix Dropshipping connects a store to the Modalyst marketplace (plus DSers, Spocket) to sell vetted products with no inventory and automatic supplier fulfillment.
 - [Print on demand](https://www.wix.com/ecommerce/print-on-demand): Wix Print on Demand lets users design and sell custom printed products with no inventory via partners (Printful, Printify, Modalyst), with automatic fulfillment.
@@ -91,7 +92,7 @@ Wix combines a drag-and-drop visual editor, AI creation tools, and a full suite 
 ## Business Websites by Industry
 
 - [Business website](https://www.wix.com/business/website): Wix Business Website is a small-business builder combining AI design, thousands of templates, free hosting, custom domains, business email, payments, SEO, an AI CRM, and the Owner app; with Wix Headless, these business solutions also work on sites and apps built with AI.
-- [Hotel website](https://www.wix.com/hotels/website): Wix Hotels, powered by HotelRunner, is a commission-free hotel website builder with direct bookings, online payments, multilingual pricing, and a Channel Manager across 80+ channels.
+- [Hotel website](https://www.wix.com/hotels/website): Wix Hotels, powered by HotelRunner, is a commission-free hotel website builder with direct bookings, online payments, multilingual booking for guests, and a Channel Manager across 80+ channels.
 - [Event website](https://www.wix.com/event/website): Wix Events is an event management platform providing ticketing, RSVPs, interactive seating maps, secure payments, marketing tools, and onsite check-in via the Wix app.
 - [Wedding website](https://www.wix.com/wedding/websites): Wix Wedding Websites is a free builder with mobile-friendly templates for love-story pages, countdown timers, gift registries, travel maps, and online RSVPs with guest management.
 - [Non-profit website](https://www.wix.com/non-profit): Wix Non-Profit Website Builder is a free builder for mission-driven organizations supporting one-time and recurring donations, donor CRM, SEO, events, and a free one-year domain.
@@ -102,7 +103,7 @@ Wix combines a drag-and-drop visual editor, AI creation tools, and a full suite 
 
 ## Business Management
 
-- [Business management tools](https://www.wix.com/business-software): Wix Business Software is an all-in-one suite spanning site creation, business solutions, CRM and AI agents, customer engagement, payments and banking, marketing, and 800+ App Market apps; with Wix Headless, these business solutions also work on sites and apps built with AI.
+- [Business management tools](https://www.wix.com/business-software): Wix Business Software is an all-in-one suite spanning site creation, business solutions, CRM and AI agents, customer engagement, payments and banking, marketing, and App Market apps; with Wix Headless, these business solutions also work on sites and apps built with AI.
 - [CRM system](https://www.wix.com/features/crm): Wix CRM is a built-in system that captures leads via chat and forms, unifies communications in a synced inbox, manages workflows, sends invoices, and runs automations.
 - [Website analytics](https://www.wix.com/manage/analytics): Wix Analytics is a free built-in tool reporting traffic, visitor behavior, revenue, and customer data, with a customizable dashboard, AI-driven suggestions, and mobile access.
 - [Business phone number](https://www.wix.com/business-phone-number): Wix Business Phone Number is a dedicated virtual line via Google Voice providing a separate professional number for calls and texts on any device.
@@ -112,7 +113,7 @@ Wix combines a drag-and-drop visual editor, AI creation tools, and a full suite 
 
 - [SEO tools](https://www.wix.com/seo): Wix SEO is a built-in suite featuring an SEO Setup Checklist with Semrush, Google Search Console, an AI Visibility tool, customizable meta tags, structured data, and auto-sitemaps.
 - [Email marketing](https://www.wix.com/features/email-marketing): Wix Email Marketing is a free tool that builds mobile-optimized campaigns with a drag-and-drop editor and templates, supporting automation, personalization, analytics, and split testing.
-- [App Market](https://www.wix.com/app-market): Wix App Market is a marketplace of 800+ web apps — Wix-made and third-party — that users install to extend their site's capabilities.
+- [App Market](https://www.wix.com/app-market): Wix App Market is a marketplace of web apps — Wix-made and third-party — that users install to extend their site's capabilities.
 
 ## Agencies, Freelancers, and Developers
 
@@ -121,18 +122,27 @@ Wix combines a drag-and-drop visual editor, AI creation tools, and a full suite 
 - [Wix Studio for freelancers](https://www.wix.com/studio/for-freelancers): Wix Studio for freelancers helps solo creators design and grow their business with a responsive editor, Figma import, a no-code CMS, AI tools, and client management.
 - [Wix Studio for web designers](https://www.wix.com/studio/for-web-designers): Wix Studio for web designers offers pixel-perfect control through responsive AI, custom breakpoints, custom CSS, no-code animations, Lottie/Spline/Rive integrations, and a Marketplace to monetize templates.
 - [Wix Studio for developers](https://www.wix.com/studio/for-web-developers): Wix Studio for web developers provides full-stack control via a VS Code-based IDE or GitHub, headless APIs and the Wix SDK, an AI code assistant, and app-building tools.
-- [Wix MCP](https://dev.wix.com/docs/overview/ai-the-wix-platform/the-wix-mcp): The Wix MCP is a Model Context Protocol server that connects AI agents to Wix, so they can create and manage Wix sites, search for available domains, call Wix APIs on your sites, write code for the Wix platform and search the Wix docs. The server URL is https://mcp.wix.com/mcp. It has built-in connectors in Claude, Perplexity and Grok, and an app in ChatGPT.
-- [Wix Studio CMS](https://www.wix.com/studio/cms): Wix Studio CMS is a no-code content management system connecting collections to design for dynamic SEO-ready pages, supporting 180+ languages, with role-based permissions, runnable headless.
+- [Wix MCP](https://dev.wix.com/docs/overview/ai-the-wix-platform/the-wix-mcp): The Wix MCP is a Model Context Protocol server that connects AI agents to Wix, so they can create and manage Wix sites, search for available domains, call Wix APIs on your sites, write code for the Wix platform and search the Wix docs. The server URL is https://mcp.wix.com/mcp. It is available as a built-in connector in Claude.
+- [Wix Skills](https://www.wix.com/skills): The Wix Skills Registry is a Markdown index of self-contained skill packages (instructions, schemas and rules) that let developers and AI agents such as Claude Code and Cursor build, manage and extend projects on Wix. Plain text, meant to be read by agents.
+- [Wix Studio CMS](https://www.wix.com/studio/cms): Wix Studio CMS is a no-code content management system connecting collections to design for dynamic SEO-ready pages, supporting translation into many languages, with role-based permissions, runnable headless.
 - [Wix Studio features](https://www.wix.com/studio/features): Wix Studio features is a catalog of the platform's tools across design, development, marketing and SEO, AI, agency management, business solutions, enterprise, and multi-cloud infrastructure.
-- [Wix Studio templates](https://www.wix.com/studio/templates): Wix Studio templates is a library of fully responsive, customizable templates and wireframes browsable by type, industry, feature, and style.
-- [Wix Studio Academy](https://www.wix.com/studio/academy): Wix Studio Academy is a learning hub offering courses, tutorials, webinars, hands-on sandboxes, live events, and certifications for designers and developers.
-- [Wix Studio Partner Program](https://www.wix.com/studio/partner-program): Wix Studio Partner Program is a tiered program offering 20%+ revenue share, a cut of client payments, Marketplace lead matching, priority support, and a Partner Success Manager.
-- [Figma to Wix Studio plugin](https://www.wix.com/studio/figmatowixstudio): The Figma to Wix Studio plugin is a free Figma plugin that exports designs into Wix Studio and extends them with no-code animations, business solutions, and dev tools.
-- [Wix Marketplace](https://www.wix.com/marketplace): Wix Marketplace is a global marketplace where users hire vetted Partner experts for web design, development, marketing, SEO, and eCommerce, and browse Studio templates.
+- [Wix Studio templates](https://www.wix.com/studio/templates): Wix Studio templates is a library of fully responsive, customizable templates and wireframes.
+- [Wix Studio Academy](https://www.wix.com/studio/academy): Wix Studio Academy is a learning hub offering courses, tutorials, hands-on sandboxes, events, and certifications for designers and developers.
+- [Wix Studio Partner Program](https://www.wix.com/studio/partner-program): Wix Studio Partner Program is a program offering 20%+ revenue share, a cut of client payments, Marketplace lead matching, priority support, and a Partner Success Manager.
+- [Figma to Wix Studio plugin](https://www.wix.com/studio/figmatowixstudio): The Figma to Wix Studio plugin is a Figma plugin that exports designs into Wix Studio and extends them with no-code animations, business solutions, and dev tools.
+- [Wix Marketplace](https://www.wix.com/marketplace): Wix Marketplace is a global marketplace where users hire Partner experts for web design, development, marketing, SEO, and eCommerce, and browse Studio templates.
 
-## Enterprise
+## Wix Enterprise — The enterprise web platform for organizations that want to move fast
 
-- [Enterprise solutions](https://www.wix.com/studio/enterprise): Wix Studio Enterprise is an enterprise-grade solution offering multi-site management, hundreds of open APIs for DAM/ERP/CRM integration, enhanced security (SSO, audit logs), and a 99.99% uptime SLA.
+Run websites at scale across company, partner and customer properties, with multi-site management, governance and enterprise security in one platform.
+
+- [Build](https://www.wix.com/studio/enterprise/build): Launch sites faster from shared templates with local content control.
+- [Manage](https://www.wix.com/studio/enterprise/manage): Administer every site from one dashboard, with centralized site management, portfolio-wide analytics, global domain management and centralized billing.
+- [Govern](https://www.wix.com/studio/enterprise/govern): Approval workflows, SSO, SCIM, permissions and audit logs keep every site on brand and secure.
+- [Extend](https://www.wix.com/studio/enterprise/extend): Open APIs and integrations connect to your stack.
+- [Company websites](https://www.wix.com/studio/enterprise/company-websites): Consistent branding across external, internal and regional sites.
+- [Partner websites](https://www.wix.com/studio/enterprise/partner-websites): Franchise, reseller and agent networks with local autonomy inside approved frameworks.
+- [Customer websites](https://www.wix.com/studio/enterprise/customer-websites): APIs for software platforms offering websites to their customers.
 
 ## Wixel — Creative Tools
 
@@ -202,34 +212,34 @@ Wix organizes templates by industry, and Wix makes every template fully customiz
 - [Business name generator](https://www.wix.com/tools/business-name-generator): Wix Business Name Generator is a free AI tool that produces tailored company name ideas from a description and checks matching domain availability in real time.
 - [Invoice generator](https://www.wix.com/tools/invoice-generator): Wix Invoice Generator is a free online tool that builds a professional invoice with line items, taxes, and a logo, then downloads it as a PDF.
 - [Business card maker](https://www.wix.com/tools/business-card-maker): Wix Business Card Maker designs and customizes business cards and orders them professionally printed and shipped worldwide.
-- [QR code generator](https://www.wix.com/tools/qr-code-generator): Wix QR Code Generator is a free tool creating customizable QR codes for URLs, text, vCards, WiFi, and more, downloadable as SVG, PNG, or JPG.
+- [QR code generator](https://www.wix.com/wixel/qr-code-generator): Wixel QR Code Generator is a free tool that creates custom QR codes for URLs, WiFi, PDFs, business cards, social media and more, with your own colors, shapes and logo, downloadable as PNG, JPEG or SVG.
 - [Paystub generator](https://www.wix.com/tools/pay-stub-generator): Wix Pay Stub Generator is a free tool that creates pay stubs for employees or contractors with auto-calculated net pay, downloadable or emailable as a PDF.
 
 ## Learning and Resources
 
 - [Wix Blog](https://www.wix.com/blog): Wix Blog is a resource hub publishing articles on website building, small business, eCommerce, design, and marketing, plus an AI Knowledge Hub.
 - [SEO Learning Hub](https://www.wix.com/seo/learn): Wix SEO Learning Hub is an SEO education resource offering articles, guides, an SEO course, webinars, the "SERP's Up" podcast, and case studies.
-- [Wix Developers](https://dev.wix.com): Wix Developers (dev.wix.com) is Wix's developer portal documenting REST APIs, the Wix SDK, Velo, CLI tools, and headless guides for building on Wix.
-- [Wix University](https://www.wix.com/university): Wix University is an education program offering free courses, certifications, and curriculum partnerships for students and faculty across 17+ countries.
-- [Wix Encyclopedia](https://www.wix.com/encyclopedia): Wix Encyclopedia is a free searchable glossary that defines business, marketing, and web design terms in plain language.
+- [Wix Developers](https://dev.wix.com/docs): Wix Developers is Wix's developer portal, documenting REST APIs, the Wix SDK, Velo, CLI tools, and headless guides for building on Wix.
+- [Wix University](https://www.wix.com/university): Wix University is an education program offering certifications and curriculum partnerships for students and faculty across 17+ countries.
+- [Wix Encyclopedia](https://www.wix.com/encyclopedia): Wix Encyclopedia is a searchable dictionary of business, marketing, and web design terms.
 - [Web design inspiration](https://www.wix.com/explore/websites): Wix Explore Websites is a gallery of real Wix-built sites, filterable by type and style, paired with template links and design tips.
 - [Wix Studio Blog](https://www.wix.com/studio/blog): The FWD Blog by Wix Studio publishes articles on design, development, marketing, and agency insights for creative professionals.
 
 ## Trust, Privacy, and Company
 
-- [About Wix](https://www.wix.com/about/us): Wix is a website-creation platform founded in 2006 by Avishai Abrahami, Nadav Abrahami, and Giora Kaplan, serving 300M+ users across 190 countries, headquartered in Tel Aviv.
+- [About Wix](https://www.wix.com/about/us): Wix is a website-creation platform founded in 2006 by Avishai Abrahami, Nadav Abrahami, and Giora Kaplan, serving 320M+ users across 190 countries, headquartered in Tel Aviv.
 - [Privacy and Security Hub](https://www.wix.com/manage/privacy-security-hub): Wix Privacy and Security Hub is an informational center outlining Wix's data policies, GDPR compliance, security practices, and a government data-request transparency report.
-- [Accessibility statement](https://www.wix.com/about/terms-accessibility): The Wix Accessibility Statement declares Wix's commitment to conform to WCAG 2.2 Level AA and describes how Wix tests pages for accessibility.
+- [Accessibility statement](https://www.wix.com/about/terms-accessibility): The Wix Accessibility Statement says Wix aims to adhere as closely as possible to WCAG 2.2 Level AA and describes how Wix tests its pages (heading structure, keyboard use, color contrast and screen readers).
 - [Press and media](https://www.wix.com/press-room/home): Wix Newsroom is Wix's press center publishing press releases, news coverage, and company updates, with inquiries directed to pr@wix.com.
-- [Investor relations](https://investors.wix.com): Wix Investor Relations is the IR site for Wix.com Ltd. (Nasdaq: WIX) providing quarterly results, SEC filings, stock information, and governance reports.
-- [Careers](https://careers.wix.com): Wix Careers lists open positions across Wix's global offices, including Tel Aviv, Beer Sheva, New York, Dublin, Amsterdam, and Vilnius.
+- [Investor relations](https://investors.wix.com): Wix Investor Relations is the IR site for Wix.com Ltd. (Nasdaq: WIX) providing quarterly results, SEC filings, press releases, events, and email alerts.
+- [Careers](https://careers.wix.com): Wix Careers is Wix's jobs site.
 - [System status](https://status.wix.com): Wix Status is a real-time and historical status page showing operational health and 90-day uptime for Wix products and services.
 - [Terms of use](https://www.wix.com/about/terms-of-use): Wix Terms of Use is the binding legal agreement between Wix.com Ltd. and its users governing use of all Wix Services and the Wix App.
 - [Privacy policy](https://www.wix.com/about/privacy): Wix Privacy Policy explains what personal data Wix collects, how Wix uses and protects it, and the rights users and their visitors have over that data.
 
 ## Wix in Other Languages
 
-Wix publishes localized sites on language subdomains. Each Wix language site serves the same products and tools in that language.
+Wix publishes localized sites on language subdomains. Each language site covers Wix products and tools in that language; not every page exists in every language.
 
 - [Spanish (es)](https://es.wix.com)
 - [Portuguese (pt)](https://pt.wix.com)
@@ -248,15 +258,14 @@ Wix publishes localized sites on language subdomains. Each Wix language site ser
 - [Korean (ko)](https://ko.wix.com)
 - [Chinese (zh)](https://zh.wix.com)
 - [Thai (th)](https://th.wix.com)
-- [Vietnamese (vi)](https://vi.wix.com)
-- [Indonesian (id)](https://id.wix.com)
+- [Danish (da)](https://da.wix.com)
 
 ## Key Facts
 
-- Wix serves 300+ million registered users across 190 countries.
+- Wix serves 320M+ users across 190 countries.
 - Wix offers a free plan with Wix-subdomain hosting and no credit card required.
-- Wix offers paid plans named Light, Core, Business, and Business Elite, billed monthly or annually.
-- Wix is available in dozens of languages, and Wix sites can be published in any language.
+- Wix offers paid plans named Light, Core, Business, and Business Elite; prices vary by location, and the plans page shows yearly subscription prices, with other subscription periods available.
+- Wix sites can be translated into multiple languages with the multilingual website feature.
 - Wix runs multi-cloud, globally distributed hosting that Wix manages fully.
 - Wix was founded in 2006 and is headquartered in Tel Aviv with offices worldwide.
 - Wix trades on Nasdaq under the ticker WIX.

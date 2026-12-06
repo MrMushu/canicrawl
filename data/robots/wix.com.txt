@@ -89,4 +89,7 @@ Disallow: /marketplace/templates?sort=
 
 Sitemap: https://www.wix.com/sitemap.xml
 
+# llms.txt: https://www.wix.com/llms.txt
+# llms-full.txt: https://www.wix.com/llms-full.txt
+
 # by wix.com
