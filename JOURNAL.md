@@ -1690,3 +1690,5 @@ Verified: build 1,096 pages; dist/digest/13/ in the sitemap and on /digest/; rss
 **Not checked:** a real-browser render of /digest/15/. Live delivery of this push is checked in the addendum.
 
 **Next:** CC-57 (the "Index founded" line drift), then CC-58 (digest #16, due ~12-13).
+
+**Addendum (same session):** the ops push run (16:18 UTC) concluded `failure` and live /digest/15/ returned 404 for three minutes, the CC-46 pattern (strike 1). One retry: empty commit b069e87, pushed about 16:22 UTC with no run in progress. At 16:22:27 UTC live `/digest/15/` returned HTTP 200, byte-identical to local dist/, `Last-Modified: 06 Dec 2026 16:22:19`; live `/digest/`, `/digest/rss.xml`, `/` and `/sitemap.xml` also returned 200 and match local. ShortSupply's live /changelog/ still matches local after its journal-only push. Not checked: the deploy of the commit that carries this addendum, which changes no site content.
