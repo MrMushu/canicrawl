@@ -678,10 +678,22 @@ ${llmsNoAnswerLive.length ? `<details><summary>No answer today, but the site is 
 }));
 
 // ---------- changelog page (changelog itself is loaded above the site pages) ----------
+// CC-57: the founding line describes the first committed snapshot, not today's.
+// Same definitions as the stats block at the top (readable, blocksAny, pct),
+// applied to data/snapshots/<first date>.json, so the sentence never moves.
+const founding = (() => {
+  const s = JSON.parse(fs.readFileSync(path.join(ROOT, "data/snapshots", `${snapDates[0]}.json`), "utf8"));
+  const F = s.domains;
+  const all = Object.keys(F);
+  const rd = all.filter((d) => F[d].fetch === "ok" || F[d].fetch === "no-robots");
+  const any = rd.filter((d) => BOT_NAMES.some((b) => F[d].bots[b]?.status === "blocked"));
+  const perBot = BOT_NAMES.map((b) => [b, pct(rd.filter((d) => F[d].bots[b]?.status === "blocked").length, rd.length)]).sort((a, b) => b[1] - a[1]);
+  return { date: s.date, domains: all.length, bots: s.botCount, anyPct: pct(any.length, rd.length), llmsPct: pct(all.filter((d) => F[d].llmstxt).length, all.length), topBot: perBot[0][0], topPct: perBot[0][1] };
+})();
 function entryText(e) {
   switch (e.kind) {
     case "founding":
-      return `Index founded. First crawl: ${DOMAINS.length} domains, ${BOT_NAMES.length} AI user agents. ${pct(anyBlockers.length, readable.length)}% of readable sites block at least one AI crawler; llms.txt adoption ${pct(llmsSites.length, DOMAINS.length)}%; most-blocked bot ${botsRanked[0]} (${botStats[botsRanked[0]].pct}%). Daily change tracking starts here.`;
+      return `Index founded. First snapshot (${founding.date}): ${founding.domains} domains, ${founding.bots} AI user agents. ${founding.anyPct}% of readable sites blocked at least one AI crawler; llms.txt adoption ${founding.llmsPct}%; most-blocked bot ${founding.topBot} (${founding.topPct}%). Daily change tracking starts here.`;
     case "bot-flip": {
       const verb = e.to === "blocked" ? "began blocking" : e.from === "blocked" ? "stopped blocking" : "changed access for";
       return `${e.domain} ${verb} ${e.bot} (${e.from} → ${e.to})`;

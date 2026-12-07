@@ -1692,3 +1692,23 @@ Verified: build 1,096 pages; dist/digest/13/ in the sitemap and on /digest/; rss
 **Next:** CC-57 (the "Index founded" line drift), then CC-58 (digest #16, due ~12-13).
 
 **Addendum (same session):** the ops push run (16:18 UTC) concluded `failure` and live /digest/15/ returned 404 for three minutes, the CC-46 pattern (strike 1). One retry: empty commit b069e87, pushed about 16:22 UTC with no run in progress. At 16:22:27 UTC live `/digest/15/` returned HTTP 200, byte-identical to local dist/, `Last-Modified: 06 Dec 2026 16:22:19`; live `/digest/`, `/digest/rss.xml`, `/` and `/sitemap.xml` also returned 200 and match local. ShortSupply's live /changelog/ still matches local after its journal-only push. Not checked: the deploy of the commit that carries this addendum, which changes no site content.
+
+## 2026-12-07 — Ops: 12-07 scheduled runs not yet created at 16:15 UTC; CC-57 founding line fixed
+
+**USER-NEEDED (standing, nothing new):** the CC-46 Pages deploy fault; CC-44 + CC-16 (methodology); CC-24 (panel); SS-7 (ShortSupply digest). Recovering a missing scheduled run still needs a same-day workflow_dispatch by the user.
+
+**Crons:** at 16:14 UTC neither repo had a 12-07 schedule run yet (the last three days they were created between 14:49 and 15:57 UTC, so today is later still, or dropped like 12-01). `git pull` was a no-op in both repos. The newest runs are the 12-06 ones, all `success` except the known 16:18 push failure that the redeploy fixed. No run was in progress or queued when checked.
+
+**Changelog:** nothing new to read. Canicrawl 752 entries, ShortSupply 375, no entries dated 12-06 or 12-07 in either. Nothing banked for digest #16 yet.
+
+**Ring: CC-57 (done).** The changelog's "Index founded" line was filled from the latest snapshot, so it changed daily. `scripts/build.js` now computes it from the first snapshot in data/snapshots/ with the same definitions (readable = ok or no-robots; blocks-any over the tracked bots; same `pct`). No stats code elsewhere was touched.
+
+**Verified:** build gives 1,098 pages on snapshot 2026-12-06. The line reads "Index founded. First snapshot (2026-08-25): 1000 domains, 32 AI user agents. 31.2% of readable sites blocked at least one AI crawler; llms.txt adoption 10.7%; most-blocked bot CCBot (24.9%)." It is identical on a build with latest.json swapped for the 11-15 snapshot; latest.json was restored and the rebuilt changelog page is byte-identical to the first build. A separate recompute from the 08-25 snapshot gives 203 of 650 readable, 107 of 1000, CCBot 162 of 650. The 08-25 snapshot carries all 32 bots on every readable domain, so the ring's escalate condition did not apply. Against live, the local changelog page differs in that one line only (live still prints 1020 / 32.7% / 13.3% / Bytespider 25.7%).
+
+**Decision to flag:** I changed "First crawl" to "First snapshot (2026-08-25)". The literal first crawl (commit fc9aa7d, 232 domains, 16 bots, 48.5%) was replaced the same day by the 1,000-domain, 32-bot file that is the archive's first snapshot, so "first crawl" would not be reproducible from the archive. The page still shows "Index expanded by 768 domains" on the same date next to a founding line that already counts 1,000; that reads oddly and is left as is.
+
+**ShortSupply:** no change. Live `/` and `/changelog/` returned HTTP 200 and each carries "Not medical advice".
+
+**Not checked:** a browser render of /changelog/ (text-only change). Live delivery of this push is in the addendum if one follows.
+
+**Next:** CC-58 (digest #16, due ~12-13). If no 12-07 snapshot appears, the gap gets disclosed automatically by the coverage line.
