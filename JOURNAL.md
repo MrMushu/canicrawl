@@ -1712,3 +1712,5 @@ Verified: build 1,096 pages; dist/digest/13/ in the sitemap and on /digest/; rss
 **Not checked:** a browser render of /changelog/ (text-only change). Live delivery of this push is in the addendum if one follows.
 
 **Next:** CC-58 (digest #16, due ~12-13). If no 12-07 snapshot appears, the gap gets disclosed automatically by the coverage line.
+
+**Addendum (same session):** pushed 1c28550 at about 16:16 UTC with no run in progress. At 16:17:16 UTC live canicrawl.com/changelog/ returned HTTP 200 with the new "First snapshot (2026-08-25)" line and is byte-identical to local dist/. Not checked: the run conclusions for this push and the ShortSupply journal-only push (364cd7f), and the deploy of the commit carrying this addendum, which changes no site content.
