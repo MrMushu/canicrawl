@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-08",
  "filesScanned": 624,
  "distinctTokens": 2857,
  "aiCandidates": [
@@ -54,8 +54,8 @@
    "aiHint": true
   },
   {
-   "token": "AI2Bot-DeepResearchEval",
-   "sites": 21,
+   "token": "xAI-Grok",
+   "sites": 22,
    "sample": [
     "amazon.ca",
     "amazon.co.jp",
@@ -64,7 +64,7 @@
    "aiHint": true
   },
   {
-   "token": "xAI-Grok",
+   "token": "AI2Bot-DeepResearchEval",
    "sites": 21,
    "sample": [
     "amazon.ca",
@@ -85,7 +85,7 @@
   },
   {
    "token": "Grok-DeepSearch",
-   "sites": 15,
+   "sites": 16,
    "sample": [
     "amazon.ca",
     "amazon.co.jp",
@@ -367,7 +367,7 @@
   },
   {
    "token": "Google-CloudVertexBot",
-   "sites": 62,
+   "sites": 63,
    "sample": [
     "allrecipes.com",
     "amazon.ca",
@@ -396,6 +396,16 @@
    "aiHint": false
   },
   {
+   "token": "meta-webindexer",
+   "sites": 49,
+   "sample": [
+    "allrecipes.com",
+    "amazon.ca",
+    "amazon.co.jp"
+   ],
+   "aiHint": false
+  },
+  {
    "token": "Ai2Bot-Dolma",
    "sites": 49,
    "sample": [
@@ -414,16 +424,6 @@
     "amazon.co.uk"
    ],
    "aiHint": true
-  },
-  {
-   "token": "meta-webindexer",
-   "sites": 47,
-   "sample": [
-    "allrecipes.com",
-    "amazon.ca",
-    "amazon.co.jp"
-   ],
-   "aiHint": false
   },
   {
    "token": "ICC-Crawler",
@@ -596,6 +596,16 @@
    "aiHint": false
   },
   {
+   "token": "LinkUpBot",
+   "sites": 29,
+   "sample": [
+    "allrecipes.com",
+    "amazon.ca",
+    "amazon.co.jp"
+   ],
+   "aiHint": false
+  },
+  {
    "token": "factset_spyderbot",
    "sites": 29,
    "sample": [
@@ -632,16 +642,6 @@
     "allrecipes.com",
     "bild.de",
     "bonappetit.com"
-   ],
-   "aiHint": false
-  },
-  {
-   "token": "LinkUpBot",
-   "sites": 26,
-   "sample": [
-    "allrecipes.com",
-    "amazon.ca",
-    "amazon.co.jp"
    ],
    "aiHint": false
   },

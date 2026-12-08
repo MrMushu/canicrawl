@@ -23,6 +23,7 @@ Disallow: /*?lang=de
 Disallow: /leasing/*?lang=
 Disallow: /leasing/angebote/
 Disallow: /verkaufen/a/
+Disallow: /sofortankauf-preview/
 Allow: /service/*?lang=de
 
 Disallow: /*/pg:vip*

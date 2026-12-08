@@ -236,7 +236,9 @@ Allow: /paid-content/cash-app-for-teens-safety-and-parental-controls/
 Allow: /paid-content/cash-apps-new-kids-debit-card-what-parents-need-to-know/
 Allow: /paid-content/can-you-really-get-a-free-phone-when-you-switch-to-a-prepaid-carrier-how-metros-samsung-galaxy-a37-offer-works/
 Allow: /paid-content/can-you-use-an-alienware-laptop-for-both-gaming-and-professional-work/
+Allow: /paid-content/cricket-wireless-bring-your-own-phone-byod-how-to-keep-your-phone-and-number-when-you-switch/
 Allow: /paid-content/cricket-wireless-offers-reliable-prepaid-nationwide-5g/
+Allow: /paid-content/dell-pro-5-14-for-remote-work-what-a-business-laptop-adds-to-a-home-office/
 Allow: /paid-content/dell-xps-14-battery-life-a-full-workday-unplugged/
 Allow: /paid-content/dji-builds-on-12-years-of-handheld-imaging-innovation-with-the-dji-osmo-360-ii/
 Allow: /paid-content/dji-osmo-pocket-3-osmo-pocket-4-and-osmo-pocket-4p-how-to-choose-the-right-model-for-what-you-film/
@@ -392,6 +394,7 @@ Allow: /paid-content/what-does-an-npu-actually-do-and-does-your-laptop-need-one/
 Allow: /paid-content/which-dell-laptops-are-actually-ai-ready-in-canada/
 Allow: /paid-content/why-a-reliable-fiber-powered-network-from-xfinity-is-the-ultimate-solution-for-home-wi-fi/
 Allow: /paid-content/why-tax-filers-are-choosing-h-r-block-this-season/
+Allow: /paid-content/why-the-dell-xps-14-and-xps-16-are-great-picks-for-long-battery-life/
 Allow: /paid-content/why-the-samsung-galaxy-s26-ultra-feels-like-the-first-phone-truly-built-for-ai/
 Allow: /paid-content/how-to-check-if-t-mobile-fiber-is-available-at-your-address/
 Allow: /paid-content/why-you-need-a-cutting-edge-vpn-to-keep-you-safe-online/

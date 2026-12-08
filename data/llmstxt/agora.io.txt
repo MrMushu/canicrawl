@@ -281,7 +281,7 @@ Sitemap: https://www.agora.io/sitemap.xml
 
 - [Pricing Plans for Real-Time Engagement APIs | Agora](https://www.agora.io/en/pricing.md)
 - [3D Spatial Audio](https://www.agora.io/en/pricing/3d-spatial-audio.md)
-- [Agora Conversational AI Platform](https://www.agora.io/en/pricing/agora-conversational-ai-platform.md)
+- [Agora Conversational AI Engine](https://www.agora.io/en/pricing/agora-conversational-ai-platform.md)
 - [Agora RTC](https://www.agora.io/en/pricing/agora-rtc.md)
 - [AI Noise Suppression](https://www.agora.io/en/pricing/ai-noise-suppression.md)
 - [Analytics](https://www.agora.io/en/pricing/analytics.md)
@@ -553,7 +553,6 @@ Sitemap: https://www.agora.io/sitemap.xml
 - [Extensions Marketplace: How to Add Voice FX to Your Android Application Using Agora and Synervoz](https://www.agora.io/en/blog/extensions-marketplace-how-to-add-voice-fx-to-your-android-application-using-agora-and-synervoz.md)
 - [Fast Company’s World Changing Ideas 2022 - Agora’s Real-Time Engagement Platform](https://www.agora.io/en/blog/fast-companys-world-changing-ideas-2022-agoras-real-time-engagement-platform.md)
 - [Flexible, Simple, Powerful: Introducing SDK 4.0 for Voice and Video](https://www.agora.io/en/blog/flexible-simple-powerful-introducing-sdk-4-0-for-voice-and-video.md)
-- [From Big Game Sunday to Black Friday](https://www.agora.io/en/blog/from-big-game-sunday-to-black-friday.md)
 - [From Dark Matter to Voice AI: Deepgram’s Journey to Speech Recognition](https://www.agora.io/en/blog/from-dark-matter-to-voice-ai-deepgrams-journey-to-speech-recognition.md)
 - [From Idea to AI App: How Dify Simplifies AI Development](https://www.agora.io/en/blog/from-idea-to-ai-app-how-dify-simplifies-ai-development.md)
 - [From Live Captions to LLM Integration: Use Cases for Real-Time Speech to Text](https://www.agora.io/en/blog/from-live-captions-to-llm-integration-use-cases-for-real-time-speech-to-text.md)

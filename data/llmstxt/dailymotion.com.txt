@@ -45,12 +45,20 @@ Dailymotion is redefining video consumption to make screen time meaningful, incl
 - Search functionality
 - Available on web, mobile apps, and connected TV
 
+### Topic hubs (Corner pages)
+Topic hubs that gather recent videos, subcategories and an FAQ on our main topics.
+
+- [Football (French)](https://www.dailymotion.com/corner/football): football highlights, match recaps and analysis in French, with hubs for the Champions League, Ligue 1, Premier League, La Liga, Bundesliga, World Cup and AFCON
+- [Football (English)](https://www.dailymotion.com/en/corner/football): football highlights and match recaps in English, covering the same competitions
+- [Gaming (French)](https://www.dailymotion.com/corner/gaming): gameplay, tips and esports videos in French, with hubs for Fortnite, Minecraft, GTA, Call of Duty, EA Sports FC and Roblox
+- [All Corner pages (sitemap)](https://www.dailymotion.com/map-corners-default.xml)
+
 ## For Creators
 
 ### Why Create on Dailymotion?
 
 **Global Reach**
-Connect with a passionate international audience across 191 countries. 75% of 18-24 year-olds believe social networks harm intelligence - Dailymotion offers meaningful content discovery instead.
+Connect with a passionate international audience across 190 countries. 75% of 18-24 year-olds believe social networks harm intelligence - Dailymotion offers meaningful content discovery instead.
 
 **Fair Monetization**
 Industry-leading revenue-sharing model with transparent, profitable monetization for quality content creators.
@@ -102,16 +110,16 @@ One of the most profitable and transparent revenue-sharing models in the market,
 ## Additional Services
 
 Dailymotion also offers professional solutions for businesses:
-- **Dailymotion Pro** (https://pro.dailymotion.com) - Video hosting and monetization platform for publishers
-- **Dailymotion Advertising** (https://dailymotionadvertising.com) - Advanced video advertising solutions for brands
+- [Dailymotion Pro](https://pro.dailymotion.com): Video hosting and monetization platform for publishers
+- [Dailymotion Advertising](https://dailymotionadvertising.com): Advanced video advertising solutions for brands
 
 ## Key URLs
 
-- Homepage: https://www.dailymotion.com
-- Dailymotion Pro: https://pro.dailymotion.com
-- Dailymotion Advertising: https://dailymotionadvertising.com
+- [Homepage](https://www.dailymotion.com)
+- [Dailymotion Pro](https://pro.dailymotion.com)
+- [Dailymotion Advertising](https://dailymotionadvertising.com)
+- [Developer API](https://developers.dailymotion.com)
 - Mobile apps: Available on iOS and Android
-- Developer API: https://developers.dailymotion.com
 
 ## Geographic Markets
 
@@ -123,12 +131,12 @@ Dailymotion also offers professional solutions for businesses:
 ## Sitemaps
 
 ### Video Content
-- Latest videos: https://www.dailymotion.com/map-videos-latest.xml
-- Strategic videos: https://www.dailymotion.com/map-videos-default-strategic.xml
-- Partner videos: https://www.dailymotion.com/map-videos-default-partner.xml
-- User videos: https://www.dailymotion.com/map-videos-default-user.xml
-- Channels: https://www.dailymotion.com/map-channels-strategic.xml
-- Corner pages: https://www.dailymotion.com/map-corners-default.xml
+- [Latest videos](https://www.dailymotion.com/map-videos-latest.xml)
+- [Strategic videos](https://www.dailymotion.com/map-videos-default-strategic.xml)
+- [Partner videos](https://www.dailymotion.com/map-videos-default-partner.xml)
+- [User videos](https://www.dailymotion.com/map-videos-default-user.xml)
+- [Channels](https://www.dailymotion.com/map-channels-strategic.xml)
+- [Corner pages](https://www.dailymotion.com/map-corners-default.xml)
 
 ## Company
 
@@ -136,7 +144,7 @@ Dailymotion also offers professional solutions for businesses:
 - Owner: CANAL+ (Vivendi Group)
 - Headquarters: Paris, France
 - Values: European privacy standards, freedom of expression, meaningful content
-- Careers: https://careers.dailymotion.com
+- [Careers](https://careers.dailymotion.com)
 
 ## Privacy & Safety
 
@@ -151,4 +159,4 @@ Dailymotion also offers professional solutions for businesses:
 
 *Dailymotion - The home for videos that matter*
 
-*Last updated: January 2026*
+*Last updated: November 2026*

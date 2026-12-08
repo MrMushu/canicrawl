@@ -76,33 +76,32 @@ _Source: https://docs.sentry.io/llms.txt_
 # All Pages
 
 ## Home
-- [Application Performance Monitoring & Error Tracking Software](https://sentry.io/): Application performance monitoring for developers & software teams to see errors clearer, solve issues faster & continue
+- [Application Performance Monitoring & Error Tracking Software](https://sentry.io/welcome/): Application performance monitoring for developers & software teams to see errors clearer, solve issues faster & continue
 
 ## Products
 - [Error Monitoring Software](https://sentry.io/product/error-monitoring/): Error monitoring and error tracking for developers. See each error with its stack trace, breadcrumbs, and suspect commit
-- [Distributed Tracing | Monitor Performance Across Services](https://sentry.io/product/tracing/): Track requests across services with Sentry’s distributed tracing. Identify slow spans, fix bottlenecks, and improve perf
+- [Distributed Tracing | Trace Your Requests, Jobs, and AI Agents](https://sentry.io/product/tracing/): Follow requests, background jobs, and AI agent runs across services with Sentry's distributed tracing to see where they 
 - [Agent Tracing: See Every Step of Your AI Agent Run](https://sentry.io/product/tracing/ai-agent/): Trace every AI agent run from model calls and tool executions to sub-agent handoffs, all inside your existing Sentry tra
 - [Structured Logging Connected to Errors and Traces](https://sentry.io/product/logs/): Send structured logs to Sentry and see them alongside your errors, traces, and issues. Search, filter, and aggregate wit
 - [Session Replay: See What Users See, Fix What Broke](https://sentry.io/product/session-replay/): Watch video-like replays of real user sessions tied to stack traces, errors, and network calls. Spot rage clicks, UI jan
 - [Continuous Profiling for Backend and Mobile Application Performance Issues](https://sentry.io/product/profiling/): See code-level insights from your backend & mobile app performance, including what's causing a slowdown with Profiling. 
 - [Application Metrics — Trace-Connected and High-Cardinality](https://sentry.io/product/metrics/): Sentry's application metrics are trace-connected and high-cardinality. Tag any measurement with customer_id, route, or r
 - [Seer: Debug faster at every stage of development](https://sentry.io/product/seer/): Seer is the AI debugger that uses Sentry context to find root causes, investigate production issues, and generate fixes.
-- [Seer Agent](https://sentry.io/product/seer/agent/): No context-gathering, no copy-pasting stack traces. Just ask Seer Agent what's wrong and get an answer from your actual 
-- [Seer Autofix](https://sentry.io/product/seer/autofix/): Seer Autofix reads the stack trace, traces the root cause through your codebase, and drafts a fix — before you've finish
 - [Uptime monitoring for developers](https://sentry.io/product/uptime-monitoring/): Know when your site goes down before your users do. Sentry monitors your URLs every minute and links outages to traces s
-- [Cron Job Monitoring: Catch Silent Failures in Your Code | Sentry](https://sentry.io/product/cron-monitoring/): Monitor cron jobs and scheduled tasks. Get alerted when a job fails, runs late, or never starts, then jump straight to t
-- [Developer first Code Coverage platform](https://sentry.io/product/code-coverage/): Discover what untested code is causing errors & how to avoid similar errors in the future with Sentry's Codecov integrat
+- [Cron Job Monitoring: Catch Silent Failures in Your Code](https://sentry.io/product/cron-monitoring/): Monitor cron jobs and scheduled tasks. Get alerted when a job fails, runs late, or never starts, then jump straight to t
 - [Size Analysis](https://sentry.io/product/size-analysis/): Size Analysis helps you monitor and reduce your mobile app size. Get specific recommendations on how to make your mobile
 
 ## Solutions
 - [AI Observability: Monitor & Trace Agents and LLMs](https://sentry.io/solutions/ai-observability/): AI observability and LLM monitoring for production apps. Trace agent runs, LLM calls, and tool calls, and catch errors, 
-- [Application Observability | Sentry](https://sentry.io/solutions/application-observability/): Your observability stack accumulated over time. Sentry connects errors, traces, logs, replays, and application metrics i
+- [Application Observability | Sentry](https://sentry.io/solutions/application-observability/): Too many observability tools? Sentry connects errors, traces, logs, replays, and metrics in one place so you can find an
 - [Application Performance Monitoring (APM) Solution](https://sentry.io/solutions/application-performance-monitoring/): Sentry for Application Performance Monitoring. See why your code is slow, not just that it's slow.
 - [Ecommerce Performance Monitoring & Error Tracking](https://sentry.io/solutions/ecommerce/): Monitor and optimize your online store with Sentry. Catch JS errors, third-party outages and checkout delays fast—resolv
+- [Full Stack Monitoring with Full Code Visibility](https://sentry.io/solutions/full-stack/): Follow requests from frontend to backend with Sentry's full stack monitoring to find failing API calls & slow database q
 - [Game Development Debugging and Real-time Crash Reporting](https://sentry.io/solutions/game-developers/): Real-time crash reporting for real gameplay across all platforms, including any game engine on any console, PC, or mobil
 - [Mobile App Monitoring: Crashes, ANRs, and Performance](https://sentry.io/solutions/mobile-developers/): Debug crashes, ANRs, and performance issues across iOS, Android, React Native, and Flutter. Get stack traces, session re
 - [OpenTelemetry observability and distributed tracing](https://sentry.io/solutions/opentelemetry/): Send OpenTelemetry traces and logs to Sentry for distributed tracing, error context, and code-level debugging. Direct OT
 - [Real User Monitoring (RUM) for Web and Mobile](https://sentry.io/solutions/real-user-monitoring-rum/): Find out why users quit or rage-click. Sentry's RUM connects every user session to the trace, error, and replay behind i
+- [Sentry for Agents](https://sentry.io/solutions/sentry-for-agents/): Agents are playing a bigger role in how software gets built. Whether you’re building agents for everyday tasks or using 
 
 ## Platforms
 - [Android Crash Reporting and Performance Monitoring](https://sentry.io/for/android/): Decrease your crash rates & boost visibility with Android performance monitoring & crash reporting. Get started with Sen
@@ -113,7 +112,7 @@ _Source: https://docs.sentry.io/llms.txt_
 - [Debugging on AWS Lambda with Code-Level Visibility](https://sentry.io/for/aws-lambda/): Monitor your AWS application health & identify issues easier with Sentry. Learn how to get started with our error & perf
 - [Debugging on Azure with Code-Level Visibility](https://sentry.io/for/azure/): Make debugging as painless as possible with code-level visibility & quick identification with Sentry on Azure. Discover 
 - [Backbone Error and Performance Monitoring](https://sentry.io/for/backbone/): Identify & resolve performance bottlenecks with Backbone performance monitoring. Request a demo or get started today for
-- [Backend Error Tracking and Monitoring](https://sentry.io/for/backend/): Get extra visability into a backend infrastructure with Sentry. Learn how to use our backend application monitoring to r
+- [Backend & Server Monitoring: Errors, Traces, Logs](https://sentry.io/for/backend/): Get extra visability into a backend infrastructure with Sentry. Learn how to use our backend application monitoring to r
 - [Bottle Error Monitoring](https://sentry.io/for/bottle/): Resolve Bottle application performance errors & get a full view of releases with Sentry's Bottle error monitoring. Get s
 - [Sentry for Breakpad](https://sentry.io/for/breakpad/): Stop guessing & see the big picture with Breakpad. Generate & upload minidumps to triage issues with C++. Get started wi
 - [C Error Monitoring](https://sentry.io/for/c/): Resolve issues & improve the debugging process with C error monitoring. Get started preventing crashes across your entir
@@ -128,20 +127,17 @@ _Source: https://docs.sentry.io/llms.txt_
 - [Sentry for Data Teams](https://sentry.io/for/data/): Using other tools to power your data infrastructure? See how Sentry helps data engineers & scientists fix errors within 
 - [Django Error Monitoring & Performance Monitoring](https://sentry.io/for/django/): Trace slow middleware, signals, and database queries, then resolve exceptions with local variables still in the stack. S
 - [.NET Error Monitoring & Performance Monitoring](https://sentry.io/for/dot-net/): Full stack traces, tracing, profiling, and logs for ASP.NET Core, MAUI, Blazor, and Entity Framework. Free to start.
-- [.NET](https://sentry.io/for/dotnet/): Get started with Sentry for .NET.
 - [.NET MAUI Error & Performance Monitoring](https://sentry.io/for/dotnet-maui/): Developers can easily diagnose & resolve common issues with .NET MAUI application monitoring from Sentry. Start tracking
 - [Sentry for Education](https://sentry.io/for/education/): If you're a student or teacher, you can use Sentry for free. Click here to learn more about how to activate your free Se
 - [Electron Error and Performance Monitoring](https://sentry.io/for/electron/): Use actionable insights to resolve common Electron performance errors with Electron error monitoring. Learn how to get s
 - [Elixir Error Monitoring](https://sentry.io/for/elixir/): Prevent crashes across your entire stack & quickly resolve issues with Elixir error monitoring. Learn how to debug your 
 - [Ember Error and Performance Monitoring](https://sentry.io/for/ember/): With Ember performance monitoring, you can identify, fix & optimize performance issues easily. Get started for free toda
-- [Enterprise Application and Performance Monitoring | Sentry](https://sentry.io/for/enterprise/): Get full visibility & increase developer velocity with Enterprise performance monitoring. Learn more about our product f
 - [Express Error Tracking and Performance Monitoring](https://sentry.io/for/express/): Resolve performance bottlenecks & common errors with Express error & performance monitoring. Get started prioritizing li
 - [FastAPI Error & Performance Monitoring](https://sentry.io/for/fastapi/): Monitor errors at scale without impacting production with our FastAPI error monitoring. Discover how to quickly identify
 - [Fastify Error Tracking and Performance Monitoring](https://sentry.io/for/fastify/): Error tracking that helps developers monitor and fix crashes in real time. Iterate continuously. Boost workflow efficien
 - [Flask Error Monitoring](https://sentry.io/for/flask/): Track Flask performance issues back to code-related errors with Flask error & performance monitoring. Get started for fr
 - [Flutter Crash Reporting & Performance Monitoring](https://sentry.io/for/flutter/): Capture Dart errors and native iOS and Android crashes with symbolicated stack traces, plus tracing, session replay, and
 - [Frontend Monitoring with Full Code Visibility](https://sentry.io/for/frontend/): Get full visibility into your code & catch issues before they lead to major disruptions with Sentry's frontend monitorin
-- [Full Stack Monitoring with Full Code Visibility](https://sentry.io/for/full-stack/): Trace performance issues, poor-performing API calls & slow database queries with Sentry's full stack monitoring. Get sta
 - [Go (Golang) Error & Performance Monitoring](https://sentry.io/for/go/): Recover from panics and trace slow requests across net/http, Gin, Echo, Fiber, and gRPC, with full stack traces and read
 - [Godot Crash Reporting For Game Developers](https://sentry.io/for/godot/): Sentry is the first application monitoring tool to directly support Godot debugging, with comprehensive crash reporting 
 - [Sentry for Good](https://sentry.io/for/good/): Sentry for Good helps to prevent bad code from happening to good people. See the non-profits we work with & the impact t
@@ -178,14 +174,13 @@ _Source: https://docs.sentry.io/llms.txt_
 - [Python debugging on Google Cloud Functions with Code-Level Visibility](https://sentry.io/for/python-google-cloud-functions/): Keep everything up and running with Sentry for Python on Google Cloud Functions. Learn how to get started with Sentry fo
 - [Ruby on Rails Monitoring & Error Tracking](https://sentry.io/for/rails/): Trace ActiveRecord queries and background jobs, catch Sidekiq failures, and resolve exceptions with full stack traces. F
 - [React Error Monitoring & Performance Monitoring](https://sentry.io/for/react/): Debug hydration mismatches, slow component renders, and state bugs with full stack traces and a video-like replay of the
-- [React](https://sentry.io/for/react-ecom/): Get started with Sentry for React.
 - [React Native Error Monitoring & Crash Reporting](https://sentry.io/for/react-native/): Debug native crashes and JavaScript errors with readable stack traces, session replay, and TTID/TTFD timings. Works with
 - [Remix Error and Performance Monitoring](https://sentry.io/for/remix/): Resolve Remix performance issues with Remix error monitoring. Discover how to use actionable insights to resolve React e
 - [RQ Error Monitoring](https://sentry.io/for/rq/): Trace RQ performance issues back to poor performing API calls & performance errors with RQ error monitoring by Sentry. R
 - [Ruby Error and Performance Monitoring](https://sentry.io/for/ruby/): Use Sentry's Ruby performance & error monitoring to resolve performance issues across your entire stack. Discover how to
 - [Rust Error Tracking and Performance Monitoring](https://sentry.io/for/rust/): Use Rust performance monitoring to debug & prevent crashes across your entire stack. Learn how to trace performance issu
 - [Scala Error Monitoring](https://sentry.io/for/scala/): See important file details and monitor errors at scale with Scala error & performance monitoring. Request a demo or try 
-- [Serverless Error Tracking and Performance Monitoring](https://sentry.io/for/serverless/): Trace long page-loads & poor performing API calls to optimize your app with Serverless error & performance monitoring. G
+- [Serverless Monitoring & Observability](https://sentry.io/for/serverless/): Trace long page-loads & poor performing API calls to optimize your app with Serverless error & performance monitoring. G
 - [Sidekiq Error and Performance Monitoring](https://sentry.io/for/sidekiq/): With Sidekiq performance monitoring, you can effectively improve your workflow while resolving errors at the same time. 
 - [Sinatra Error and Performance Monitoring](https://sentry.io/for/sinatra/): Find bugs & optimize the performance of your Sinatra app with performance monitoring. Get started with Sinatra error mon
 - [Solid Error and Performance Monitoring](https://sentry.io/for/solid/): Resolve performance bottlenecks & errors with Solid performance monitoring by Sentry. Get actionable insights on Solid r
@@ -234,7 +229,7 @@ _Source: https://docs.sentry.io/llms.txt_
 - [Sentry + GitHub Copilot: Let Agents Find and Fix Your Errors](https://sentry.io/resources/github-copilot-workshop/): Learn how to build a self-healing loop with Sentry, Seer, and GitHub Copilot. Watch a live demo where errors are caught,
 - [Monitoring Critical E-commerce Experiences: Developer's Checklist](https://sentry.io/resources/holiday-e-commerce-checklist/): Stay ready: track errors, set smart alerts, capture session replays, monitor performance, and prevent bugs before they s
 - [Fix It Faster: Crash Reporting, Tracing, and Logs for iOS in Sentry](https://sentry.io/resources/ios-workshop-jan-2026/): In this hands-on workshop, we show you how to connect the dots between slowdowns, crashes, and the user experience in yo
-- [Learn how to use Sentry’s frontend error monitoring to identify and fix user errors in a React app. ](https://sentry.io/resources/javascript-frontend-error-monitoring-101/): Whether it’s a little lag or a 404 message at checkout (yikes), an [application performance monitoring platform](https:/
+- [Learn how to use Sentry’s frontend error monitoring to identify and fix user errors in a React app. ](https://sentry.io/resources/javascript-frontend-error-monitoring-101/): Whether it’s a little lag or a 404 message at checkout (yikes), an application performance monitoring platform like Sent
 - [Protecting releases, fixing bugs with Sentry & LaunchDarkly](https://sentry.io/resources/launchdarkly-workshop/): In this livestream, Peter McCarron, Staff Product Marketing at Sentry, is joined by Tom Totenberg, Head of Release Autom
 - [Writing Useful Logs For Production](https://sentry.io/resources/logs-workshop/): A hands-on workshop on structured logging: what to capture, how to structure it, and how to stay informed so your next i
 - [MCP Observability: Monitor and Trace MCP Servers](https://sentry.io/resources/mcp-observability/): What MCP observability is, the signals worth capturing on a Model Context Protocol server, and how to trace tool calls, 
@@ -255,7 +250,7 @@ _Source: https://docs.sentry.io/llms.txt_
 - [Sentry for Mobile Applications](https://sentry.io/resources/sentry-for-mobile/): Mobile app crash reporting and run time errors in a single view, give you a holistic overview of your application's heal
 - [Prompt to Prod: Debug Your Full Supabase Stack with Sentry](https://sentry.io/resources/sentry-supabase-workshop/): In this live session, learn how to instrument a Supabase app end-to-end with Sentry — trace requests through Auth and Ed
 - [Sentry vs. Crashlytics: The Mobile Developer's Decision-Making Guide | Sentry](https://sentry.io/resources/sentry-vs-crashlytics-mobile-developers-guide/): Many mobile developers weigh the differences between Firebase Crashlytics and Sentry when they are trying to choose the 
-- [Session Replay Basics - Debug Web App Issues Faster](https://sentry.io/resources/session-replay-basics-debug-web-app-issues-faster/): Join us live for an immersive session, “Session Replay Basics: Confirm & Debug Web App Issues Faster”.  We’ll show you h
+- [Session Replay Basics - Debug Web App Issues Faster](https://sentry.io/resources/session-replay-basics-debug-web-app-issues-faster/): Join us live for an immersive session, “Session Replay Basics: Confirm & Debug Web App Issues Faster”. We’ll show you ho
 - [Debug errors faster while protecting user privacy with Session Replay](https://sentry.io/resources/session-replay-privacy-workshop/): Join Butch Mayhew, Head of Quality and Reliability at payment processor Tilled, as he shows how his team uses Sentry’s S
 - [Solve Mobile Bugs with Session Replay](https://sentry.io/resources/solve-mobile-bugs-with-session-replay/): Join Jasmin Kassas and Michelle Zhang as they give an end-to-end walkthrough of how you can watch real user sessions to 
 - [Tracing for the Frontend (to the Backend)](https://sentry.io/resources/tracing-for-the-frontend-to-the-backend/): Dustin Bailey (Solutions Engineer) shows how developers can trace those pesky performance issues to poor-performing API 
@@ -273,7 +268,6 @@ _Source: https://docs.sentry.io/llms.txt_
 - [600+ Engineers, 1 Tool: Anthropic's Sentry Story](https://sentry.io/customers/anthropic/): Learn how Anthropic uses Sentry to manage errors for 600+ engineers, achieving faster debugging, increased productivity,
 - [How App Nouveau Canada Creates Specialized Software with Sentry Error Monitoring](https://sentry.io/customers/app-nouveau/): As developers of highly-specialized software solutions, App Nouveau needs robust a robust error monitoring tool to deliv
 - [How Arcade achieves 0% downtime with Sentry](https://sentry.io/customers/arcade/): Maintaining 100% crash-free sessions with Sentry
-- [How Atlassian uses Sentry](https://sentry.io/customers/atlassian/): We spoke to Jim Redmond, a Senior Site Reliability Engineer for Bitbucket at Atlassian. Bitbucket gives teams one place 
 - [How Atlassian Saves up to 4,160 Engineering Hours with Sentry](https://sentry.io/customers/atlassian-jira/): Migrating to Sentry SaaS 12 x faster than predicted
 - [How Aumni Keeps Errors out of “Userland”](https://sentry.io/customers/aumni/): Aumni built a unique technology solution to unlock data insights into investment auditing and due diligence for VCs. Rea
 - [How Baseten Saves 10 Hours a Month through Accelerated Error Identification and Resolution](https://sentry.io/customers/baseten/): About Baseten Headquartered in San Francisco, Baseten is a platform that enables its users to develop, deploy, and test 
@@ -335,7 +329,7 @@ _Source: https://docs.sentry.io/llms.txt_
 - [How Reddit uses Sentry](https://sentry.io/customers/reddit/): We spoke to Andy Tuba, a Senior Software Engineer at Reddit. Reddit bills itself as the front page of the Internet, and 
 - [Released.so Cuts Debugging Time Down from Weeks to Minutes](https://sentry.io/customers/released-dot-so/): When writing up external release notes for a launch, many dev teams have to piece together the content by reviewing mult
 - [How Riot Gaming Levels Up With Sentry](https://sentry.io/customers/riot/): If errors are the enemies of game development, then error monitoring is like getting a character boost. Below is an exce
-- [The reliability platform that relies on Sentry—how Rootly reduces MTTR by 50%](https://sentry.io/customers/rootly/): The reliability platform that relies on Sentry—how Rootly reduces MTTR by 50&#37;
+- [The reliability platform that relies on Sentry—how Rootly reduces MTTR by 50%](https://sentry.io/customers/rootly/): The reliability platform that relies on Sentry—how Rootly reduces MTTR by 50%
 - [Prioritizing and Resolving Issues in Under 10 Minutes with Custom Error Context](https://sentry.io/customers/rush/): How Sentry helps Rush proactively monitor edge cases, prioritize issues with the biggest impact on their customers, cap 
 - [Changing the Tires on a Moving Codebase](https://sentry.io/customers/simplelegal/): _2020 was a year of reckonings. And for all that was beyond one’s control, as the year went on, I found myself pouring m
 - [How the #1 pool management system is shipping ~65% faster with 50% YoY growth and 0 extra tabs](https://sentry.io/customers/skimmer/): Skimmer uses Sentry’s .NET/React/MAUI SDKs to tie errors to releases and commits, attach Session Replay, and follow one 
@@ -380,14 +374,12 @@ _Source: https://docs.sentry.io/llms.txt_
 - [Runway + Sentry Integration](https://sentry.io/integrations/runway/): Smart automations and better visibility around Sentry signals.
 - [Segment + Sentry Integration](https://sentry.io/integrations/segment/): Turn on Sentry right from your Segment dashboard.
 - [Linear Agents + Sentry Integration](https://sentry.io/integrations/sentry-linear-agent/): A Sentry agent that creates Root Cause Analysis and Issue Fixes with Seer from in Linear
-- [SessionStack + Sentry Integration](https://sentry.io/integrations/sessionstack/): When an error occurs, see the user's in-app experience alongside Sentry's stack trace.
 - [Shortcut + Sentry Integration](https://sentry.io/integrations/shortcut/): Collaboration is a whole lot easier when your tools work well together.
-- [Slack + Sentry Integration](https://sentry.io/integrations/slack/): Send notifications to chatrooms so everyone on your team knows when an error needs to be resolved
+- [Slack + Sentry Integration](https://sentry.io/integrations/slack/): Get Sentry alerts in Slack, triage and resolve issues, and debug with Seer without leaving the channel.
 - [Split + Sentry Integration](https://sentry.io/integrations/split/): Using Split with Sentry you can compare the features your users have accessed against the errors they've encountered to 
 - [Strapi + Sentry Integration](https://sentry.io/integrations/strapi/): Track your errors in your Strapi headless CMS project with Sentry
 - [Supabase + Sentry Integration](https://sentry.io/integrations/supabase/): Detect and resolve database and edge functions issues fast.
 - [Teamwork + Sentry Integration](https://sentry.io/integrations/teamwork/): Link issues tracked in Sentry to new or existing tasks in Teamwork, ready to be worked on by the team.
-- [Trello + Sentry Integration](https://sentry.io/integrations/trello/): Track errors collaboratively by creating Trello cards from a Sentry issue with a single click
 - [Turso + Sentry Integration](https://sentry.io/integrations/turso/): Trace slow queries, and capture SQLite errors with Sentry.
 - [Twilio + Sentry Integration](https://sentry.io/integrations/twilio/): Integrate Sentry into your Twilio Flex Agent Desktop to collect errors, traces, and breadcrumbs from your contact center
 - [Vanta + Sentry Integration](https://sentry.io/integrations/vanta/): Vanta is the fastest path to compliance, helping your business improve its security by continuously monitoring systems a
@@ -402,9 +394,8 @@ _Source: https://docs.sentry.io/llms.txt_
 - [Control Session Replay Sampling per Page with a React Hook](https://sentry.io/cookbook/control-session-replay-sampling-per-page/): Set Session Replay sampling per page in Next.js or React with a custom hook: record, buffer until an error, or skip each
 - [Create Sentry Dashboards with Your AI Coding Agent](https://sentry.io/cookbook/create-dashboards-with-ai-agent/): Use the Sentry CLI and your AI coding agent's repo context to automatically create meaningful dashboards (errors, perfor
 - [Build a dashboard and alert from Next.js custom metrics](https://sentry.io/cookbook/custom-metrics-dashboard-alerts-nextjs/): Emit a custom metric from your Next.js app, build a dashboard around it, and add a threshold or anomaly-detection alert 
-- [Debug iOS App Hangs With MetricKit and Sentry](https://sentry.io/cookbook/debug-ios-hangs-with-metrickit/): Capture MetricKit hang diagnostics in your iOS app, inspect representative stack traces, and use symbolicated flame grap
 - [Debug silent checkout failures in Next.js with Sentry](https://sentry.io/cookbook/debug-silent-checkout-failures-nextjs/): Find out why your Next.js checkout fails silently. Catch swallowed errors, trace failed payments, watch the session, and
-- [Debug 'Undefined Is Not an Object' in React Native](https://sentry.io/cookbook/debug-undefined-react-native/): Use Sentry Logs in React Native and your backend to debug undefined properties, pinpoint timing bugs vs data issues, and
+- [Debug ‘Undefined Is Not an Object’ in React Native](https://sentry.io/cookbook/debug-undefined-react-native/): Use Sentry Logs in React Native and your backend to debug undefined properties, pinpoint timing bugs vs data issues, and
 - [Debug and fix issues with Sentry MCP in Claude Code](https://sentry.io/cookbook/debug-with-sentry-mcp-claude-code/): Connect Sentry to Claude Code via MCP so your AI agent can pull issues, read traces and logs, run Seer analysis, and app
 - [Debug and fix production issues with Sentry MCP in Warp](https://sentry.io/cookbook/debug-with-sentry-mcp-warp/): Connect Sentry to Warp via MCP so your AI terminal agent can pull issues, read traces and logs, run a Seer root-cause an
 - [Connect Sentry to Devin Oncall](https://sentry.io/cookbook/devin-oncall-sentry/): Connect Sentry to Devin's Oncall to investigate alerts, bugs, and incidents. Give Devin access to Sentry context to help
@@ -443,91 +434,70 @@ _Source: https://docs.sentry.io/llms.txt_
 - [Fix React Native Performance in a Slow Checkout Flow](https://sentry.io/cookbook/track-checkout-performance-react-native/): Use Sentry tracing to instrument a React Native checkout flow with a Python backend, identify slow HTTP requests, and se
 - [Use @vercel/otel with Sentry to trace Vercel AI SDK calls](https://sentry.io/cookbook/vercel-ai-sdk-otel-sentry/): Export Vercel AI SDK spans from your @vercel/otel pipeline to Sentry over OTLP on SDK v11, without duplicate spans or a 
 
-## Features
-- [Breadcrumbs](https://sentry.io/features/breadcrumbs/): With Breadcrumbs, you can see what events lead to errors on both the client side & the servicer side. Request a demo & t
-- [Context](https://sentry.io/features/context/): See the whole view into new releases & track important information like errors by user or number of users affected with 
-- [Cross-project Issues](https://sentry.io/features/cross-project-issues/): Navigate errors & performance issues across multiple projects quickly, with the option to filter for through date ranges
-- [Build Custom Queries to Find Code Errors and Performance Issues](https://sentry.io/features/custom-queries/): Get to the root cause of code errors & determine what is causing the error with Custom Queries in Discover. Learn how to
-- [Application Dashboards](https://sentry.io/features/dashboards/): With Dashboards, you can see data visualizations of errors and transactions in your organization. See how to build and s
-- [Issue Owners](https://sentry.io/features/owners/): Find, assign, and alert users or teams to specific issues. Find out how to automatically assign tasks to developers with
-- [Releases](https://sentry.io/features/releases/): Identify and resolve high-impact issues with the help of our Releases feature. Learn how to get crash data & compare mul
-- [Stack Trace: Inspect, Enhance & Filter](https://sentry.io/features/stacktrace/): Get stack traces with everything you wish they had. From integrating sourcemaps to symbolication for Cocoa, see how Sent
-
 ## Events
 - [Sentry Events](https://sentry.io/events/): Conferences, workshops, and meetups where you can connect with the Sentry team and community.
-- [Sentry @ AI Engineering World Fair 2025](https://sentry.io/events/ai-engineering-world-fair-2025/): Come find our booth at the AI Engineering World Fair 2025. We'll be showing off Seer, our latest release.
-- [Someone's gotta babysit the bots. Sentry's at The AI Engineer World's Fair Summit](https://sentry.io/events/ai-engineers-worlds-fair-2026/): AI agents break in ways traditional monitoring was never designed to catch. Sentry gives you full visibility into every 
-- [Sentry @ AWS re:Invent 2025](https://sentry.io/events/aws-reinvent-2025/): Meet Sentry at AWS re:Invent — connect with us for demos, happy hours, and booth info.
-- [Quit Buggin’. Sentry’s at AWS re:Invent 2026](https://sentry.io/events/aws-reinvent-2026/): Join us at AWS re:Invent to learn how to automate debugging and monitor your agents with Sentry. Come find us at Booth 2
-- [Sentry @ Develop:Brighton 2025](https://sentry.io/events/develop-brighton-2025/): Visit Sentry at Develop:Brighton 2025 in Brighton, UK. Find us at booth #A48.
-- [Keep your gamers gaming. Sentry's at gamescom 2026](https://sentry.io/events/gamescom-2026/): Crashes don't clock out at 5pm. Neither should your visibility. Sentry gives you the context to debug crashes and failed
+- [Someone’s gotta babysit the bots. Sentry’s at The AI Engineer World’s Fair Summit](https://sentry.io/events/ai-engineers-worlds-fair-2026/): AI agents break in ways traditional monitoring was never designed to catch. Sentry gives you full visibility into every 
+- [Quit Buggin’ | Sentry’s at AWS re:Invent 2026](https://sentry.io/events/aws-reinvent-2026/): Join us at AWS re:Invent to learn how to automate debugging and monitor your agents with Sentry. Come find us at Booth 2
+- [Keep your gamers gaming. Sentry’s at gamescom 2026](https://sentry.io/events/gamescom-2026/): Crashes don't clock out at 5pm. Neither should your visibility. Sentry gives you the context to debug crashes and failed
 - [See you at GDC 2026](https://sentry.io/events/gdc/): We'll be in San Francisco March 9-13 at Booth #1749. Stop by for live console demos, swag, and to chat about how Sentry 
-- [Quit Buggin'. Sentry's at GitHub Universe 2026](https://sentry.io/events/github-universe-2026/): Your agents are writing code and running in your CI. When one breaks something, Sentry is how you find out what it actua
+- [Quit Buggin’ | Sentry’s at GitHub Universe 2026](https://sentry.io/events/github-universe-2026/): Your agents are writing code and running in your CI. When one breaks something, Sentry is how you find out what it actua
 - [See you at Google Cloud Next 2026](https://sentry.io/events/google-cloud-next/): Move faster with AI — and know exactly what to do when it breaks. Sentry has the context. Seer has the answers. See us a
 - [Sentry @ Google Cloud Next 2025](https://sentry.io/events/google-cloud-next-2025/): Join Sentry at Google Cloud Next 2025 in Las Vegas.
 - [See you at HumanX 2026](https://sentry.io/events/humanx/): Your AI agent is running, then suddenly goes off the rails. Sentry has the context, and Seer has the answers. Come see u
-- [Quit Buggin’. Sentry’s at KubeCon 2026](https://sentry.io/events/kubecon-2026/): Your agents are writing code and running in your CI. When one breaks something, Sentry finds out why and helps those age
-- [Sentry @ Microsoft Build 2025](https://sentry.io/events/microsoft-build-2025/): Visit Sentry at Microsoft Build 2025 in Seattle. Find us at booth #316.
-- [Sentry @ PyCon US 2025](https://sentry.io/events/pycon-us-2025/): Visit Sentry at PyCon US 2025 in Pittsburgh. Find us at booth #608.
-- [Someone's gotta babysit the bots. Sentry's at RAISE Summit](https://sentry.io/events/raise-summit-2026/): AI agents break in ways traditional monitoring was never designed to catch. Sentry gives you full visibility into every 
-- [Quit Buggin'. Sentry's at WeAreDevelopers](https://sentry.io/events/wearedevelopers-north-america-2026/): Less time hunting bugs. More time shipping. Stop by Booth 639 to see Sentry's latest — live demos, real code, real error
-- [Quit Buggin'. Sentry's at WeAreDevelopers](https://sentry.io/events/wearedevelopers-world-conference-2026/): Less time hunting bugs. More time shipping. Stop by Booth A_14 at Hall A to see Sentry's latest — live demos, real code,
-- [Sentry @ WeAreDevelopers World Congress 2025](https://sentry.io/events/wearedevelopers-world-congress-2025/): Visit Sentry at WeAreDevelopers World Congress 2025 in Berlin. Find us at booth A_06 in Hall A.
+- [Quit Buggin’ | Sentry’s at KubeCon 2026](https://sentry.io/events/kubecon-2026/): Your agents are writing code and running in your CI. When one breaks something, Sentry finds out why and helps those age
+- [Someone’s gotta babysit the bots. Sentry’s at RAISE Summit](https://sentry.io/events/raise-summit-2026/): AI agents break in ways traditional monitoring was never designed to catch. Sentry gives you full visibility into every 
+- [Quit Buggin’ | Sentry’s at WeAreDevelopers](https://sentry.io/events/wearedevelopers-north-america-2026/): Less time hunting bugs. More time shipping. Stop by Booth 639 to see Sentry's latest — live demos, real code, real error
+- [Quit Buggin’ | Sentry’s at WeAreDevelopers](https://sentry.io/events/wearedevelopers-world-conference-2026/): Less time hunting bugs. More time shipping. Stop by Booth A_14 at Hall A to see Sentry's latest — live demos, real code,
 
 ## Sentry Answers
 - [Sentry Answers — Common Programming Questions](https://sentry.io/answers/): Answers and explanations to help developers understand concepts and avoid future problems.
 
 ## About
-- [About Sentry](https://sentry.io/about/): Sentry is an open-source application monitoring platform used by over 4 million developers worldwide.
-- [Sentry Unveils New Unified SDK And NDK For Application Error Monitoring On Android](https://sentry.io/about/press-releases/new-unified-sdk-for-android/)
-- [Sentry Acquires Analytics Firm Specto to Add Continuous Profiling to Mobile Application Monitoring](https://sentry.io/about/press-releases/sentry-acquires-analytics-firm-specto-to-add-continuous-profiling-to-mobile-application-monitoring/)
-- [Sentry Acquires Codecov](https://sentry.io/about/press-releases/sentry-acquires-codecov/)
-- [Sentry Acquires Emerge Tools to Help Developers Ship Better, Faster Mobile Apps](https://sentry.io/about/press-releases/sentry-acquires-emerge-tools-to-enhance-its-mobile-app-monitoring-solution/)
-- [Sentry Adds Google Web Vitals, Performance Monitoring SDKs for PHP, Node, Ruby, and Serverless](https://sentry.io/about/press-releases/sentry-adds-google-web-vitals-performance-monitoring-sdks-for-php-node-ruby-and-serverless/)
-- [Sentry Adds Performance Monitoring for React Native, Android and Xamarin, Updates Flutter SDK](https://sentry.io/about/press-releases/sentry-adds-performance-monitoring-for-react-native-android-and-xamarin-updates-flutter-sdk/)
-- [Sentry Announces $16M Series B Round with NEA and Accel](https://sentry.io/about/press-releases/sentry-announces-16m-series-b-round-with-nea-and-accel/)
-- [Sentry Announces Additional Functionality to its Developer-First Performance Monitoring Platform to Address Developer Actionability Gaps](https://sentry.io/about/press-releases/sentry-announces-additional-functionality-to-its-developer-first-performance-monitoring-platform-to-address-developer-actionability-gaps/)
-- [Sentry Announces AI Code Review: With New AI-Powered Feature, Developers Can Now Stop Bugs Before They Reach Production](https://sentry.io/about/press-releases/sentry-announces-ai-code-review/)
-- [Sentry Announces Enhancements to Performance, Driving Faster Time to Resolution  while Increasing Affordability](https://sentry.io/about/press-releases/sentry-announces-enhancements-to-performance-driving-faster-time-to-resolution-while-increasing-affordability/)
-- [Sentry Announces Comprehensive Error Monitoring and Crash Reporting for Gaming Consoles](https://sentry.io/about/press-releases/sentry-announces-error-monitoring-for-gaming-consoles/)
-- [Sentry Announces EU Data Region, Significant Upgrades to its Performance Monitoring Platform, and Expansion of Ecosystem Support](https://sentry.io/about/press-releases/sentry-announces-eu-data-region-significant-upgrades-to-its-performance-monitoring-platform-and-expansion-of-ecosystem-support/)
+- [About Sentry](https://sentry.io/about/): Sentry helps every developer diagnose, fix, and optimize the performance of their code. It supports more than 100 langua
+- [Sentry Unveils New Unified SDK And NDK For Application Error Monitoring On Android](https://sentry.io/about/press-releases/new-unified-sdk-for-android/): Delivers Rich Context to Enable Developers to Identify, Prioritize and Fix Application Errors Faster Across Mobile, Nati
+- [Sentry Acquires Analytics Firm Specto to Add Continuous Profiling to Mobile Application Monitoring](https://sentry.io/about/press-releases/sentry-acquires-analytics-firm-specto-to-add-continuous-profiling-to-mobile-application-monitoring/): Founders, Former Facebook Mobile Engineers to Join Sentry Team, bringing exceptional experience in mobile application de
+- [Sentry Acquires Codecov](https://sentry.io/about/press-releases/sentry-acquires-codecov/): Ensuring code quality earlier in the development life cycle while increasing developer velocity and productivity
+- [Sentry Acquires Emerge Tools to Help Developers Ship Better, Faster Mobile Apps](https://sentry.io/about/press-releases/sentry-acquires-emerge-tools-to-enhance-its-mobile-app-monitoring-solution/): Emerge's suite of tools will help Sentry build the most complete mobile app monitoring solution on the market
+- [Sentry Adds Google Web Vitals, Performance Monitoring SDKs for PHP, Node, Ruby, and Serverless](https://sentry.io/about/press-releases/sentry-adds-google-web-vitals-performance-monitoring-sdks-for-php-node-ruby-and-serverless/): Developers can find and resolve performance bottlenecks with just five lines of code
+- [Sentry Adds Performance Monitoring for React Native, Android and Xamarin, Updates Flutter SDK](https://sentry.io/about/press-releases/sentry-adds-performance-monitoring-for-react-native-android-and-xamarin-updates-flutter-sdk/): Application monitoring advancements deliver critical insight for mobile applications, adding code observability to ensur
+- [Sentry Announces $16M Series B Round with NEA and Accel](https://sentry.io/about/press-releases/sentry-announces-16m-series-b-round-with-nea-and-accel/): New Products, New Executives and Half-million Developers
+- [Sentry Announces Additional Functionality to its Developer-First Performance Monitoring Platform to Address Developer Actionability Gaps](https://sentry.io/about/press-releases/sentry-announces-additional-functionality-to-its-developer-first-performance-monitoring-platform-to-address-developer-actionability-gaps/): Expanded monitoring platform includes early access to Real User Application Profiling and Session Replay
+- [Sentry Announces AI Code Review: With New AI-Powered Feature, Developers Can Now Stop Bugs Before They Reach Production](https://sentry.io/about/press-releases/sentry-announces-ai-code-review/): AI code review accelerates Sentry’s growing role in pre-release software development, doubling down on Sentry’s mission 
+- [Sentry Announces Enhancements to Performance, Driving Faster Time to Resolution  while Increasing Affordability](https://sentry.io/about/press-releases/sentry-announces-enhancements-to-performance-driving-faster-time-to-resolution-while-increasing-affordability/): Developer-first platform sees 97% surge in Performance revenue
+- [Sentry Announces Comprehensive Error Monitoring and Crash Reporting for Gaming Consoles](https://sentry.io/about/press-releases/sentry-announces-error-monitoring-for-gaming-consoles/): Support for Xbox, PlayStation, and Nintendo Switch gives developers unified visibility to deliver exceptional player exp
+- [Sentry Announces EU Data Region, Significant Upgrades to its Performance Monitoring Platform, and Expansion of Ecosystem Support](https://sentry.io/about/press-releases/sentry-announces-eu-data-region-significant-upgrades-to-its-performance-monitoring-platform-and-expansion-of-ecosystem-support/): Developer-first platform offers Data Residency in EU for all customers
 - [Sentry Application Monitoring Achieves 200% Increase in Enterprise Growth Scaling to a Total of 18K+ Paid Customers](https://sentry.io/about/press-releases/sentry-application-monitoring-achieves-200-increase-in-enterprise-growth/)
-- [Sentry Bolsters Enterprise Offering With Custom Dashboards and Automated Ticket Creation](https://sentry.io/about/press-releases/sentry-bolsters-enterprise-offering-with-custom-dashboards-and-automated-ticket-creation/)
-- [Sentry Brings Performance Monitoring to the Developer](https://sentry.io/about/press-releases/sentry-brings-performance-monitoring-to-the-developer/)
-- [Sentry Delivers Full Suite of Application Monitoring Capabilities to JavaScript Developers](https://sentry.io/about/press-releases/sentry-delivers-full-suite-of-application-monitoring-capabilities-to-javaScript-developers/)
-- [Sentry Expands Capabilities as Demand Increases for Mobile Application Monitoring](https://sentry.io/about/press-releases/sentry-expands-capabilities-as-demand-increases-for-mobile-application-monitoring/)
-- [Sentry Expands Code Observability for Next.js](https://sentry.io/about/press-releases/sentry-expands-code-observability-for-nextjs/)
-- [Sentry Expands Platform Capabilities to Improve Developer Workflows](https://sentry.io/about/press-releases/sentry-expands-platform-capabilities-to-improve-developer-workflows/)
-- [Sentry Expands Seer AI Debugging Agent to Local Development and Code Review](https://sentry.io/about/press-releases/sentry-expands-seer-ai-debugging-agent/)
+- [Sentry Bolsters Enterprise Offering With Custom Dashboards and Automated Ticket Creation](https://sentry.io/about/press-releases/sentry-bolsters-enterprise-offering-with-custom-dashboards-and-automated-ticket-creation/): New capabilities empower enterprise software teams to share deep context and insight across multiple teams and automatic
+- [Sentry Brings Performance Monitoring to the Developer](https://sentry.io/about/press-releases/sentry-brings-performance-monitoring-to-the-developer/): Agentless client-side monitoring solution enables developers to find and resolve performance bottlenecks with just five 
+- [Sentry Delivers Full Suite of Application Monitoring Capabilities to JavaScript Developers](https://sentry.io/about/press-releases/sentry-delivers-full-suite-of-application-monitoring-capabilities-to-javascript-developers/): Sentry’s capabilities empower developers to quickly and efficiently identify errors, resolve performance bottlenecks, an
+- [Sentry Expands Capabilities as Demand Increases for Mobile Application Monitoring](https://sentry.io/about/press-releases/sentry-expands-capabilities-as-demand-increases-for-mobile-application-monitoring/): Sentry's platform helps developers diagnose, fix, and optimize the performance of their code.
+- [Sentry Expands Code Observability for Next.js](https://sentry.io/about/press-releases/sentry-expands-code-observability-for-nextjs/): New monitoring capabilities for Next.js give developers a deeper view into application health to deliver consistent, sea
+- [Sentry Expands Platform Capabilities to Improve Developer Workflows](https://sentry.io/about/press-releases/sentry-expands-platform-capabilities-to-improve-developer-workflows/): New features help developers cut time to solve critical code-level issues by more easily surfacing context that matters.
+- [Sentry Expands Seer AI Debugging Agent to Local Development and Code Review](https://sentry.io/about/press-releases/sentry-expands-seer-ai-debugging-agent/): AI agent now supports earlier bug detection under a single flat pricing model
 - [Sentry Introduces Size Analysis to Help Developers Tackle Mobile App Bloat](https://sentry.io/about/press-releases/sentry-introduces-size-analysis/)
 - [Sentry is now available to all Nintendo Switch developers to help battle game crashes](https://sentry.io/about/press-releases/sentry-is-now-available-to-all-nintendo-switch-developers-to-help-battle-game-crashes/)
-- [Sentry Introduces Application Metrics: High-Cardinality, Trace-Connected Metrics for Application Debugging](https://sentry.io/about/press-releases/sentry-launches-application-metrics/)
-- [Sentry Launches Monitoring Tool for MCP Servers](https://sentry.io/about/press-releases/sentry-launches-monitoring-tool-for-mcp-servers/)
-- [Sentry Launches Seer Agent, Enabling Developers to Investigate Any Production Problem in Plain Language](https://sentry.io/about/press-releases/sentry-launches-seer-agent/)
-- [Sentry Names Former Atlassian Leader as CRO Amid Strong Customer and Product Growth in Application Health Monitoring](https://sentry.io/about/press-releases/sentry-names-former-atlassian-leader-as-cro-amid-strong-customer-and-product-growth-in-application-health-monitoring/)
+- [Sentry Introduces Application Metrics: High-Cardinality, Trace-Connected Metrics for Application Debugging](https://sentry.io/about/press-releases/sentry-launches-application-metrics/): Developers can capture application telemetry once and query it any way they need, with a direct path from metric spike t
+- [Sentry Launches Monitoring Tool for MCP Servers](https://sentry.io/about/press-releases/sentry-launches-monitoring-tool-for-mcp-servers/): MCP servers break too. Now you’ll know why.
+- [Sentry Launches Seer Agent, Enabling Developers to Investigate Any Production Problem in Plain Language](https://sentry.io/about/press-releases/sentry-launches-seer-agent/): Seer Agent advances Sentry's end-to-end AI debugging platform, letting developers ask questions and get answers across S
+- [Sentry Names Former Atlassian Leader as CRO Amid Strong Customer and Product Growth in Application Health Monitoring](https://sentry.io/about/press-releases/sentry-names-former-atlassian-leader-as-cro-amid-strong-customer-and-product-growth-in-application-health-monitoring/): Loved by More Than One Million Developers, Sentry’s User Base Grows to More Than 80,000 Organizations Worldwide and Ente
 - [Sentry Raises $40 Million Series C to Reinvent Application Performance Monitoring (APM)](https://sentry.io/about/press-releases/sentry-raises-40m-series-c-to-reinvent-application-performance-monitoring/)
-- [Sentry Raises $60 Million in Series D Funding at $1 Billion Valuation](https://sentry.io/about/press-releases/sentry-raises-60-million-in-series-d-funding-at-1-billion-valuation/)
-- [Sentry Raises $90 Million in Series E Funding to Expand and Drive Adoption of Developer-first Application Monitoring](https://sentry.io/about/press-releases/sentry-raises-90-million-in-series-e-funding-to-expand-and-drive-adoption-of-developer-first-application-monitoring/)
-- [Sentry Structured Logs Now Available to All](https://sentry.io/about/press-releases/sentry-structured-logs-now-available-to-all/)
-- [Solve Issues Faster with Sentry’s New Enterprise Capabilities](https://sentry.io/about/press-releases/solve-issues-faster-with-sentrys-new-enterprise-capabilities/)
+- [Sentry Raises $60 Million in Series D Funding at $1 Billion Valuation](https://sentry.io/about/press-releases/sentry-raises-60-million-in-series-d-funding-at-1-billion-valuation/): Developers at more than 68,000 organizations rely on Sentry’s application monitoring solutions to help them build except
+- [Sentry Raises $90 Million in Series E Funding to Expand and Drive Adoption of Developer-first Application Monitoring](https://sentry.io/about/press-releases/sentry-raises-90-million-in-series-e-funding-to-expand-and-drive-adoption-of-developer-first-application-monitoring/): Used by 3.5 million developers, the company announces 240% growth in customers using Sentry Performance Monitoring
+- [Sentry Structured Logs Now Available to All](https://sentry.io/about/press-releases/sentry-structured-logs-now-available-to-all/): With live tailing, dashboards, and trace-connected insights, Sentry Logs delivers the context developers—and their AI co
+- [Solve Issues Faster with Sentry’s New Enterprise Capabilities](https://sentry.io/about/press-releases/solve-issues-faster-with-sentrys-new-enterprise-capabilities/): Software teams can reduce risk and management overhead with percent-based alerts, Code Owners for GitHub and GitLab, per
 
 ## Legal
+- [Acceptable Use Policy](https://sentry.io/legal/aup/)
 - [Business Associate Amendment](https://sentry.io/legal/baa/)
 - [Business Associate Amendment](https://sentry.io/legal/baa/1.0.0/)
-- [Business Associate Amendment](https://sentry.io/legal/baa/1.0.1/)
 - [California Consumer Privacy Act Addendum](https://sentry.io/legal/ccpa/)
-- [California Consumer Privacy Act Addendum](https://sentry.io/legal/ccpa/1.0.0/)
-- [Contract Definitions](https://sentry.io/legal/contract-definitions/)
-- [Contract Definitions](https://sentry.io/legal/contract-definitions/1.0.0/)
 - [Data Processing Addendum](https://sentry.io/legal/dpa/)
 - [Data Processing Addendum](https://sentry.io/legal/dpa/1.0.0/)
 - [Data Processing Addendum](https://sentry.io/legal/dpa/2.0.0/)
 - [Data Processing Addendum](https://sentry.io/legal/dpa/3.0.0/)
 - [Data Processing Addendum](https://sentry.io/legal/dpa/4.0.0/)
 - [Data Processing Addendum](https://sentry.io/legal/dpa/5.0.0/)
-- [Data Processing Addendum](https://sentry.io/legal/dpa/5.1.0/)
 - [Non-Disclosure Agreement](https://sentry.io/legal/nda/)
-- [Non-Disclosure Agreement](https://sentry.io/legal/nda/1.0.0/)
 - [Privacy Policy](https://sentry.io/legal/privacy/)
 - [Privacy Policy](https://sentry.io/legal/privacy/1.0.0/)
 - [Privacy Policy](https://sentry.io/legal/privacy/2.0.0/)
@@ -544,7 +514,6 @@ _Source: https://docs.sentry.io/llms.txt_
 - [Subprocessors](https://sentry.io/legal/subprocessors/2.0.0/)
 - [Subprocessors](https://sentry.io/legal/subprocessors/2.1.0/)
 - [Subprocessors](https://sentry.io/legal/subprocessors/2.2.0/)
-- [Subprocessors](https://sentry.io/legal/subprocessors/2.3.0/)
 - [Terms of Service](https://sentry.io/legal/terms/)
 - [Terms of Service](https://sentry.io/legal/terms/1.0.0/)
 - [Terms of Service](https://sentry.io/legal/terms/1.1.0/)
@@ -553,31 +522,25 @@ _Source: https://docs.sentry.io/llms.txt_
 - [Terms of Service](https://sentry.io/legal/terms/3.0.0/)
 
 ## Pricing
-- [Pricing: Free Developer Plan, Pay as You Grow](https://sentry.io/pricing/): Event-based pricing across errors, traces, replays, and logs. Start free on the Developer plan forever, or try Business 
+- [Pricing: Free Developer Plan, Pay as You Grow](https://sentry.io/pricing/): Flat monthly plans with a baseline volume of every telemetry type, plus usage-based pricing beyond it. Compare Developer
 
 ## Signup
 - [Start your free trial | Unlimited events 14 days](https://sentry.io/signup/): Debug any software issue, onboard your team, and integrate with your systems. You get 14 days free on our Business plan 
 
 ## Demo
-- [Request a Demo](https://sentry.io/demo/): Learn about what Sentry is and what it can do.
+- [Request a Demo](https://sentry.io/demo/): Learn about what Sentry is and what it can do
 
 ## Security
-- [Sentry Security & Compliance](https://sentry.io/security/): Sentry is committed to the security and privacy of our customers' data.
+- [Security, Privacy, and Compliance Practices](https://sentry.io/security/): How Sentry secures your application data with encryption, access controls, vulnerability disclosure, and trust posture. 
 
 ## careers
 - [Careers at Sentry](https://sentry.io/careers/): Join the team building the developer tools that millions rely on every day.
 
-## community
-- [Sentry Community](https://sentry.io/community/): Join the Sentry developer community on Discord, GitHub, and more.
-
 ## platforms
-- [Sentry Platform Support](https://sentry.io/platforms/): Sentry supports 100+ platforms and frameworks across web, mobile, desktop, and gaming.
+- [Platforms](https://sentry.io/platforms/): Track errors and performance issues in every language, framework, and library.
 
 ## privacy
-- [Privacy Policy](https://sentry.io/privacy/)
+- [Privacy Policy](https://sentry.io/privacy/): What, exactly, are we doing with your data? We'll tell you.
 
 ## terms
-- [Terms of Service](https://sentry.io/terms/)
-
-## welcome
-- [Application Performance Monitoring & Error Tracking Software](https://sentry.io/welcome/): Application performance monitoring for developers & software teams to see errors clearer, solve issues faster & continue
+- [Terms of Service](https://sentry.io/terms/): Terms of Service for Sentry

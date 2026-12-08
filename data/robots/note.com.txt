@@ -5,7 +5,8 @@ Disallow: /preview/*
 Disallow: /api/*
 Disallow: /pdf/*
 Disallow: /wrap_up/*
-Disallow: /search
+Disallow: /search$
+Disallow: /search?*
 Disallow: /login?*
 Disallow: /signup?*
 Disallow: /m/*/archive
@@ -40,7 +41,8 @@ Disallow: /*/rss
 Disallow: /intent/*
 Disallow: /wrap_up/*
 Disallow: /preview/*
-Disallow: /search
+Disallow: /search$
+Disallow: /search?*
 Disallow: /tag/vm/investment_money/*?
 
 User-agent: Twitterbot

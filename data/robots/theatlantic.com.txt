@@ -391,7 +391,6 @@ User-agent: everyfeed-spider
 User-agent: EveryoneSocialBot
 User-agent: EvoUptimeBot
 User-agent: ExaBot
-User-agent: ExaSearchBot
 User-agent: Experibot
 User-agent: expo-research-bot
 User-agent: ExposureWatch-Benchmark

@@ -66,6 +66,9 @@ Sitemap: https://www.fiverr.com/sitemap_users.xml.gz
 Sitemap: https://www.fiverr.com/sitemap_categories.xml.gz
 Sitemap: https://www.fiverr.com/sitemap_tags.xml.gz
 Sitemap: https://www.fiverr.com/sitemap_logomaker_tags.xml.gz
+Sitemap: https://www.fiverr.com/sitemap_static_pages.xml.gz
+Sitemap: https://www.fiverr.com/sitemap_filtered_listing_pages.xml.gz
+Sitemap: https://www.fiverr.com/sitemap_skills.xml.gz
 # Blocking AdsBots
 User-agent: AdsBot-Google
 Disallow: /api/v1/activities

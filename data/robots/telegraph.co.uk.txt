@@ -181,6 +181,33 @@ Allow: /trusted-partners/
 Allow: /brand-usa
 Allow: /travel/visit-aarhus/
 Allow: /bespoke-content/
+Allow: /visual-stories/british-airways-hyatt/
+Allow: /visit-ireland/chefs-food-tour-map
+Allow: /travel/win-scenic-french-river-cruise/
+Allow: /travel/explore-canada/visiting-quebec-and-montreal/
+Allow: /travel/explore-canada/alberta-tourism-guide/
+Allow: /tips-for-visiting-spain/slow-travel-adventure-interactive-map
+Allow: /money/investing/navigating-future-trends/
+Allow: /money/investing/natwest/
+Allow: /money/investing/buying-physical-gold/
+Allow: /money/investing-in-your-future/
+Allow: /luxury/tudor-sports-watch-collection/
+Allow: /luxury/bvlgari-serpenti-collection/
+Allow: /food-and-drink/tesco-summer-wine-recommendations/
+Allow: /business/alberta-canada-tourism-investment/
+Allow: /beauty/philips-lumea-hair-removal/
+Allow: /travel/explore-canada/
+Allow: /food-and-drink/independent-winemakers-christmas/
+Allow: /travel/visit-victoria-australia/
+Allow: /travel/azores-holidays/
+Allow: /travel/explore-canada/nova-scotia-holidays/
+Allow: /luxury/jewellery/david-morris-diamonds-future-heirlooms/
+Allow: /travel/visit-aarhus-denmark/
+Allow: /travel/explore-canada/british-columbia-holidays/
+Allow: /food-and-drink/wine-matches/
+Allow: /family/child-protection-christmas/
+Allow: /rugby-union/non-contact-rugby-for-children/
+
 
 # Sitemap URLs
 Sitemap: https://www.telegraph.co.uk/sitemap.xml

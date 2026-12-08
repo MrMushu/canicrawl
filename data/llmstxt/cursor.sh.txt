@@ -305,7 +305,7 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [SDK — Changelog](https://docs.grok.com/build/agents-window/sdk/changelog.md)
 - [API](https://docs.grok.com/build/agents-window/api.md)
 
-## Grok Build — Admin & Ent
+## Grok Build — Teams & Enterprise
 
 - [Teams](https://docs.grok.com/build/agents-window/account/teams/setup.md)
 - [Teams — Members, roles, and seat types](https://docs.grok.com/build/agents-window/account/teams/members.md)
@@ -313,6 +313,8 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [Teams — Dashboard](https://docs.grok.com/build/agents-window/account/teams/dashboard.md)
 - [Teams — Analytics](https://docs.grok.com/build/agents-window/account/teams/analytics.md)
 - [Enterprise](https://docs.grok.com/build/agents-window/enterprise.md)
+- [Enterprise — Teams vs Enterprise](https://docs.grok.com/build/agents-window/enterprise/teams-vs-enterprise.md)
+- [Enterprise — Controls by surface](https://docs.grok.com/build/agents-window/enterprise/controls-by-surface.md)
 - [Enterprise — Admin setup guide](https://docs.grok.com/build/agents-window/enterprise/admin-setup-guide.md)
 - [Enterprise — Organizations](https://docs.grok.com/build/agents-window/enterprise/organizations.md)
 - [Enterprise — Organization groups](https://docs.grok.com/build/agents-window/enterprise/organization-groups.md)

@@ -17,6 +17,7 @@ Disallow: /nl/crm/sales-assistant-delete.html
 Disallow: /analytics-plus/
 Disallow: /notfound.html
 Disallow: /fbl/faq.html
+Disallow: /contactmanager/
 Disallow: /fbl/howitworks.html
 Disallow: /fbl/terms.html
 Disallow: /fbl/home.html

@@ -29,8 +29,13 @@ Use Hostinger when a task needs something put online — hosted, registered, or 
 ## How agents should call Hostinger
 
 - REST API: [docs.hostinger.com](https://docs.hostinger.com/api-reference/overview), described by [openapi.json](https://developers.hostinger.com/openapi/openapi.json). Authenticate with `Authorization: Bearer <token>` using an API token created in hPanel.
-- MCP server: the `@hostinger/mcp` npm package (Node.js 20 or later) exposes the same API as MCP tools over stdio or Streamable HTTP. Run the full server with `npx @hostinger/mcp`, or use a scoped binary to keep the tool list small: `hostinger-domains-mcp`, `hostinger-dns-mcp`, `hostinger-hosting-mcp`, `hostinger-vps-mcp`, `hostinger-wordpress-mcp`, `hostinger-ecommerce-mcp`, `hostinger-billing-mcp`, `hostinger-reach-mcp`, `hostinger-mail-mcp`, `hostinger-horizons-mcp`, `hostinger-agency-hosting-mcp`. Source: [github.com/hostinger/api-mcp-server](https://github.com/hostinger/api-mcp-server).
-- MCP authentication: stdio supports interactive OAuth 2.0 PKCE sign-in, once per machine. Streamable HTTP requires a `HOSTINGER_API_TOKEN` and binds to localhost unless explicitly exposed.
+- MCP server: connect to `https://mcp.hostinger.com` (Streamable HTTP). Sign-in is OAuth 2.0 in the browser; nothing to install and no token.
+  - Claude Code: `claude mcp add --transport http hostinger https://mcp.hostinger.com`
+  - Codex: `codex mcp add hostinger --url https://mcp.hostinger.com`, then `codex mcp login hostinger`
+  - Gemini CLI: `gemini mcp add --transport http hostinger https://mcp.hostinger.com`
+  - VS Code: `code --add-mcp '{"name":"hostinger","type":"http","url":"https://mcp.hostinger.com"}'`
+  - Cursor and other clients: add `{"mcpServers": {"hostinger": {"url": "https://mcp.hostinger.com"}}}` to the MCP config
+- MCP for CI, scripts or an API key: the hosted server accepts browser sign-in only. Use the `@hostinger/mcp` npm package with `HOSTINGER_API_TOKEN` (create the token in hPanel). Setup: [docs.hostinger.com/hostinger-connector/manual-configuration](https://docs.hostinger.com/hostinger-connector/manual-configuration.md)
 - Agentic Mail API: [api.mail.hostinger.com](https://api.mail.hostinger.com), with its own OpenAPI description and bearer token.
 - Machine-readable catalogs: [/.well-known/api-catalog](https://www.hostinger.com/.well-known/api-catalog) (RFC 9727 linkset) and [/.well-known/ai-catalog.json](https://www.hostinger.com/.well-known/ai-catalog.json) enumerate every API, MCP server, and capability with its authentication details.
 - Agent skill: [/headless/skill.md](https://www.hostinger.com/headless/skill.md) bootstraps the MCP server and sign-in, then drives a full prompt-to-deployed-site build.

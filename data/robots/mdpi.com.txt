@@ -69,8 +69,6 @@ Disallow: /journal/csbj$
 Disallow: /journal/csbj/*
 Disallow: /journal/aps$
 Disallow: /journal/aps/*
-Disallow: /journal/sustainfoods$
-Disallow: /journal/sustainfoods/*
 Disallow: /journal/drugreact$
 Disallow: /journal/drugreact/*
 Disallow: /journal/embodiedai$
@@ -85,8 +83,6 @@ Disallow: /journal/phc-f$
 Disallow: /journal/phc-f/*
 Disallow: /journal/phc-d$
 Disallow: /journal/phc-d/*
-Disallow: /journal/fea$
-Disallow: /journal/fea/*
 Disallow: /journal/lam$
 Disallow: /journal/lam/*
 Disallow: /journal/sca$
@@ -213,6 +209,8 @@ Disallow: /journal/radiolres$
 Disallow: /journal/radiolres/*
 Disallow: /journal/afm$
 Disallow: /journal/afm/*
+Disallow: /journal/eiet$
+Disallow: /journal/eiet/*
 Sitemap: https://www.mdpi.com/sitemap.xml
 Sitemap: https://www.mdpi.com/sitemap-static.xml
 Sitemap: https://www.mdpi.com/sitemap/sitemap.books.xml
