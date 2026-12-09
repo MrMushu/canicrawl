@@ -1,6 +1,6 @@
 ### Any bot scraping or crawling this site must abide by
 ### Terms of Service https://www.instacart.com/terms
-### Last Updated 02-20-2026
+### Last Updated 12-08-2026
 
 ### Rules for Google search ###
 User-Agent: Googlebot

@@ -4,3 +4,4 @@ Disallow: /static/
 Allow: /
 
 Sitemap: https://www.hcaptcha.com/sitemap.xml
+Sitemap: https://www.hcaptcha.com/sitemap-localized.xml

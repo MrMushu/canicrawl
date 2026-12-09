@@ -234,6 +234,8 @@ Allow: /*/design-school/
 Allow: /ai-connector/
 Allow: /*/ai-connector/
 Allow: /developers/
+Allow: /canva-cora/
+Allow: /*/canva-cora/
 
 User-agent: Bytespider
 User-agent: meta-externalagent

@@ -7,7 +7,7 @@ LaunchDarkly lets engineering, product, and AI teams change software behavior in
 Key facts:
 
 - Products: CodeControl (safe releases for AI-generated code) and AgentControl (runtime guardrails and rollback for AI agents), built on LaunchDarkly feature flags, experimentation, and observability.
-- Plans: a free Developer plan, pay-as-you-go Foundation, and Enterprise — all with unlimited seats. See [Pricing](https://launchdarkly.com/pricing/).
+- Plans: a free Developer plan, pay-as-you-go Foundation, and Enterprise — all with unlimited seats. See [Pricing](https://launchdarkly.com/pricing/md).
 - SDKs for all major server-side, client-side, mobile, and edge platforms, plus a REST API.
 - Developer documentation for agents is indexed separately at [LaunchDarkly Docs llms.txt](https://launchdarkly.com/docs/llms.txt).
 - The company name is written "**LaunchDarkly**" (one word, capital L and D).

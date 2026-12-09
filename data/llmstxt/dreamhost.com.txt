@@ -106,7 +106,6 @@ VPS hosting includes full root/sudo access and one-click deployment for popular 
 - [DreamCare Website Management](https://www.dreamhost.com/pro-services/management/dreamcare/) - Ongoing updates, monitoring, and support
 - [Hacked Site Repair](https://www.dreamhost.com/pro-services/management/hacked-site-repair/) - Malware removal and site recovery
 - [Website Transfer](https://www.dreamhost.com/pro-services/management/website-transfer/) - Professional site migration
-- [SEO Marketing](https://www.dreamhost.com/pro-services/marketing/seo-marketing/) - Search engine optimization services
 - [Social Media Marketing](https://www.dreamhost.com/pro-services/marketing/social-media-marketing/) - Social media management
 
 ## Security & Performance

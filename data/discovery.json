@@ -1,7 +1,7 @@
 {
- "date": "2026-12-08",
- "filesScanned": 624,
- "distinctTokens": 2857,
+ "date": "2026-12-09",
+ "filesScanned": 625,
+ "distinctTokens": 2826,
  "aiCandidates": [
   {
    "token": "Ai2Bot-Dolma",
@@ -576,6 +576,16 @@
    "aiHint": false
   },
   {
+   "token": "LinkUpBot",
+   "sites": 30,
+   "sample": [
+    "allrecipes.com",
+    "amazon.ca",
+    "amazon.co.jp"
+   ],
+   "aiHint": false
+  },
+  {
    "token": "iaskspider",
    "sites": 29,
    "sample": [
@@ -587,16 +597,6 @@
   },
   {
    "token": "ISSCyberRiskCrawler",
-   "sites": 29,
-   "sample": [
-    "allrecipes.com",
-    "amazon.ca",
-    "amazon.co.jp"
-   ],
-   "aiHint": false
-  },
-  {
-   "token": "LinkUpBot",
    "sites": 29,
    "sample": [
     "allrecipes.com",

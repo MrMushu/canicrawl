@@ -1,4 +1,6 @@
 Sitemap: https://www.flashscore.com/sitemap.xml
+Sitemap: https://www.flashscore.com/betting/sitemap.xml
+Sitemap: https://www.flashscore.com/betting/international-bookmakers/sitemap.xml
 
 User-agent: *
 Disallow: /standings/

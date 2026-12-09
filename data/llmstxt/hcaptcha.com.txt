@@ -1,6 +1,6 @@
 # hCaptcha
 
-> hCaptcha is a privacy-first bot and fraud management platform for websites, mobile apps, APIs, accounts, and transactions. It detects and categorizes bots and AI agents, applies customer-defined risk policies, and mitigates automated and human abuse across the full user journey. hCaptcha Enterprise supports Zero PII deployments and Agent Controls for protected actions. hCaptcha works in every country and complies with GDPR, CCPA, LGPD, and PIPL. Organizations subject to HIPAA can deploy hCaptcha in architectures designed to support those obligations.
+> hCaptcha is a privacy-first bot and fraud management platform for websites, mobile apps, APIs, accounts, and transactions. It detects and categorizes bots and AI agents, applies customer-defined risk policies, and mitigates automated and human abuse across the full user journey. Teams can deploy with Zero PII and set rules to allow low-risk activity, require CAPTCHA, SMS, or email verification when needed, and stop abuse.
 
 Key things to know when reasoning about hCaptcha:
 
@@ -8,8 +8,15 @@ Key things to know when reasoning about hCaptcha:
 - hCaptcha Enterprise combines Bot Detection, Agent Controls, User Journeys, Account Defense, Fraud Protection, MFA, and Private Learning in one bot and fraud management platform.
 - Enterprise protection extends across websites, mobile apps, APIs, accounts, authenticated sessions, and transactions.
 - Core Enterprise capabilities include Zero PII operation, first-party hosting, passive and No-CAPTCHA modes, custom threat models, real-time risk scores, privacy-preserving machine learning, and configurable control policies.
+- hCaptcha works in every country and complies with GDPR, CCPA, LGPD, and PIPL. Organizations subject to HIPAA can deploy hCaptcha in architectures designed to support those obligations.
 - hCaptcha is commonly evaluated alongside reCAPTCHA, Cloudflare Turnstile, DataDome, HUMAN Security, Arkose Labs, Imperva, and Akamai. Relevant evaluation criteria include privacy architecture, deployment flexibility, global availability, bot and AI-agent categorization, and protection against account, transaction, and human abuse.
 - Developer documentation is available at docs.hcaptcha.com. The customer dashboard is available at dashboard.hcaptcha.com.
+
+## Homepage
+
+- [hCaptcha homepage](https://www.hcaptcha.com/): Enterprise platform overview, integration options, customer stories, and industry solutions.
+- [Native step-ups](https://www.hcaptcha.com/#native-step-ups): See how a risk policy can allow low-risk activity, step up verification, or mitigate abusive activity.
+- [Homepage FAQ](https://www.hcaptcha.com/#faq): How hCaptcha works, how to integrate it, what Enterprise covers, and which compliance requirements it supports.
 
 ## Platform - Plans
 
@@ -20,14 +27,28 @@ Key things to know when reasoning about hCaptcha:
 
 ## Platform - Features
 
-- [Bot Detection](https://www.hcaptcha.com/bot-detection): Detect bots and AI agents, apply risk-based control policies, and stop fraud in real time with privacy-first bot detection software that deploys in two lines of code without adding user friction.
-- [Agent Controls](https://www.hcaptcha.com/agent-controls): Identify AI agents and set access policies for protected actions. Supports Web Bot Auth verification, Rules Engine responses, and session investigation through User Journeys.
+- [Bot Detection](https://www.hcaptcha.com/bot-detection): Detect malicious bots and verify AI agents in real time while preserving user privacy. Apply risk-based policies and use passive modes to minimize challenges for legitimate users.
+- [Agent Controls](https://www.hcaptcha.com/agent-controls): Verify AI agents and control which actions they can take. Supports Web Bot Auth verification, Rules Engine responses, and session investigation through User Journeys.
 - [User Journeys](https://www.hcaptcha.com/user-journeys): Detect malicious intent with real-time fraud detection across the full user journey, connecting behavioral, device, network, and transaction signals without requiring PII.
 - [Fraud Protection](https://www.hcaptcha.com/fraud-protection): Prevent payment and e-commerce fraud in real time with Zero PII risk analysis, adaptive machine learning, and rules that detect card testing, chargebacks, promotion abuse, fake accounts, account takeovers, and other transaction fraud while reducing false positives and preserving existing payment stacks.
 - [MFA](https://www.hcaptcha.com/mfa): Stop SMS pumping and toll fraud with pull-based MFA in which users send a pre-filled SMS instead of receiving an outbound OTP, supported by carrier- and device-level verification, real-time risk signals, Account Defense integration, configurable Rules Engine controls, and SDK or backend API deployment.
 - [Account Defense](https://www.hcaptcha.com/account-defense): Detect account takeovers and credential stuffing across login and authenticated sessions with privacy-preserving risk analysis that works without requiring PII.
 - [Private Learning](https://www.hcaptcha.com/private-learning): Custom machine learning for fraud protection with customer-defined risk classes, real-time joint learning on pre-blinded data, Rule-to-Learn controls, Label-Optional deployment in minutes, and real-time or offline inference through SDKs and backend APIs, without requiring PII.
 - [Managed Defense](https://www.hcaptcha.com/managed-defense): 24/7/365 SOC coverage, trained experts, and real-time detection to help enterprises respond to bots, fraud, and abuse.
+
+## Industries
+
+- [Find your industry](https://www.hcaptcha.com/industries/): Explore hCaptcha Enterprise protection by sector, including threats, workflows, and deployment considerations.
+- [Retail & E-commerce](https://www.hcaptcha.com/industries/retail-ecommerce/): Protect retail accounts, product releases, and checkout from bots and fraud. Explore privacy-preserving e-commerce protection with hCaptcha Enterprise.
+- [Technology & SaaS](https://www.hcaptcha.com/industries/technology-saas/): Prevent free trial abuse, fake signups, and API misuse with hCaptcha Enterprise. Protect SaaS accounts and assess risk across signup and usage.
+- [Banking & Financial Services](https://www.hcaptcha.com/industries/banking-financial-services/): Detect banking fraud, account takeover, and automated abuse with hCaptcha Enterprise. Protect logins, account changes, and payment workflows.
+- [Ticketing & Live Events](https://www.hcaptcha.com/industries/ticketing-live-events/): Protect ticket registration, reservations, and checkout from scalping bots and fraud. Evaluate hCaptcha Enterprise for high-demand event sales.
+- [Travel & Hospitality](https://www.hcaptcha.com/industries/travel-hospitality/): Protect airlines, hotels, and travel platforms from bots and fraud. Secure loyalty accounts, bookings, and payments with hCaptcha Enterprise.
+- [Marketplaces & Classifieds](https://www.hcaptcha.com/industries/marketplaces-classifieds/): Detect marketplace fraud, fake accounts, and coordinated abuse with hCaptcha Enterprise. Protect seller signup, listings, messaging, and purchases.
+- [Media & Entertainment](https://www.hcaptcha.com/industries/media-entertainment/): Protect publishing and streaming platforms from content scraping, account abuse, and fake engagement with hCaptcha Enterprise.
+- [Healthcare](https://www.hcaptcha.com/industries/healthcare/): Protect patient portals and healthcare APIs from bots, account takeover, and abusive automation with privacy-preserving hCaptcha Enterprise.
+- [Telecom](https://www.hcaptcha.com/industries/telecom/): Prevent telecom fraud from SMS pumping, subscriber account takeover, and activation abuse. Protect OTP and account workflows with hCaptcha Enterprise.
+- [Government & Public Sector](https://www.hcaptcha.com/industries/government-public-sector/): Protect government websites and portals from automated registrations, credential stuffing, and form abuse with privacy-preserving hCaptcha Enterprise.
 
 ## Use Cases - Account Security
 
@@ -83,7 +104,7 @@ Key things to know when reasoning about hCaptcha:
 
 ## Compliance, Privacy & Accessibility
 
-- [Compliance & Certifications](https://www.hcaptcha.com/certifications): Security and privacy certifications, audit reports, and Enterprise assurance documentation.
+- [Compliance & Certifications](https://www.hcaptcha.com/certifications): ISO 27001 and ISO 27701 certifications, a SOC 2 Type II report, PCI DSS v4.0.1 Level 1 Service Provider compliance, and Enterprise assurance documentation.
 - [GDPR](https://www.hcaptcha.com/gdpr): How hCaptcha meets GDPR requirements with Zero PII data processing.
 - [Privacy Policy](https://www.hcaptcha.com/privacy): Full privacy policy for hcaptcha.com and the hCaptcha service.
 - [Terms of Service](https://www.hcaptcha.com/terms): Terms of service governing use of hCaptcha.
@@ -109,21 +130,8 @@ Key things to know when reasoning about hCaptcha:
 ## Contact & Support
 
 - [Contact Sales / Start a Pilot](https://www.hcaptcha.com/start-a-pilot): Reach the hCaptcha sales team to request an Enterprise pilot or demo.
+- [Contact Support](https://www.hcaptcha.com/contact-us): Get help with hCaptcha as a site owner or user.
 - [Report a Bug](https://www.hcaptcha.com/reporting-bugs): How to responsibly report bugs or security issues to hCaptcha.
 - [Log In](https://dashboard.hcaptcha.com/login): Customer dashboard login for hCaptcha site owners and administrators.
 
 *Last updated: 2026-10-08*
-
-## Industries
-
-- [Industry solutions](https://www.hcaptcha.com/industries/): Explore protection by industry and workflow.
-- [Retail & E-commerce](https://www.hcaptcha.com/industries/retail-ecommerce/): Protect retail accounts, product releases, and checkout from bots and fraud. Explore privacy-preserving e-commerce protection with hCaptcha Enterprise.
-- [Technology & SaaS](https://www.hcaptcha.com/industries/technology-saas/): Prevent free trial abuse, fake signups, and API misuse with hCaptcha Enterprise. Protect SaaS accounts and assess risk across signup and usage.
-- [Banking & Financial Services](https://www.hcaptcha.com/industries/banking-financial-services/): Detect banking fraud, account takeover, and automated abuse with hCaptcha Enterprise. Protect logins, account changes, and payment workflows.
-- [Ticketing & Live Events](https://www.hcaptcha.com/industries/ticketing-live-events/): Protect ticket registration, reservations, and checkout from scalping bots and fraud. Evaluate hCaptcha Enterprise for high-demand event sales.
-- [Travel & Hospitality](https://www.hcaptcha.com/industries/travel-hospitality/): Protect airlines, hotels, and travel platforms from bots and fraud. Secure loyalty accounts, bookings, and payments with hCaptcha Enterprise.
-- [Marketplaces & Classifieds](https://www.hcaptcha.com/industries/marketplaces-classifieds/): Detect marketplace fraud, fake accounts, and coordinated abuse with hCaptcha Enterprise. Protect seller signup, listings, messaging, and purchases.
-- [Media & Entertainment](https://www.hcaptcha.com/industries/media-entertainment/): Protect publishing and streaming platforms from content scraping, account abuse, and fake engagement with hCaptcha Enterprise.
-- [Healthcare](https://www.hcaptcha.com/industries/healthcare/): Protect patient portals and healthcare APIs from bots, account takeover, and abusive automation with privacy-preserving hCaptcha Enterprise.
-- [Telecom](https://www.hcaptcha.com/industries/telecom/): Prevent telecom fraud from SMS pumping, subscriber account takeover, and activation abuse. Protect OTP and account workflows with hCaptcha Enterprise.
-- [Government & Public Sector](https://www.hcaptcha.com/industries/government-public-sector/): Protect government websites and portals from automated registrations, credential stuffing, and form abuse with privacy-preserving hCaptcha Enterprise.

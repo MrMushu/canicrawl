@@ -316,6 +316,7 @@ Translated versions of the pages below. Prefer the one matching the user's langu
 - https://www.intercom.com/fr-fr/pricing
 - https://www.intercom.com/fr-fr/pricing/calculator
 - https://www.intercom.com/fr-fr/solution-partner-program
+- https://www.intercom.com/fr-fr/startups-program
 - https://www.intercom.com/fr-fr/view-demos
 
 ### Español (Latinoamérica) (es) — /es-la/
@@ -333,6 +334,7 @@ Translated versions of the pages below. Prefer the one matching the user's langu
 - https://www.intercom.com/es-la/pricing
 - https://www.intercom.com/es-la/pricing/calculator
 - https://www.intercom.com/es-la/solution-partner-program
+- https://www.intercom.com/es-la/startups-program
 - https://www.intercom.com/es-la/view-demos
 
 ### Deutsch (de) — /de-de/
@@ -350,6 +352,7 @@ Translated versions of the pages below. Prefer the one matching the user's langu
 - https://www.intercom.com/de-de/pricing
 - https://www.intercom.com/de-de/pricing/calculator
 - https://www.intercom.com/de-de/solution-partner-program
+- https://www.intercom.com/de-de/startups-program
 - https://www.intercom.com/de-de/view-demos
 
 ### Português (Brasil) (pt-BR) — /pt-br/
@@ -367,6 +370,7 @@ Translated versions of the pages below. Prefer the one matching the user's langu
 - https://www.intercom.com/pt-br/pricing
 - https://www.intercom.com/pt-br/pricing/calculator
 - https://www.intercom.com/pt-br/solution-partner-program
+- https://www.intercom.com/pt-br/startups-program
 - https://www.intercom.com/pt-br/view-demos
 
 ---

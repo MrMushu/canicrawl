@@ -245,7 +245,7 @@ Disallow: /
 User-agent: Freshbot
 Disallow: /
 User-agent: NewsRoom.BI
-Disallow: /
+Allow: /
 User-agent: HBLinkResearch
 Disallow: /
 User-agent: Assaybot

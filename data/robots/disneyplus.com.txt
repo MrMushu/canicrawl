@@ -98,12 +98,24 @@ User-agent: DeepSeekBot
 Allow: /
 
 # Auth Account Related Pages
-Disallow: /home
-Disallow: /*/home
-Disallow: /episode
-Disallow: /*/episode
-Disallow: /watch
-Disallow: /*/watch
+Disallow: /home$
+Disallow: /home?
+Disallow: /*/home$
+Disallow: /*/home?
+Disallow: /home/
+Disallow: /*/home/
+Disallow: /episode$
+Disallow: /episode?
+Disallow: /*/episode$
+Disallow: /*/episode?
+Disallow: /episode/
+Disallow: /*/episode/
+Disallow: /watch$
+Disallow: /watch?
+Disallow: /*/watch$
+Disallow: /*/watch?
+Disallow: /watch/
+Disallow: /*/watch/
 Disallow: /billing
 Disallow: /*/billing
 Disallow: /search

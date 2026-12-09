@@ -45,6 +45,7 @@ individual creators’ publications, posts, or subscriber-only content.
 ## Overview
 
 - [About Substack](https://substack.com/about.md): Learn how Substack supports paid publishing with its revenue model, audience network, multimedia and community tools, legal support, and examples of creators and publications.
+- [Compare Substack](https://substack.com/compare.md): Explore 17 Substack comparisons and guides across newsletters, memberships, video, and podcast hosting, plus links to migration guidance.
 - [Substack features](https://substack.com/features.md): Explore Substack’s publishing, newsletter, podcast, video, discovery, payment, customization, and migration features, plus pricing, data ownership, mobile apps, and creator-support FAQs.
 
 ## Getting started
@@ -54,11 +55,13 @@ individual creators’ publications, posts, or subscriber-only content.
 - [Move from Ghost to Substack](https://substack.com/ghost.md): Learn about moving from Ghost to Substack, including importing content and payments, pricing, audience growth, subscriber ownership, and support for posts, podcasts, video, and community.
 - [Paid subscriptions](https://substack.com/going-paid.md): Learn how Substack paid subscriptions work, what creators keep after fees, how subscriptions compare with advertising, and examples of creator earnings and audience growth.
 - [Guide to going paid](https://substack.com/going-paid-guide.md): Learn how to plan, launch, and grow a paid Substack publication, including goal-setting, publication strategy, design, free audience growth, and subscriber conversion benchmarks.
+- [Substack pricing and fees](https://substack.com/pricing.md): Learn Substack's publishing costs, subscription and payment fees, creator pricing options, and how its pricing compares with Patreon, beehiiv, Ghost, Medium, Kit and Mailchimp.
 - [Switch to Substack](https://substack.com/switch.md): Learn which platforms Substack supports for imports, how switching works, its ownership and paid-publishing benefits, and examples of writers who moved their publications.
 
 ## Publishing and growth
 
 - [Substack app](https://substack.com/app.md): Discover the Substack app for iOS and Android, with video, podcasts, writing, discussions, subscription posts, and chats hosted by writers and creators.
+- [Website editor](https://substack.com/features/website-editor.md): Learn about Substack’s no-code website editor, themes, branding controls, device previews, custom-domain costs, migration options, creator examples, and comparisons with other platforms.
 - [Grow your audience](https://substack.com/growthfeatures.md): Learn how Substack supports audience growth through recommendations, creator collaborations, referrals, Boost, app discovery, and SEO, with platform statistics and creator testimonials.
 - [Podcasting](https://substack.com/podcasts.md): Learn about Substack's podcast hosting, subscription fees, audience ownership, recording and distribution tools, migration options, and comparisons with other podcast platforms.
 - [Video creators on Substack](https://substack.com/tiktok.md): Learn how Substack presents its offering for TikTok and video creators, including subscriptions, live video, chat, discovery, and examples of creators on the platform.
@@ -70,6 +73,7 @@ individual creators’ publications, posts, or subscriber-only content.
 - [Comic book creators](https://substack.com/comic-book-creators.md): Learn how comic book creators use Substack to distribute comics, retain content and adaptation rights, and earn subscription revenue, with examples of featured creators.
 - [Food writers](https://substack.com/food-writers.md): Learn how Substack supports food writers with publishing tools, reader communities, and paid subscriptions, with examples of food newsletters and links to creator growth stories.
 - [Bloggers](https://substack.com/for-bloggers.md): Learn how Substack supports blogging through web and email publishing, paid subscriptions, and content imports, with examples of established bloggers and resources for growing a publication.
+- [Substack for creators](https://substack.com/for-creators.md): Explore how Substack supports writers, podcasters, video creators, journalists, and media founders, with links to creator-specific resources and guides to getting started or switching platforms.
 - [Finance writers](https://substack.com/investing-and-business.md): Learn how Substack supports finance writers with subscription publishing, audience growth, content ownership, creator examples, and a comparison with Seeking Alpha and blogs.
 - [Local news](https://substack.com/local-news.md): Learn how Substack supports local news publishers through free publishing, paid subscriptions, editorial independence, and community features, with examples of local publications and its 10% revenue fee.
 - [Media founders](https://substack.com/startups.md): Learn how Substack supports media founders with publishing tools, subscriptions, audience growth, ownership, migration assistance, and examples of established media businesses.

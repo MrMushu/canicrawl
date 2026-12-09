@@ -23,7 +23,6 @@ Disallow: /doi/epdf/*
 Disallow: /pricing/*
 Disallow: /doi/epub/*
 Disallow: /authored-by/
-Disallow: /history/
 Allow: /action/showPublications
 Allow: /action/showXml
 Allow: /action/showCoverImage

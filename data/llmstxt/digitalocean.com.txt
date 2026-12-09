@@ -19,9 +19,9 @@ DigitalOcean is a cloud platform for building, deploying and scaling application
 - [1-Click Models](https://www.digitalocean.com/products/1-click-models): Deploy popular AI models with one-click, zero configuration, and optimized performance on your own infrastructure.
 - [AI Platform](https://www.digitalocean.com/products/ai-platform): Build generative AI applications and AI agents with serverless inference, multi-agent workflows and API access to large language models.
 - [App Platform](https://www.digitalocean.com/products/app-platform)
-- [Backups](https://www.digitalocean.com/products/backups)
+- [Backups](https://www.digitalocean.com/products/backups): Protect your business data with frequent and fast backup
 - [Bare Metal GPUs](https://www.digitalocean.com/products/bare-metal-gpus): Unlock peak performance for AI and machine learning with Bare Metal GPUs. Run intensive workloads on dedicated, high-powered machines.
-- [Block Storage](https://www.digitalocean.com/products/block-storage): Network-based block devices that provide additional data storage for Droplets.
+- [Block Storage](https://www.digitalocean.com/products/block-storage): Business-ready NVMe- and SSD-based block storage to attach to your compute instance.
 - [Cloud Firewalls](https://www.digitalocean.com/products/cloud-firewalls): Network-based, stateful firewalls that restrict traffic to Droplets.
 - [Cloud Security Posture Management](https://www.digitalocean.com/products/cloud-security-posture-management)
 - [Cloudways](https://www.digitalocean.com/products/cloudways): Get hosting that won't keep you up at night. Cloudways is fully managed VPS hosting, so you can focus on what matters most.
@@ -30,7 +30,7 @@ DigitalOcean is a cloud platform for building, deploying and scaling application
 - [DDoS Protection](https://www.digitalocean.com/products/ddos-protection): Always-on protection from distributed denial-of-service (DDoS) attacks for applicable DigitalOcean resources.
 - [Droplets](https://www.digitalocean.com/products/droplets): DigitalOcean Droplets are simple, scalable virtual machines. Spin up Basic, General Purpose, Memory-, or CPU-Optimized VMs in seconds.
 - [Droplets CPU Optimized](https://www.digitalocean.com/products/droplets/cpu-optimized): The CPU-Optimized Droplet plans, one of the Droplet plan families alongside Basic, General Purpose and Memory-Optimized.
-- [Functions](https://www.digitalocean.com/products/functions)
+- [Functions](https://www.digitalocean.com/products/functions): Run functions on demand and scale effortlessly with Functions, DigitalOcean's serverless computing solution.
 - [GPU Droplets](https://www.digitalocean.com/products/gpu-droplets)
 - [Identity and Access Management](https://www.digitalocean.com/products/identity-access-management): Help secure your infrastructure with robust identity and access management
 - [AI Inference Engine](https://www.digitalocean.com/products/inference-engine): AI models with DigitalOcean's Inference Engine. Access serverless, batch, and dedicated inference with one API across text, image, audio, and video.
@@ -48,7 +48,7 @@ DigitalOcean is a cloud platform for building, deploying and scaling application
 - [Managed Databases MySQL](https://www.digitalocean.com/products/managed-databases-mysql): Managed MySQL, an open source, object-relational database built with speed and reliability in mind.
 - [Managed Databases OpenSearch](https://www.digitalocean.com/products/managed-databases-opensearch): Managed OpenSearch, an open-source search and analytics suite.
 - [Managed Databases PostgreSQL](https://www.digitalocean.com/products/managed-databases-postgresql): Managed PostgreSQL, an open source, object-relational database built with extensibility, data integrity and speed in mind.
-- [Managed Databases Valkey](https://www.digitalocean.com/products/managed-databases-valkey)
+- [Managed Valkey](https://www.digitalocean.com/products/managed-databases-valkey): Leave the complexity of database management to us. We'll handle provisioning, backups, and updates so you can focus on building apps.
 - [MicroVMs](https://www.digitalocean.com/products/microvms): Run your container image in its own hardware-isolated VM. MicroVMs typically start in under a second, pause when idle, and resume right where they left off.
 - [Model Library](https://www.digitalocean.com/products/model-library): Explore DigitalOcean Model Library. Compare models: OpenAI, Anthropic, Meta. Test in Model Playground. Deploy with Serverless or Dedicated Inference.
 - [Networking](https://www.digitalocean.com/products/networking): Excellent worldwide connectivity, robust networking products, Tier-1 bandwidth, and redundant 40G hypervisor connections.
@@ -59,7 +59,7 @@ DigitalOcean is a cloud platform for building, deploying and scaling application
 - [Support](https://www.digitalocean.com/products/support): Open support requests, compare support plans and find troubleshooting articles for your DigitalOcean account and infrastructure.
 - [Tools and Integrations](https://www.digitalocean.com/products/tools-and-integrations): Manage infrastructure from the command line with doctl, automate deployments with Terraform, Ansible and Chef, or build your own tools with our API libraries.
 - [Uptime Monitoring](https://www.digitalocean.com/products/uptime-monitoring): Check the health of URLs, hostnames and IP addresses, and set alerts for latency, downtime and expired SSL certificates.
-- [VPC](https://www.digitalocean.com/products/vpc): A Virtual Private Cloud (VPC), a private network interface for collections of DigitalOcean resources.
+- [Virtual Private Cloud](https://www.digitalocean.com/products/vpc): Easily secure your cloud resources within private, isolated virtual private cloud networks with DigitalOcean.
 
 ## Pricing
 
