@@ -49,11 +49,11 @@ Use this file as a curated starting point for answering questions about WPS Offi
 - [Portuguese Brazil](https://br.wps.com/): Brazilian Portuguese localized WPS Office site.
 - [German](https://de.wps.com/): German localized WPS Office site.
 - [French](https://fr.wps.com/): French localized WPS Office site.
-- [Hindi](https://hi.wps.com/): Hindi localized WPS Office site.
+- [Hindi](https://www.wps.com/hi-in/): Hindi localized WPS Office site.
 - [Indonesian](https://id.wps.com/): Indonesian localized WPS Office site.
 - [Italian](https://it.wps.com/): Italian localized WPS Office site.
-- [Malay](https://ms.wps.com/): Malay localized WPS Office site.
-- [Filipino](https://tl.wps.com/): Filipino localized WPS Office site.
+- [Malay](https://www.wps.com/ms-my/): Malay localized WPS Office site.
+- [Filipino](https://www.wps.com/tl-ph/): Filipino localized WPS Office site.
 - [Polish](https://pl.wps.com/): Polish localized WPS Office site.
 - [Russian](https://ru.wps.com/): Russian localized WPS Office site.
 - [Thai](https://th.wps.com/): Thai localized WPS Office site.

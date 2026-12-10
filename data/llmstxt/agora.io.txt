@@ -360,6 +360,7 @@ Sitemap: https://www.agora.io/sitemap.xml
 - [🚀 Physical AI Hackathon Korea 2026](https://www.agora.io/en/events/evt-VMgMzZDxSclQDxB.md)
 - [Full-Duplex Voice AI Online Meetup w/ Backchannel · Session 1](https://www.agora.io/en/events/evt-x6uj55SRheD3a1f.md)
 - [From Prototype to Production: Scaling Voice AI](https://www.agora.io/en/events/evt-ZponHFR3xX5Cad8.md)
+- [Full-Duplex Voice AI Online Meetup w/ Backchannel · Session 2](https://www.agora.io/en/events/evt-VEDCXNdovXrFBji.md)
 
 ### Extensions
 

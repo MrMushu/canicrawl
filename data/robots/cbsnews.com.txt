@@ -44,6 +44,8 @@ Disallow: /9744
 
 Sitemap: https://www.cbsnews.com/xml-sitemap/index.xml
 
+User-agent: Applebot-Extended
+Disallow: /
 User-agent: GPTBot
 Disallow: /
 User-agent: MAZBot

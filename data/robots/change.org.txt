@@ -50,6 +50,8 @@ Disallow: /ambassadors/*/start?*
 Disallow: /ambassadors/*?*
 Disallow: /decision-maker/*$
 Disallow: /decision-maker/*?*
+Disallow: /facebook_share_redirect$
+Disallow: /facebook_share_redirect?*
 Disallow: /login_or_join$
 Disallow: /login_or_join?*
 Disallow: /member$
@@ -64,6 +66,8 @@ Disallow: /member/subscribe?*
 Disallow: /member/thank_you$
 Disallow: /member/thank_you?*
 Disallow: /member?*
+Disallow: /nextdoor_share_redirect$
+Disallow: /nextdoor_share_redirect?*
 Disallow: /nonprofit/claim/*$
 Disallow: /nonprofit/claim/*?*
 Disallow: /p/*/actions$
@@ -150,6 +154,8 @@ Disallow: /social/*$
 Disallow: /social/*/angles$
 Disallow: /social/*/angles?*
 Disallow: /social/*?*
+Disallow: /twitter_share_redirect$
+Disallow: /twitter_share_redirect?*
 Disallow: /u/*$
 Disallow: /u/*?*
 Disallow: /unsubscribe$
@@ -158,6 +164,8 @@ Disallow: /verify_new_user$
 Disallow: /verify_new_user?*
 Disallow: /verify_your_email$
 Disallow: /verify_your_email?*
+Disallow: /whatsapp_share_redirect$
+Disallow: /whatsapp_share_redirect?*
 
 # Search engines can also access the APIs needed to render pages:
 User-agent: Googlebot
@@ -209,6 +217,8 @@ Disallow: /ambassadors/*/start?*
 Disallow: /ambassadors/*?*
 Disallow: /decision-maker/*$
 Disallow: /decision-maker/*?*
+Disallow: /facebook_share_redirect$
+Disallow: /facebook_share_redirect?*
 Disallow: /login_or_join$
 Disallow: /login_or_join?*
 Disallow: /member$
@@ -223,6 +233,8 @@ Disallow: /member/subscribe?*
 Disallow: /member/thank_you$
 Disallow: /member/thank_you?*
 Disallow: /member?*
+Disallow: /nextdoor_share_redirect$
+Disallow: /nextdoor_share_redirect?*
 Disallow: /nonprofit/claim/*$
 Disallow: /nonprofit/claim/*?*
 Disallow: /p/*/actions$
@@ -309,6 +321,8 @@ Disallow: /social/*$
 Disallow: /social/*/angles$
 Disallow: /social/*/angles?*
 Disallow: /social/*?*
+Disallow: /twitter_share_redirect$
+Disallow: /twitter_share_redirect?*
 Disallow: /u/*$
 Disallow: /u/*?*
 Disallow: /unsubscribe$
@@ -317,3 +331,5 @@ Disallow: /verify_new_user$
 Disallow: /verify_new_user?*
 Disallow: /verify_your_email$
 Disallow: /verify_your_email?*
+Disallow: /whatsapp_share_redirect$
+Disallow: /whatsapp_share_redirect?*

@@ -23,25 +23,32 @@ Mistral AI is the European sovereign AI lab. Its catalog pairs the open-weight f
 - [Mistral Studio](https://mistral.ai/products/studio): build, govern, and deploy agents, workflows, and apps on Le Chonk across cloud, VPC, or on-premises, with connectors, MCP servers, observability, and evaluation. See [Le Chonk brings the brains. Studio puts it to work.](https://mistral.ai/news/build-with-studio/)
 - [Mistral Vibe](https://mistral.ai/products/vibe): the AI agent for work and code (Work and Code modes, VS Code extension, remote agents).
 - [Mistral Forge](https://mistral.ai/products/forge): train frontier-grade custom models grounded in your proprietary knowledge via pre-training, post-training, and reinforcement learning.
-- [Mistral Cloud](https://mistral.ai/cloud/): the frontier AI cloud with regional endpoints, priority tier at a 99.9% uptime SLA, and enterprise governance.
+- [Mistral Cloud](https://mistral.ai/cloud/): the frontier AI cloud with regional endpoints, priority tier at a 99.5% uptime SLA, and enterprise governance.
 - [Compute](https://mistral.ai/cloud/compute/): dedicated NVIDIA GPUs in Europe, targeting 1 GW of sovereign capacity by 2030.
-- [Inference API](https://mistral.ai/cloud/inference/): one API for Mistral and third-party open models with regional control.
+- [Inference API](https://mistral.ai/cloud/inference/): one API for Mistral and third-party open models with EU or US regional endpoints and a 99.5% uptime SLA on priority tier.
 
 ## Sovereign AI by design
-- Frontier open models you own: download, inspect, modify, and self-host Le Chonk, Small 4, andministral 3; no third party can restrict access or disable them.
+- [Sovereign AI](https://mistral.ai/sovereign-ai/): full ownership and control across four layers — data, intelligence, compute, and operations — so the intelligence you build stays with you.
+- Frontier open models you own: download, inspect, modify, and self-host Le Chonk, Small 4, and Ministral 3; no third party can restrict access or disable them.
 - European infrastructure and lineage: models trained and served in the EU on Mistral's own data centers; regional endpoints keep data under EU jurisdiction; zero data retention and no training on customer data available.
 - Trusted in sensitive contexts: French Ministry of Defense, Government of Luxembourg, Singapore MINDEF, HTX, European Patent Office, France Travail, plus defense and cybersecurity partners such as Orange Cyberdefense, Rubrik, Cloudflare, CrowdStrike, and Zscaler.
 
 ## Customers
 - [All customer stories](https://mistral.ai/customers/): 40+ case studies across finance, industry, public sector, and tech.
 - [BNP Paribas](https://mistral.ai/customers/bnp-paribas/): democratized AI access to 65,000 users on its own infrastructure; KYC onboarding from weeks to days.
-- [HSBC](https://mistral.ai/customers/hsbc/), [Airbus](https://mistral.ai/customers/airbus/), [ASML](https://mistral.ai/customers/asml/), [BMW](https://mistral.ai/customers/bmw/), [Stellantis](https://mistral.ai/customers/stellantis/), [TotalEnergies](https://mistral.ai/customers/totalenergies/), [Cisco](https://mistral.ai/customers/cisco/), [SNCF](https://mistral.ai/customers/sncf/), [Orange](https://mistral.ai/customers/orange/), [AXA](https://mistral.ai/customers/axa/), [CMA CGM](https://mistral.ai/customers/cma-cgm/), [Veolia](https://mistral.ai/customers/veolia/), [SAP](https://mistral.ai/customers/sap/), [Snowflake](https://mistral.ai/customers/snowflake/)
+- [SNCF](https://mistral.ai/customers/sncf/): deployed Groupe SNCF GPT on Mistral models to 100,000+ employees, with developers using Mistral Vibe to accelerate software delivery.
+- [Stellantis](https://mistral.ai/customers/stellantis/): building an in-car conversational AI assistant, Bill of Materials (BOM) data intelligence, real-time manufacturing anomaly detection, and validating Crashtral physics AI on its crash data.
+- [TotalEnergies](https://mistral.ai/customers/totalenergies/): joint AI innovation lab developing solutions to optimize low-carbon energy production, industrial operations, and emissions reduction.
+- [Orange](https://mistral.ai/customers/orange/): telecom serving 298 million customers worldwide, using Mistral models to generate personalized promotion campaigns that significantly increased conversion rates.
+- [Ericsson](https://mistral.ai/customers/ericsson/): applying custom Mistral models to telecom networks, automating legacy code translation and enabling AI-assisted 6G research.
+- [HSBC](https://mistral.ai/customers/hsbc/), [Airbus](https://mistral.ai/customers/airbus/), [ASML](https://mistral.ai/customers/asml/), [BMW](https://mistral.ai/customers/bmw/), [Cisco](https://mistral.ai/customers/cisco/), [AXA](https://mistral.ai/customers/axa/), [CMA CGM](https://mistral.ai/customers/cma-cgm/), [Veolia](https://mistral.ai/customers/veolia/), [SAP](https://mistral.ai/customers/sap/), [Snowflake](https://mistral.ai/customers/snowflake/)
 - Public sector: [France Travail](https://mistral.ai/customers/france-travail/), [French Ministry of Defense](https://mistral.ai/customers/french-ministry-of-defense/), [Government of Luxembourg](https://mistral.ai/customers/government-of-luxembourg/), [Singapore MINDEF](https://mistral.ai/customers/singapores-ministry-of-defence-mindef/), [HTX](https://mistral.ai/customers/htx/), [EPO](https://mistral.ai/customers/epo/)
 - Latest Large 4 and Studio adopters: Rubrik, La Banque Postale, Orange Cyberdefense (early access to a cyber-specialized Le Chonk variant for penetration testing and incident response), ABANCA, Accenture, Alten, Capgemini, Tata Consultancy Services.
 
 ## Solutions by industry
 - [Financial services](https://mistral.ai/industry/financial-services/), [cybersecurity](https://mistral.ai/industry/cybersecurity/), [manufacturing](https://mistral.ai/industry/manufacturing/), [public sector](https://mistral.ai/industry/public-sector/), [all industries](https://mistral.ai/industry/)
 - [Coding](https://mistral.ai/solutions/coding/), [AI for Citizens](https://mistral.ai/solutions/ai-for-citizens) (sovereign AI for governments), [custom model training](https://mistral.ai/solutions/custom-model-training), [document AI](https://mistral.ai/solutions/document-ai)
+- [Use cases](https://mistral.ai/use-cases/): production workflows across KYC onboarding, credit analysis, deal sourcing, penetration testing, code review, voice and customer support, P&ID and CAD engineering, logistics document extraction, RFP responses, and physics AI simulation.
 
 ## Enterprise, developers, and support
 - [Pricing](https://mistral.ai/pricing): Free, Pro at $14.99/mo, Team at $24.99/user/mo, Enterprise custom.
@@ -49,7 +56,17 @@ Mistral AI is the European sovereign AI lab. Its catalog pairs the open-weight f
 - [Documentation](https://docs.mistral.ai), [Console / La Plateforme](https://console.mistral.ai), [Help Center](https://help.mistral.ai), [Trust Center](https://trust.mistral.ai), [Status page](https://status.mistral.ai)
 
 ## News and research
-- [News](https://mistral.ai/news/): latest announcements, including [Le Chonk open weights](https://mistral.ai/news/mistral-large-4-oss/), [Large 4 preview](https://mistral.ai/news/mistral-large-4/), [Voxtral 3](https://mistral.ai/news/voxtral-3/), [Studio for enterprise agents](https://mistral.ai/news/build-with-studio/), [Timestral](https://mistral.ai/news/timestral/)
+- [News](https://mistral.ai/news/): latest product, model, and infrastructure announcements:
+  - [Mistral Crash Dynamics (Crashtral)](https://mistral.ai/news/mistral-crash-dynamics/): physics foundation model from the Forged family predicting full-vehicle frontal crash trajectories in seconds.
+  - [Keyrings and TextOrca](https://mistral.ai/news/keyrings-textorca-watermark/): diversity-preserving, distortion-free LLM watermarking and detector compatible with speculative decoding.
+  - [Content authenticity and detection](https://mistral.ai/news/content-authenticity/): C2PA provenance metadata and invisible watermarking across Vibe, Studio, and API, plus public verification tools.
+  - [GLM-5.4 on Mistral Cloud](https://mistral.ai/news/glm-5-4/): Z.ai's flagship coding and agentic model (1M context, image input) served day zero on European infrastructure.
+  - [Mistral Multimodal Embed (Clipstral)](https://mistral.ai/news/mistral-multimodal-embed/): 1.2B-parameter Apache 2.0 open-weight multimodal embedding model unifying images, video, and multilingual text.
+  - [Le Chonk open weights](https://mistral.ai/news/mistral-large-4-oss/) and [Mistral Large 4 preview](https://mistral.ai/news/mistral-large-4/): 1.05T MoE flagship release.
+  - [Voxtral 3](https://mistral.ai/news/voxtral-3/), [Studio for enterprise agents](https://mistral.ai/news/build-with-studio/), and [Timestral](https://mistral.ai/news/timestral/).
+  - [Regional inference, open models, and European compute](https://mistral.ai/news/regional-inference-open-models-new-compute/): in-region endpoints, priority tier, and up to 1 GW of sovereign European compute by 2030.
+  - [Mistral OCR 4](https://mistral.ai/news/ocr-4/): 170-language document intelligence with bounding boxes, block classification, inline confidence scores, and single-container self-hosting.
+  - [Introducing physics AI at Mistral](https://mistral.ai/news/introducing-physics-ai-at-mistral/): foundation models predicting physical system behavior for engineering acceleration.
 - [Research](https://mistral.ai/research/): publications across reasoning, multimodality, audio, document intelligence, safety, robotics, and physical AI.
 
 ## Company

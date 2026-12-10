@@ -10,75 +10,137 @@
 
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
 Allow: /
 Disallow: /*sanity_test*
 
 User-agent: GPTBot
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
 Allow: /
 Disallow: /*sanity_test*
 
 User-agent: OAI-SearchBot
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
 Allow: /
 Disallow: /*sanity_test*
 
 User-agent: ChatGPT-User
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
 Allow: /
 Disallow: /*sanity_test*
 
 User-agent: ClaudeBot
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
+Allow: /
+Disallow: /*sanity_test*
+
+User-agent: Claude-User
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
+Allow: /
+Disallow: /*sanity_test*
+
+User-agent: Claude-SearchBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
 Allow: /
 Disallow: /*sanity_test*
 
 User-agent: anthropic-ai
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
 Allow: /
 Disallow: /*sanity_test*
 
 User-agent: PerplexityBot
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
 Allow: /
 Disallow: /*sanity_test*
 
 User-agent: Perplexity-User
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
 Allow: /
 Disallow: /*sanity_test*
 
 User-agent: Google-Extended
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
 Allow: /
 Disallow: /*sanity_test*
 
 User-agent: Applebot-Extended
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
 Allow: /
 Disallow: /*sanity_test*
 
 User-agent: CCBot
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
 Allow: /
 Disallow: /*sanity_test*
 
 User-agent: Meta-ExternalAgent
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
 Allow: /
 Disallow: /*sanity_test*
 
 User-agent: cohere-ai
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
 Allow: /
 Disallow: /*sanity_test*
 
 User-agent: Amazonbot
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
 Allow: /
 Disallow: /*sanity_test*
 
 User-agent: Bytespider
+Content-Signal: search=no, ai-input=no, ai-train=no
+Disallow: /
+
+User-agent: YisouSpider
 Content-Signal: search=no, ai-input=no, ai-train=no
 Disallow: /
 
@@ -87,5 +149,9 @@ User-agent: Bingbot
 User-agent: DuckDuckBot
 Disallow: /*sanity_test*
 Disallow: /*.md$
+Disallow: /docs/api/search
+Disallow: /docs/api/revalidate
+Disallow: /docs/api/mcp
 
 Sitemap: https://amplitude.com/sitemap.xml
+Sitemap: https://amplitude.com/docs/sitemap-docs.xml

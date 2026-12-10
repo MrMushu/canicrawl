@@ -27,11 +27,11 @@ DigitalOcean is a cloud platform for building, deploying and scaling application
 - [Cloudways](https://www.digitalocean.com/products/cloudways): Get hosting that won't keep you up at night. Cloudways is fully managed VPS hosting, so you can focus on what matters most.
 - [Container Registry](https://www.digitalocean.com/products/container-registry): Use DigitalOcean's container registry to store and manage private container images for rapid deployment to Kubernetes.
 - [Data Services](https://www.digitalocean.com/products/data-services)
-- [DDoS Protection](https://www.digitalocean.com/products/ddos-protection): Always-on protection from distributed denial-of-service (DDoS) attacks for applicable DigitalOcean resources.
+- [DDoS Protection](https://www.digitalocean.com/products/ddos-protection): Always-on DDoS protection for your DigitalOcean resources.
 - [Droplets](https://www.digitalocean.com/products/droplets): DigitalOcean Droplets are simple, scalable virtual machines. Spin up Basic, General Purpose, Memory-, or CPU-Optimized VMs in seconds.
-- [Droplets CPU Optimized](https://www.digitalocean.com/products/droplets/cpu-optimized): The CPU-Optimized Droplet plans, one of the Droplet plan families alongside Basic, General Purpose and Memory-Optimized.
+- [DigitalOcean CPU-Optimized Droplets](https://www.digitalocean.com/products/droplets/cpu-optimized): DigitalOcean Droplets are simple, scalable virtual machines. Spin up Basic, General Purpose, Memory-, or CPU-Optimized VMs in seconds.
 - [Functions](https://www.digitalocean.com/products/functions): Run functions on demand and scale effortlessly with Functions, DigitalOcean's serverless computing solution.
-- [GPU Droplets](https://www.digitalocean.com/products/gpu-droplets)
+- [GPU Droplets](https://www.digitalocean.com/products/gpu-droplets): Accelerate AI/ML, deep learning, and HPC with GPU Droplets. Scale compute and integrate with DigitalOcean's AI Platform.
 - [Identity and Access Management](https://www.digitalocean.com/products/identity-access-management): Help secure your infrastructure with robust identity and access management
 - [AI Inference Engine](https://www.digitalocean.com/products/inference-engine): AI models with DigitalOcean's Inference Engine. Access serverless, batch, and dedicated inference with one API across text, image, audio, and video.
 - [Insights](https://www.digitalocean.com/products/insights): Detect, investigate, and monitor your agents, applications, and infrastructure in one place, with built-in telemetry from supported DigitalOcean products.
@@ -58,7 +58,7 @@ DigitalOcean is a cloud platform for building, deploying and scaling application
 - [Network File Storage](https://www.digitalocean.com/products/storage/network-file-storage): Simplify storage for data-heavy workloads with managed, high-performance NFS. Supports AI/ML, POSIX shares, snapshots, backup & recovery.
 - [Support](https://www.digitalocean.com/products/support): Open support requests, compare support plans and find troubleshooting articles for your DigitalOcean account and infrastructure.
 - [Tools and Integrations](https://www.digitalocean.com/products/tools-and-integrations): Manage infrastructure from the command line with doctl, automate deployments with Terraform, Ansible and Chef, or build your own tools with our API libraries.
-- [Uptime Monitoring](https://www.digitalocean.com/products/uptime-monitoring): Check the health of URLs, hostnames and IP addresses, and set alerts for latency, downtime and expired SSL certificates.
+- [Uptime Monitoring](https://www.digitalocean.com/products/uptime-monitoring): Collect metrics, monitor application performance, and receive alerts if infrastructure issues arise with DigitalOcean Uptime.
 - [Virtual Private Cloud](https://www.digitalocean.com/products/vpc): Easily secure your cloud resources within private, isolated virtual private cloud networks with DigitalOcean.
 
 ## Pricing

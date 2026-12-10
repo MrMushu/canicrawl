@@ -28,3 +28,4 @@ Disallow: /affiliate/
 Disallow: /*utm_source=affiliate
 
 Sitemap: https://www.wps.com/sitemap.xml
+Sitemap: https://www.wps.com/office-quick-solution/sitemap.xml

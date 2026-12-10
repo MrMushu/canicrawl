@@ -164,7 +164,7 @@ Task-oriented walkthroughs. Prose, not generated from the spec - they cover the 
 - Dynamic DNS: keep an A record on your current IP: https://porkbun.com/llms/guides/dynamic-dns
 - Receive and verify webhooks: https://porkbun.com/llms/guides/verify-a-webhook
 - Verify a user owns a domain (DomainAttest): https://porkbun.com/llms/guides/verify-domain-ownership
-- Set up a customer's DNS for your service (DNS Connect: you send the records, the customer approves them on Porkbun; no password, no standing access): https://porkbun.com/llms/guides/connect-a-service-to-porkbun-dns
+- Set up a customer's DNS for your service (DNS Connect: you send records, URL forwards or new nameservers, optionally letting the customer pick the domain; they approve on Porkbun; no password, no standing access): https://porkbun.com/llms/guides/connect-a-service-to-porkbun-dns
 - Connect ChatGPT or Claude (hosted MCP, no install): https://porkbun.com/llms/guides/connect-chatgpt-or-claude
 - Cap what an agent can spend (the monthly API limit, its $100 default, what counts): https://porkbun.com/llms/guides/spend-limits
 - Verify an account's email and phone from an agent (clears VERIFICATION_REQUIRED): https://porkbun.com/llms/guides/verify-the-account

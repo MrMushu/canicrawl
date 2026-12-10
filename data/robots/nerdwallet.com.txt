@@ -30,6 +30,7 @@ Disallow: /janitor/
 Disallow: /userops-dashboard/
 Disallow: /ca/wp-admin/
 Disallow: /redirect/
+Disallow: /credit-cards/pdf-viewer
 Disallow: */nw-auth-dialog/
 
 Disallow: /cdn-cgi/bm/cv/

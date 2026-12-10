@@ -67,8 +67,6 @@ Disallow: /journal/cardio$
 Disallow: /journal/cardio/*
 Disallow: /journal/csbj$
 Disallow: /journal/csbj/*
-Disallow: /journal/aps$
-Disallow: /journal/aps/*
 Disallow: /journal/drugreact$
 Disallow: /journal/drugreact/*
 Disallow: /journal/embodiedai$
@@ -211,6 +209,8 @@ Disallow: /journal/afm$
 Disallow: /journal/afm/*
 Disallow: /journal/eiet$
 Disallow: /journal/eiet/*
+Disallow: /journal/manufacturing$
+Disallow: /journal/manufacturing/*
 Sitemap: https://www.mdpi.com/sitemap.xml
 Sitemap: https://www.mdpi.com/sitemap-static.xml
 Sitemap: https://www.mdpi.com/sitemap/sitemap.books.xml

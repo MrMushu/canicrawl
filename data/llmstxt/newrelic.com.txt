@@ -188,9 +188,9 @@ New Relic provides comprehensive observability solutions for modern software tea
 - [Events](https://newrelic.com/events): The global virtual event for engineers making the next generation of modern software. Master Observability & level up your game.
 - [Visit New Relic’s Booth #2710 at NRF 2027: Retail’s Big Show](https://newrelic.com/events/2027-01-10/nrf-big-show): Visit New Relic’s Booth #2710 at NRF 2027
 - [[On-demand] re:Invent Unpacked: The AWS & New Relic Wrap-Up + SAP Innovations (EMEA)](https://newrelic.com/events/2026-12-09/new-relic-aws-reinvent-sap-emea-on-demand): Join AWS and New Relic as they break down the biggest announcements from Las Vegas and deep-dive into the next frontier of New Relic + AWS SAP innovations.
+- [o11y Hacks: Berlin](https://newrelic.com/events/2027-01-28/o11y-hacks-berlin): Join us on Thursday, 28 January at Factory Berlin! We’ll show how to Start your Superhuman Era, diving into the latest product innovations in Intelligent Observability and AI.
 - [[Webinar] New Relic for AI: Observability for AI, AI for Observability (APAC)](https://newrelic.com/events/2027-02-18/ai-for-observability-webinar-apac): Join us for an interactive, hands-on workshop focused on monitoring AI applications and leveraging AI features within New Relic.
 - [[Webinar] Using AI Effectively: Practical Skills for Everyday Use (APAC)](https://newrelic.com/events/2027-02-17/ai-practical-skills-webinar-apac): Join us for a practical guide focused on building essential skills to integrate AI into daily workflows.
-- [[Webinar] Understanding AI: How LLMs and AI Agents Really Work (APAC)](https://newrelic.com/events/2027-02-16/understanding-ai-webinar-apac): Join us for a foundational session introducing the core concepts and mechanics behind artificial intelligence.
 ## New Relic University
 
 - [New Relic University](https://learn.newrelic.com): Free training courses, certifications, and hands-on labs to master observability with New Relic.
