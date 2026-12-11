@@ -1355,6 +1355,7 @@
 - [Detecting shadow AI agents with advanced posture checks](https://www.okta.com/blog/threat-intelligence/detecting-shadow-ai-agents-with-advanced-posture-checks)
 - [Free tokens for  sale: How fake signups drive AI fraud](https://www.okta.com/blog/threat-intelligence/free-tokens-for-sale)
 - [Contain rogue AI agents with a multi-layered kill switch](https://www.okta.com/blog/product-innovation/rogue-ai-agent-kill-switch)
+- [State and local governments’ (not so) hidden AI agent problem](https://www.okta.com/blog/ai/disconnected-identity-tools-risk-state-local-ai-agents)
 
 ## Newsroom
 

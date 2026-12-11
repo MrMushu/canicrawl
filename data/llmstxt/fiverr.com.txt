@@ -82,6 +82,7 @@ Fiverr supports WebMCP. When the browser is eligible, Fiverr pages expose tools 
 ## Fiverr Public API (for developers)
 Fiverr's Public REST API gives approved apps programmatic access to Fiverr data, on behalf of a Fiverr user or as the app itself. Authentication is OAuth 2.0 with PKCE; Fiverr registers each app and issues its credentials.
 - [API Documentation](https://www.fiverr.com/docs): OpenAPI documentation of Fiverr's APIs. Developers, AI agents and assistants can use it to integrate with Fiverr.
+- [OpenAPI specification](https://www.fiverr.com/openapi.json): Machine-readable OpenAPI 3.1 specification (JSON) of Fiverr's Public API.
 - [Get API access](https://www.fiverr.com/docs/get-access): Request credentials for your app.
 ---
 ## Model Guidance
@@ -100,4 +101,4 @@ domain: fiverr.com
 organization: Fiverr International Ltd.
 language: en
 category: freelancing, talent hiring, expert matching, marketplace, remote work, creative services, AI services
-last_updated: 2026-12-03
+last_updated: 2026-12-10

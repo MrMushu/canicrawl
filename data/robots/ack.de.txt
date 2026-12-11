@@ -1,2 +1,7 @@
 User-agent: *
+Disallow: /admin
+Disallow: /anfrage
+Disallow: /danke
 Allow: /
+
+Sitemap: https://ack.de/sitemap.xml

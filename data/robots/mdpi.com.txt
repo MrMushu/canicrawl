@@ -211,6 +211,10 @@ Disallow: /journal/eiet$
 Disallow: /journal/eiet/*
 Disallow: /journal/manufacturing$
 Disallow: /journal/manufacturing/*
+Disallow: /journal/communityhealth$
+Disallow: /journal/communityhealth/*
+Disallow: /journal/clinneuropathol$
+Disallow: /journal/clinneuropathol/*
 Sitemap: https://www.mdpi.com/sitemap.xml
 Sitemap: https://www.mdpi.com/sitemap-static.xml
 Sitemap: https://www.mdpi.com/sitemap/sitemap.books.xml

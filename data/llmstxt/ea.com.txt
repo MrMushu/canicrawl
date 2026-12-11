@@ -15,9 +15,11 @@ This file is served at both store.ea.com/llms.txt and www.ea.com/llms.txt.
 | Browse or search the catalog | Web catalog (HTML + JSON-LD) | GET |
 | Get editions, prices, and buy link for a product | Web product page (HTML + JSON-LD) | GET |
 | Full purchasable catalog, machine-readable | ACP `GET /commerce/api/acp/feed/products` | GET + `api-version` header |
-| Keyword or filter search | UCP `POST /commerce/api/catalog/search` | HTTP POST |
-| Retrieve products by offer ID | UCP `POST /commerce/api/catalog/lookup` | HTTP POST |
-| Get full detail for a single product | UCP `POST /commerce/api/catalog/product` | HTTP POST |
+| Keyword or filter search | UCP `POST /commerce/api/ucp/rest/catalog/search` | HTTP POST |
+| Retrieve products by offer ID | UCP `POST /commerce/api/ucp/rest/catalog/lookup` | HTTP POST |
+| Get full detail for a single product | UCP `POST /commerce/api/ucp/rest/catalog/product` | HTTP POST |
+| Agent tool calling, UCP Catalog MCP binding (`search_catalog`, `lookup_catalog`, `get_product`) | MCP `POST /commerce/api/ucp/mcp` | MCP client |
+| Agent tool calling, OpenAI-docs MCP binding (`search_products`, `get_product_details`) | MCP `POST /commerce/api/mcp` | MCP client |
 | Virtual currency with bonus denominations | Dedicated game webstore | GET |
 | Game details, news, patches | www.ea.com | GET |
 | Support and troubleshooting | help.ea.com | GET |
@@ -91,8 +93,8 @@ The web catalog at `/commerce/app` is authoritative. The UCP and ACP endpoints p
 
 **Universal Commerce Protocol (UCP)**
 
-[UCP](https://github.com/Universal-Commerce-Protocol/ucp-schema) is an open standard for AI-readable commerce catalog access (spec version `2026-04-08`). All endpoints are under `https://store.ea.com/commerce/api`. UCP-aware clients should first retrieve `/.well-known/ucp` to discover supported capabilities; the endpoints below may also be called directly.
-- `GET /.well-known/ucp` — returns supported UCP version, registered capabilities, and service configuration
+[UCP](https://github.com/Universal-Commerce-Protocol/ucp-schema) is an open standard for AI-readable commerce catalog access (spec version `2026-04-08`). The REST endpoint is `https://store.ea.com/commerce/api/ucp/rest`; the operation paths below are relative to it. UCP-aware clients should first retrieve the discovery profile to discover supported capabilities; the endpoints below may also be called directly.
+- `GET https://store.ea.com/commerce/api/.well-known/ucp` — returns supported UCP version, registered capabilities, and service configuration
 - `POST /catalog/search` — keyword and filter search; all request fields are optional: `{"query": "battlefield", "filters": {"type": "BASE_GAME"}}`
 - `POST /catalog/lookup` — retrieve multiple products by ID; `ids` is required: `{"ids": ["offer-id-1", "offer-id-2"]}`
 - `POST /catalog/product` — retrieve full detail for a single product; `id` is required: `{"id": "offer-id"}`
@@ -102,6 +104,44 @@ Catalog read operations (search, lookup, product) are anonymous — no authentic
 All UCP requests require `Request-Id` (UUID), `UCP-Agent` (RFC 8941 dict), and `Idempotency-Key` (UUID) headers per the [UCP spec](https://ucp.dev/2026-04-08/specification/overview).
 
 UCP uses a Product/Variant model. What EA calls an "edition" maps to a UCP **variant**. EA registers two capabilities in the discovery document (`dev.ucp.shopping.catalog.search` and `dev.ucp.shopping.catalog.lookup`) — `get_product` is a sub-operation within the lookup capability, not a separately registered capability. Only the US market is supported — other values return HTTP 400.
+
+**Model Context Protocol (MCP)**
+
+EA runs a read-only [MCP](https://modelcontextprotocol.io) server over the same catalog, with two tool bindings, each on its own endpoint:
+- UCP Catalog MCP binding: `https://store.ea.com/commerce/api/ucp/mcp`. Choose it if your agent is UCP-aware (it reads `/.well-known/ucp` or calls the UCP REST endpoints): its tools take and return the UCP catalog bodies.
+- OpenAI-docs MCP binding: `https://store.ea.com/commerce/api/mcp`. Choose it for generic MCP clients and ChatGPT-style apps: its tools follow OpenAI's build-a-plugin guide, with flat arguments and decimal prices.
+
+Both bindings serve the same catalog under different tool names; each endpoint only knows its own tools. Prefer MCP when your agent calls tools through an MCP client; use the UCP REST endpoints for direct HTTP integrations, and the web catalog when you can only make GET requests.
+- Transport: Streamable HTTP, stateless (no session), JSON responses (no SSE stream). No authentication.
+- Send JSON-RPC 2.0 as HTTP POST with `Content-Type: application/json` and `Accept: application/json, text/event-stream`. Supported protocol versions: `2025-11-25`, `2025-06-18`, `2025-03-26`, `2024-11-05`, `2024-10-07`.
+- Start with `initialize` (its `instructions` explain the endpoint's tools), then `tools/list`.
+- Supported countries: US. Passing another country explicitly returns an unsupported-country result instead of prices. If the country comes only from the client's location hint (such as ChatGPT's `openai/userLocation`), results fall back to the US catalog with a warning that those prices are US-only; never present them as local prices.
+- There are no cart, checkout, or account tools: purchases are completed on the EA store website through the returned links.
+- Account, purchase, entitlement, or technical issues: send users to [EA Help](https://help.ea.com). The tools cannot resolve these.
+
+**UCP Catalog MCP binding** (`https://store.ea.com/commerce/api/ucp/mcp`)
+
+Tools ([UCP Catalog MCP binding](https://ucp.dev/2026-04-08/services/shopping/mcp.openrpc.json), version `2026-04-08`):
+- `search_catalog` — search by free-text query, category, or price, with cursor pagination.
+- `lookup_catalog` — resolve up to 50 product IDs (slugs) or variant IDs (offer IDs) to products.
+- `get_product` — full detail for one product by product or variant ID.
+
+- Arguments: `{"catalog": {…}, "meta": {"ucp-agent": {"profile": "<agent profile URL>"}}}`; `catalog` is the UCP request body, as on UCP REST, and `meta` is optional.
+- Prices are integers in ISO 4217 minor units (`6999` = $69.99). `price_range` spans every variant, currency packs included; `metadata.edition_price_range` and `metadata.currency_pack_price_range` price editions and packs apart, so quote the edition range as a game's price.
+- A product's `url` is its product page; each variant's `url` is its purchase link. Each variant's `options` name its `Type` (`Edition` or `Currency pack`). `metadata.webstore`, when set, is a dedicated EA webstore that also sells the product.
+- `filters.categories` takes franchise names. There is no type or sale filter: the product type is in `products[].metadata.game_type`, and a discounted product or variant carries its pre-discount price in `list_price_range` / `list_price`. Other filters and unknown `catalog` keys are ignored and reported in a `filter_not_supported` / `parameter_not_supported` warning.
+- Business outcomes (not found, unsupported country, price unavailable) are reported in `messages[]` of a successful result; invalid arguments are JSON-RPC `-32602` errors.
+- Also discoverable as the `transport: "mcp"` `dev.ucp.shopping` service in `/.well-known/ucp`.
+
+**OpenAI-docs MCP binding** (`https://store.ea.com/commerce/api/mcp`)
+
+Tools:
+- `search_products` — find games, editions, and currency packs, with their `product_id`s, by keyword, franchise, product type, sale status, or price.
+- `get_product_details` — every edition or currency pack of one product with its price, availability, and purchase link; pass a `product_id`, or an `item_id` to select a variant.
+
+- `query` is matched as one literal phrase (substring), so use a short distinctive term such as `fc` or `battlefield` and narrow with filters: `on_sale` (current deals), `product_type` (e.g. `BASE_GAME`, `CURRENCY`), `franchise`, `min_price` / `max_price` (major units, compared with `price_range.min`).
+- Prices are decimal strings in major units (e.g. `"69.99"`). `price_range` covers a product's editions and `currency_pack_price_range` its currency packs, so never quote a pack price as a game's price; `get_product_details` is authoritative for each variant's price.
+- `url` is the product page; each variant's `continue_url` is its purchase link. A variant's `item_id` is its offer ID, the `offerId` of the web checkout URL.
 
 **Agentic Commerce Protocol (ACP)**
 
@@ -118,6 +158,8 @@ Each product has one or more variants (editions or currency denominations), each
 - [EA Store catalog](https://store.ea.com/commerce/app/products?country=us): Preferred source for current US PC availability, pricing, editions, and purchase links; includes embedded JSON-LD structured data
 - [EA Store sitemap](https://store.ea.com/sitemap.xml): Discover all web catalog product pages
 - [UCP discovery](https://store.ea.com/commerce/api/.well-known/ucp): Discover EA's supported UCP capabilities, version, and service endpoints
+- [UCP Catalog MCP binding](https://store.ea.com/commerce/api/ucp/mcp): Read-only catalog tools for UCP-aware MCP clients (`search_catalog`, `lookup_catalog`, `get_product`); Streamable HTTP, JSON-RPC over POST
+- [OpenAI-docs MCP binding](https://store.ea.com/commerce/api/mcp): Read-only catalog tools for generic MCP clients (`search_products`, `get_product_details`); Streamable HTTP, JSON-RPC over POST
 - [ACP product feed](https://store.ea.com/commerce/api/acp/feed/products?country=us): Bulk machine-readable feed of the full purchasable US PC catalog; requires `api-version: 2026-04-17`
 
 ## EA information and support
