@@ -1,11 +1,11 @@
 ### Any bot scraping or crawling this site must abide by
 ### Terms of Service https://www.instacart.com/terms
-### Last Updated 02-20-2026
+### Last Updated 12-11-2026
 
 ### Rules for Google search ###
 User-Agent: Googlebot
 Allow: /
-Allow: /store/brands/l/pads-tampons-liners-wipes
+Allow: /store/brands/l/
 Disallow: /accounts/unlock
 Disallow: /api/
 Disallow: /ex/
@@ -39,7 +39,7 @@ Disallow: /store/*/*?*xrs_id=
 
 User-Agent: Googlebot-Image
 Allow: /
-Allow: /store/brands/l/pads-tampons-liners-wipes
+Allow: /store/brands/l/
 Disallow: /accounts/unlock
 Disallow: /api/
 Disallow: /ex/
@@ -73,7 +73,7 @@ Disallow: /store/*/*?*xrs_id=
 
 User-Agent: Googlebot-Mobile
 Allow: /
-Allow: /store/brands/l/pads-tampons-liners-wipes
+Allow: /store/brands/l/
 Disallow: /accounts/unlock
 Disallow: /api/
 Disallow: /ex/
@@ -107,7 +107,7 @@ Disallow: /store/*/*?*xrs_id=
 
 User-Agent: Storebot-Google
 Allow: /
-Allow: /store/brands/l/pads-tampons-liners-wipes
+Allow: /store/brands/l/
 Disallow: /accounts/unlock
 Disallow: /api/
 Disallow: /ex/
@@ -141,7 +141,7 @@ Disallow: /store/*/*?*xrs_id=
 
 User-Agent: Adsbot-Google-Mobile
 Allow: /
-Allow: /store/brands/l/pads-tampons-liners-wipes
+Allow: /store/brands/l/
 Disallow: /accounts/unlock
 Disallow: /api/
 Disallow: /ex/
@@ -175,7 +175,7 @@ Disallow: /store/*/*?*xrs_id=
 
 User-Agent: Adsbot-Google
 Allow: /
-Allow: /store/brands/l/pads-tampons-liners-wipes
+Allow: /store/brands/l/
 Disallow: /accounts/unlock
 Disallow: /api/
 Disallow: /ex/
@@ -416,6 +416,70 @@ Disallow: /*?*item_detail_product_id=
 Disallow: /store/*/collections/*?*sisid=
 Disallow: /store/*/*?*xrs_id=
 
+### AI Training Crawlers ###
+User-Agent: GPTBot
+Allow: /
+Disallow: /store
+Disallow: /accounts/unlock
+Disallow: /api/
+Disallow: /ex/
+Disallow: /orders/
+Disallow: /redeem_coupon_token
+Disallow: /widgets/*
+Disallow: /client-side-redirect/*
+Disallow: /track/*
+Disallow: /affiliate-program*
+Disallow: /family/invite/*
+Disallow: /family/accept/*
+Disallow: /rate/orders/*
+Disallow: /rest/v8/
+Disallow: /login?next=
+Disallow: /*?*interaction_id=
+Disallow: /*?*item_detail_product_id=
+Disallow: /products
+
+User-Agent: ClaudeBot
+Allow: /
+Disallow: /store
+Disallow: /accounts/unlock
+Disallow: /api/
+Disallow: /ex/
+Disallow: /orders/
+Disallow: /redeem_coupon_token
+Disallow: /widgets/*
+Disallow: /client-side-redirect/*
+Disallow: /track/*
+Disallow: /affiliate-program*
+Disallow: /family/invite/*
+Disallow: /family/accept/*
+Disallow: /rate/orders/*
+Disallow: /rest/v8/
+Disallow: /login?next=
+Disallow: /*?*interaction_id=
+Disallow: /*?*item_detail_product_id=
+Disallow: /products
+
+User-Agent: Google-Extended
+Allow: /
+Disallow: /store
+Disallow: /accounts/unlock
+Disallow: /api/
+Disallow: /ex/
+Disallow: /orders/
+Disallow: /redeem_coupon_token
+Disallow: /widgets/*
+Disallow: /client-side-redirect/*
+Disallow: /track/*
+Disallow: /affiliate-program*
+Disallow: /family/invite/*
+Disallow: /family/accept/*
+Disallow: /rate/orders/*
+Disallow: /rest/v8/
+Disallow: /login?next=
+Disallow: /*?*interaction_id=
+Disallow: /*?*item_detail_product_id=
+Disallow: /products
+
 ### Rules for Social Sharing and Link Previews ###
 User-Agent: LinkedInBot
 Allow: /
@@ -529,5 +593,30 @@ Disallow: /
 ### All other bots ###
 User-Agent: *
 Disallow: /
+
+### Sitemaps ###
+sitemap: https://www.instacart.com/sitemaps/instacart/planogram_pages/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/category_level_1/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/category_level_2/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/category_level_3/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/category_level_4/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/category_level_5/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/category_level_6/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/taxonomy_brand_pages/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/taxonomy_nutrition_pages/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/location_alcohol_pages/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/location_asian_pages/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/location_beauty_pages/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/location_cake_pages/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/location_convenience_pages/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/location_cookie_pages/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/location_flower_pages/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/location_gift_pages/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/location_grocery_pickup_pages/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/location_late_night_pages/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/location_latin_pages/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/location_pages/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/location_pets_pages/us/sitemap.xml
+sitemap: https://www.instacart.com/sitemaps/instacart/location_ready_meals_pages/us/sitemap.xml
 
 ### If you're not a bot, we're hiring: https://instacart.careers/current-openings/

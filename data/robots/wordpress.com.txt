@@ -17,6 +17,8 @@ Allow: /forums/topic-tag/reader/
 Allow: /*/forums/topic-tag/reader/
 Allow: /support/reader/
 Allow: /*/support/reader/
+Allow: /marketing/reader/
+Allow: /*/marketing/reader/
 Disallow: /reader/
 Disallow: /*/reader/
 Allow: /log-in/
@@ -48,4 +50,4 @@ Disallow: /mshots/v1/
 Disallow: /next/
 Disallow: /public.api/
 
-# This file was generated on Fri, 11 Dec 2026 21:53:19 +0000
+# This file was generated on Sat, 12 Dec 2026 13:13:01 +0000
