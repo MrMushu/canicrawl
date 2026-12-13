@@ -264,7 +264,7 @@
 - [Fake Employment Verification: Techniques & Defenses](https://www.okta.com/identity-101/fake-employment-verification)
 - [DMZ network: What is a DMZ & how does it work?](https://www.okta.com/identity-101/dmz)
 - [Building Zero Trust Networks: Securing the Perimeter](https://www.okta.com/identity-101/building-zero-trust-networks)
-- [Account Takeover Fraud: Definition and Defenses](https://www.okta.com/identity-101/account-takeover-fraud)
+- [Account takeover fraud: definition and defenses](https://www.okta.com/identity-101/account-takeover-fraud)
 - [SD-Wan: Defining a Software-Defined Wide Area Network](https://www.okta.com/identity-101/sd-wan)
 - [DNS Poisoning (DNS Spoofing): Definition, Technique & Defense](https://www.okta.com/identity-101/dns-poisoning)
 - [What Is a Botnet? Definition, How They Work & Defense](https://www.okta.com/identity-101/botnet)

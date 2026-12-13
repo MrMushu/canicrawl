@@ -3,7 +3,7 @@
 #
 
 #
-# Last updated by nick.hester 12/08/2026
+# Last updated by nick.hester 10/26/2026
 #
 
 #
@@ -86,8 +86,6 @@ Disallow: /ugc
 Disallow: /sponsored-content
 
 Disallow: /api/v1/p/redux-dal
-# Flights app API endpoints (CW-15764)
-Disallow: /flights/api/
 # International weather language URL paths (404s)
 Disallow: /tiempo/
 Disallow: /clima/

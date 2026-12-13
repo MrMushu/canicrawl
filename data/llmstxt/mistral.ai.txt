@@ -21,7 +21,7 @@ Mistral AI is the European sovereign AI lab. Its catalog pairs the open-weight f
 
 ## Products and platforms
 - [Mistral Studio](https://mistral.ai/products/studio): build, govern, and deploy agents, workflows, and apps on Le Chonk across cloud, VPC, or on-premises, with connectors, MCP servers, observability, and evaluation. See [Le Chonk brings the brains. Studio puts it to work.](https://mistral.ai/news/build-with-studio/)
-- [Mistral Vibe](https://mistral.ai/products/vibe): the AI agent for work and code (Work and Code modes, VS Code extension, remote agents).
+- [Mistral Vibe](https://mistral.ai/products/vibe/): the AI agent for work and code (formerly Le Chat) — available as Mistral Vibe Desktop (macOS, Windows, Linux AppImage & Debian/Ubuntu), web, CLI, VS Code/JetBrains/Zed extensions, Slack, iOS, and Android.
 - [Mistral Forge](https://mistral.ai/products/forge): train frontier-grade custom models grounded in your proprietary knowledge via pre-training, post-training, and reinforcement learning.
 - [Mistral Cloud](https://mistral.ai/cloud/): the frontier AI cloud with regional endpoints, priority tier at a 99.5% uptime SLA, and enterprise governance.
 - [Compute](https://mistral.ai/cloud/compute/): dedicated NVIDIA GPUs in Europe, targeting 1 GW of sovereign capacity by 2030.

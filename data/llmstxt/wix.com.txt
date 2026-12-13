@@ -164,7 +164,7 @@ Run websites at scale across company, partner and customer properties, with mult
 
 ## Wixel — Creative Tools
 
-- [Wixel](https://www.wix.com/wixel): Wixel is an AI-powered design platform by Wix that turns ideas into images, videos, social posts, logos, documents, forms, resumes, and PDFs via a conversational AI agent.
+- [Wixel](https://www.wix.com/wixel): Wixel is an AI-powered design platform by Wix that turns ideas into images, videos, social posts, logos, presentations, documents, forms, resumes, and PDFs via a conversational AI agent.
 - [Wixel MCP](https://www.wix.com/wixel/explore/mcp): Wixel MCP is a connector that adds Wixel to AI assistants that support the Model Context Protocol, including Claude, ChatGPT, Cursor and Claude Code, so you can create images, videos, logos, social posts, slide decks and docs on brand from a chat. The server URL is https://mcp.wix.com/wixel.
 - [Wixel MCP setup for AI agents](https://www.wix.com/wixel/explore/llms.txt): Plain-text instructions for an AI agent to add the Wixel MCP: the server URL and name, how sign-in works, and the steps for Claude, ChatGPT, Claude Code, Cursor and other MCP clients, with the Claude Code command and the Cursor configuration ready to copy.
 - [Photo editor](https://www.wix.com/wixel/photo-editor): Wixel Photo Editor is a free online tool that crops, adjusts colors, applies filters, removes and swaps backgrounds, enhances photos with AI, and extends borders, with no watermarks.
@@ -172,6 +172,7 @@ Run websites at scale across company, partner and customer properties, with mult
 - [AI art generator](https://www.wix.com/wixel/ai-art-generator): Wixel AI Art Generator is a free tool creating original artwork from text prompts or reference images in artistic styles, generating multiple variations downloadable in PNG, JPG, or WebP.
 - [Video maker](https://www.wix.com/wixel/video-maker): Wixel Video Maker is a free online tool that builds branded videos from a prompt, image, template, or scratch, with a music library, transitions, and multiple aspect ratios.
 - [Logo maker](https://www.wix.com/logo/maker): Wix Logo Maker is a free online tool that creates a unique custom business logo, lets users fine-tune every detail, and downloads it for free.
+- [Presentation maker](https://www.wix.com/wixel/presentation-maker): Wixel Presentation Maker is a free online tool that turns a prompt or uploaded file into a structured, designed presentation with automatic animations, editable in the Wixel editor and exportable in high resolution.
 - [Resume builder](https://www.wix.com/wixel/resume-builder): Wixel Resume Builder is a free online tool that creates ATS-friendly resumes from designer-made templates with customizable formatting and instant download in PDF, PNG, JPG, or WebP.
 - [Form builder](https://www.wix.com/wixel/form-builder): Wixel Form Builder is a free online tool that drafts forms via AI prompt, template, or blank page, supporting conditional logic, validation, embedding, and response tracking.
 - [PDF editor](https://www.wix.com/wixel/pdf-editor): Wixel PDF Editor is a free online tool that fills, signs, annotates, and reorders PDF pages via AI chat or manual tools, with an AI Breakdown panel.
