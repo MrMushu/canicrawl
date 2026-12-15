@@ -1,20 +1,16 @@
-# Exclude Files From All Robots:
-
 User-agent: *
-Disallow: /sysadmin/
-Disallow: /ua/
-Disallow: /IDS/
-Disallow: /images/
-Disallow: /webalizer/
-Disallow: /tmp/
-Disallow: /inc/
-Disallow: /do.php
-Disallow: /user_del.php
-Disallow: /upd.php
-Disallow: /impressum.php
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /app
+Disallow: /admin
+Disallow: /api/
+Disallow: /dev/
 
+User-agent: GPTBot
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: anthropic-ai
+User-agent: ClaudeBot
+Disallow: /
 
-
-
-# End robots.txt file
-
+Sitemap: https://ddnss.de/sitemap.xml

@@ -261,13 +261,13 @@ Disallow: /
 User-agent: Quora-Bot
 Disallow: /
 
+User-agent: Reflectionbot
+Disallow: /
+
 User-agent: SBIntuitionsBot
 Disallow: /
 
 User-agent: Scrapy
-Disallow: /
-
-User-agent: Screaming Frog SEO Spider
 Disallow: /
 
 User-agent: SEOkicks

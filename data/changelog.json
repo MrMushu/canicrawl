@@ -6377,6 +6377,85 @@
    "bot": "Google-Extended",
    "from": "blocked",
    "to": "restricted"
+  },
+  {
+   "date": "2026-12-15",
+   "domain": "aliexpress.com",
+   "kind": "bot-flip",
+   "bot": "GPTBot",
+   "from": "blocked",
+   "to": "restricted"
+  },
+  {
+   "date": "2026-12-15",
+   "domain": "aliexpress.com",
+   "kind": "bot-flip",
+   "bot": "ClaudeBot",
+   "from": "blocked",
+   "to": "restricted"
+  },
+  {
+   "date": "2026-12-15",
+   "domain": "aliexpress.com",
+   "kind": "bot-flip",
+   "bot": "Google-Extended",
+   "from": "blocked",
+   "to": "restricted"
+  },
+  {
+   "date": "2026-12-15",
+   "domain": "aliexpress.com",
+   "kind": "bot-flip",
+   "bot": "CCBot",
+   "from": "blocked",
+   "to": "restricted"
+  },
+  {
+   "date": "2026-12-15",
+   "domain": "ddnss.de",
+   "kind": "llmstxt",
+   "from": false,
+   "to": true
+  },
+  {
+   "date": "2026-12-15",
+   "domain": "ddnss.de",
+   "kind": "bot-flip",
+   "bot": "GPTBot",
+   "from": "restricted",
+   "to": "blocked"
+  },
+  {
+   "date": "2026-12-15",
+   "domain": "ddnss.de",
+   "kind": "bot-flip",
+   "bot": "ClaudeBot",
+   "from": "restricted",
+   "to": "blocked"
+  },
+  {
+   "date": "2026-12-15",
+   "domain": "ddnss.de",
+   "kind": "bot-flip",
+   "bot": "Google-Extended",
+   "from": "restricted",
+   "to": "blocked"
+  },
+  {
+   "date": "2026-12-15",
+   "domain": "ddnss.de",
+   "kind": "bot-flip",
+   "bot": "CCBot",
+   "from": "restricted",
+   "to": "blocked"
+  },
+  {
+   "date": "2026-12-15",
+   "domain": "ddnss.de",
+   "kind": "bot-flip",
+   "bot": "anthropic-ai",
+   "from": "restricted",
+   "to": "blocked"
   }
  ]
 }

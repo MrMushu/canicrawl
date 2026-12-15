@@ -1604,6 +1604,7 @@
 - [Securing agentic commerce with Brex CISO Mark Hillick](https://www.okta.com/newsroom/articles/securing-agentic-commerce-with-brex-ciso-mark-hillick)
 - [Okta introduces Auth for Personal Agents to secure agentic commerce transactions](https://www.okta.com/newsroom/press-releases/okta-introduces-auth-for-personal-agents-to-secure-agentic-commerce-transactions)
 - [Securing AI agents requires an industry-wide playbook](https://www.okta.com/newsroom/articles/securing-ai-agents-requires-an-industry-wide-playbook)
+- [APJ 2027: The year agents outnumber people and governance catches up](https://www.okta.com/newsroom/articles/apj-identity-security-predictions-2027)
 - [How to secure AI agents in a shifting regulatory landscape](https://www.okta.com/newsroom/articles/how-to-secure-ai-agents-in-a-shifting-regulatory-landscape)
 - [How a leading fintech platform secured its AI wave before it even began](https://www.okta.com/newsroom/articles/how-a-leading-fintech-platform-secured-its-ai-wave-before-it-even-began)
 - [5 predictions that will define security in 2027](https://www.okta.com/newsroom/articles/5-predictions-that-will-define-security-in-2027)

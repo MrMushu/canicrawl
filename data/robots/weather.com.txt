@@ -3,7 +3,7 @@
 #
 
 #
-# Last updated by nick.hester 10/26/2026
+# Last updated by nick.hester 12/11/2026
 #
 
 #
@@ -31,7 +31,6 @@ Allow: /
 # Disallowed for PhantomJS
 
 User-agent: *
-Crawl-delay: 10
 # Directories
 Disallow: /includes/
 Disallow: /life/
@@ -86,6 +85,8 @@ Disallow: /ugc
 Disallow: /sponsored-content
 
 Disallow: /api/v1/p/redux-dal
+# Flights app API endpoints (CW-15764)
+Disallow: /flights/api/
 # International weather language URL paths (404s)
 Disallow: /tiempo/
 Disallow: /clima/

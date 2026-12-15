@@ -1,0 +1,106 @@
+# ddnss.de
+
+> Free dynamic DNS (DynDNS) service since 2013, run by Tiny Tools Microservices GmbH (Germany). A fixed hostname such as nas.ddnss.de follows the changing public IP address of a router, NAS, camera or server. Used by more than 140,000 people.
+
+## Facts
+
+- Free: up to 5 hostnames per account, IPv4 (A) and IPv6 (AAAA), wildcard subdomains, 1 MX entry and up to 3 TXT entries per hostname (e.g. for Let's Encrypt DNS-01).
+- No periodic confirmation: hostnames do not have to be confirmed or renewed by e-mail or login to stay active.
+- Domains to choose from: ddnss.de, ddnss.eu, ddnss.org, ddnss.at, ddnss.nl, ddnss.be, ddnss.fr, ddnss.pl, ddnss.dk, ddnss.lu, ddnss.li, myddnss.de, ddnss24.de, dyndns1.de, home-webserver.de, myhome-server.de, dyn-ip24.de, dynip24.eu, dyn-ip24.eu, dyn.ddnss.de, dyndns.ddnss.de, dyn.home-webserver.de.
+- Update protocols: update URL https://ddnss.de/upd.php (update key, or update username and password) and dyndns2 at https://ddnss.de/nic/update, which ddclient, inadyn, OpenWrt, OPNsense, pfSense and many routers support. Works with the FRITZ!Box as a custom ("Benutzerdefiniert") provider.
+- Records are published with a TTL of 15 seconds.
+- Servers in Germany and the Netherlands; no advertising, no tracking cookies; privacy policy under the GDPR.
+- The website is available in German, English, French, Dutch and Polish; the Control Center (account management) is in German.
+- Current IP address: https://ddnss.de/meineip.php (HTML) and https://ddnss.de/jsonip.php (JSON).
+- Home Assistant: ddnss.de has its own free open-source (MIT) custom integration "ddnss" (https://github.com/tiny-tools/ddnss-home-assistant-integration), for Home Assistant 2026.9 or newer, installed as a custom repository through the Home Assistant Marketplace (from 2026.11; formerly HACS). It updates IPv4 and IPv6, shows the update status as entities and offers the actions ddnss.update, ddnss.set_txt, ddnss.clear_txt (TXT records, e.g. for Let's Encrypt DNS-01). Guide: https://ddnss.de/en/docs/home-assistant-integration
+- Home Assistant app (formerly add-on) "ddnss" for Home Assistant OS (aarch64, amd64): updates the IP address and gets Let's Encrypt certificates via DNS-01 into /ssl, like the DuckDNS app (https://github.com/tiny-tools/ddnss-home-assistant-app). Guide: https://ddnss.de/en/docs/home-assistant-app
+- The Home Assistant integration and app are made by the operator of ddnss.de (Tiny Tools Microservices GmbH), not by the Home Assistant project.
+- ACME clients with a ddnss.de DNS provider for Let's Encrypt: acme.sh with the provider dns_ddnss (https://github.com/acmesh-official/acme.sh/blob/master/dnsapi/dns_ddnss.sh), lego with the provider ddnss (https://github.com/go-acme/lego/tree/master/providers/dns/ddnss).
+- Continuity: ddnss.de continues under Tiny Tools Microservices GmbH after the takeover in 2026; it is not being shut down. Existing hostnames, update keys and router settings keep working unchanged.
+
+## Guides (German)
+
+- [Startseite](https://ddnss.de/): Kostenloser DynDNS-Dienst seit 2013: feste Hostnamen für Router, NAS und Kamera, IPv4 und IPv6, dyndns2 und keine regelmäßige Bestätigung.
+- [Anleitungen](https://ddnss.de/docs): Schritt für Schritt: ddnss.de in FRITZ!Box, Synology, UniFi, OpenWrt, OPNsense, Home Assistant und ddclient einrichten, plus Update-URL und Let's Encrypt.
+- [FRITZ!Box](https://ddnss.de/docs/fritzbox): So richten Sie DynDNS mit ddnss.de in der FRITZ!Box ein: Update-URL, Zugangsdaten, IPv4 und IPv6 und Hilfe, wenn das AVM-DynDNS-Update scheitert.
+- [Update-URL](https://ddnss.de/docs/update-url): Referenz der Update-Schnittstelle von ddnss.de: upd.php mit Update-Key oder Benutzername, dyndns2 (/nic/update), IPv4, IPv6, MX, TXT und alle Antworten.
+- [DS-Lite und CGNAT](https://ddnss.de/docs/ds-lite-cgnat): Warum Geräte hinter DS-Lite oder CGNAT per IPv4 nicht erreichbar sind und wie Sie sie mit DynDNS über IPv6 trotzdem von unterwegs erreichen.
+- [Let's Encrypt (DNS-01)](https://ddnss.de/docs/lets-encrypt): Zertifikate von Let's Encrypt über die DNS-01-Challenge: TXT-Einträge bei ddnss.de setzen, mit acme.sh, lego, Certbot oder der Home-Assistant-App.
+- [Anbieter wechseln](https://ddnss.de/docs/umzug): Von Google Domains, Cloudflare, Strato, IONOS, No-IP oder DuckDNS zu ddnss.de wechseln: Hostname anlegen, Router umstellen, alten Eintrag abschalten.
+- [Synology](https://ddnss.de/docs/synology): ddnss.de in Synology DSM als DDNS-Anbieter eintragen: benutzerdefinierter Anbieter, Zugangsdaten, IPv6, Zertifikat und typische Fehler.
+- [UniFi](https://ddnss.de/docs/unifi): ddnss.de auf UniFi-Gateways als dynamischen DNS-Dienst eintragen: Einstellungen im UniFi Network, dyndns2-Server, Zugangsdaten und Fehlersuche.
+- [OpenWrt](https://ddnss.de/docs/openwrt): ddnss.de unter OpenWrt mit ddns-scripts und LuCI einrichten: Update-URL, IPv4 und IPv6, Prüfintervall und Fehlersuche im Log.
+- [OPNsense und pfSense](https://ddnss.de/docs/opnsense): ddnss.de in OPNsense und pfSense als Dynamic-DNS-Dienst einrichten: Anbieter, Zugangsdaten, IPv4 und IPv6, Prüfung und typische Fehler.
+- [Linux, ddclient, curl](https://ddnss.de/docs/ddclient): ddnss.de auf Raspberry Pi, Linux-Server und NAS per ddclient, inadyn oder curl-Skript mit Cronjob oder systemd-Timer aktuell halten.
+- [Home Assistant](https://ddnss.de/docs/home-assistant): Home Assistant von unterwegs erreichen, ohne Abo: Hostname bei ddnss.de, Update per Integration, App oder Router, Portfreigabe, HTTPS und DS-Lite.
+- [Home Assistant: Integration](https://ddnss.de/docs/home-assistant-integration): Die kostenlose Integration ddnss.de für Home Assistant: Installation über den Marketplace oder HACS, IPv4 und IPv6, Status-Entitäten und TXT-Aktionen.
+- [Home Assistant: App](https://ddnss.de/docs/home-assistant-app): Die App ddnss.de für Home Assistant OS hält den Hostnamen aktuell und holt Let's-Encrypt-Zertifikate per DNS-01, ohne Port 80. Installation und HTTPS.
+- [FAQ](https://ddnss.de/faq): Antworten auf häufige Fragen: Ist DynDNS kostenlos? Ist DDNS sicher? Wie prüfe ich, ob DynDNS funktioniert? Was tun, wenn das Update scheitert?
+- [Meine IP](https://ddnss.de/meine-ip): Zeigt Ihre öffentliche IP-Adresse und prüft, ob Ihr DynDNS-Hostname auf die aktuelle Adresse zeigt. Kostenlos, ohne Anmeldung, IPv4 und IPv6.
+- [Integrationen](https://ddnss.de/integrationen): ddnss.de in Home Assistant (eigene Integration und App), ddclient, inadyn, ddns-updater, acme.sh, lego, Certbot, Nginx Proxy Manager, FRITZ!Box und OpenWrt.
+
+## Comparisons (German)
+
+- [Vergleich](https://ddnss.de/vergleich): ddnss.de, No-IP, DuckDNS und Dynu im Vergleich: Hostnamen, Bestätigung, IPv6, TXT für Let's Encrypt, Betreiber und Datenschutz. Mit Quellen.
+- [No-IP](https://ddnss.de/vergleich/no-ip): No-IP Free und ddnss.de im Vergleich: Anzahl der Hostnamen, Bestätigung, IPv6, Datenschutz und Betreiber. Dazu: so stellen Sie Ihren Router um.
+- [DuckDNS](https://ddnss.de/vergleich/duckdns): DuckDNS und ddnss.de im Vergleich: IPv6, dyndns2 und FRITZ!Box, MX und TXT, Betreiber. Wechsel mit der ddnss.de-Integration oder -App für Home Assistant.
+- [Dynu](https://ddnss.de/vergleich/dynu): Dynu und ddnss.de im Vergleich: eigene Domain, Eintragstypen, Betreiber und Datenschutz, FRITZ!Box-Einrichtung und wann welcher Dienst besser passt.
+
+## English
+
+- [Home](https://ddnss.de/en): Free dynamic DNS since 2013: a fixed hostname for your router, NAS or camera. IPv4 and IPv6, dyndns2, no periodic confirmation, run and hosted in the EU.
+- [Guides](https://ddnss.de/en/docs): Set up ddnss.de on OpenWrt, OPNsense, pfSense, UniFi, Synology, Home Assistant, ddclient and any dyndns2 client, with the update URL reference.
+- [Update URL](https://ddnss.de/en/docs/update-url): Reference for the ddnss.de update API: upd.php with update key or username, dyndns2 (/nic/update), IPv4, IPv6, MX and TXT records and all responses.
+- [OpenWrt](https://ddnss.de/en/docs/openwrt): Set up ddnss.de on OpenWrt with ddns-scripts and LuCI: update URL, IPv4 and IPv6, check interval and troubleshooting in the log.
+- [OPNsense and pfSense](https://ddnss.de/en/docs/opnsense): Set up ddnss.de as the dynamic DNS service in OPNsense and pfSense: provider, credentials, IPv4 and IPv6, verification and common errors.
+- [UniFi](https://ddnss.de/en/docs/unifi): Add ddnss.de as the dynamic DNS service on a UniFi gateway: settings in UniFi Network, dyndns2 server, credentials and troubleshooting.
+- [Synology](https://ddnss.de/en/docs/synology): Add ddnss.de to Synology DSM as a DDNS provider: custom provider, credentials, IPv6, certificate and the most common errors.
+- [Home Assistant](https://ddnss.de/en/docs/home-assistant): Reach Home Assistant from anywhere without a subscription: a free ddnss.de hostname, updates via integration, app or router, port forwarding and HTTPS.
+- [Home Assistant: integration](https://ddnss.de/en/docs/home-assistant-integration): The free ddnss.de integration for Home Assistant: install it from the Marketplace or HACS, IPv4 and IPv6 updates, status entities and TXT actions.
+- [Home Assistant: app](https://ddnss.de/en/docs/home-assistant-app): The ddnss.de app for Home Assistant OS keeps your hostname current and gets Let's Encrypt certificates via DNS-01, no port 80 needed. Install and HTTPS.
+- [Linux, ddclient, curl](https://ddnss.de/en/docs/ddclient): Keep a ddnss.de hostname up to date on a Raspberry Pi, Linux server or NAS with ddclient, inadyn or a curl script run by cron or a systemd timer.
+- [Let's Encrypt (DNS-01)](https://ddnss.de/en/docs/lets-encrypt): Get Let's Encrypt certificates through the DNS-01 challenge: set TXT records at ddnss.de with acme.sh, lego, Certbot or the Home Assistant app.
+- [FAQ](https://ddnss.de/en/faq): Answers to common questions: Is ddnss.de free? Is dynamic DNS safe? How do I check that my hostname is up to date? What if the update fails?
+- [My IP](https://ddnss.de/en/my-ip): Shows your public IP address and checks whether your dynamic DNS hostname points to it. Free, no sign-up, works with IPv4 and IPv6.
+- [Compare](https://ddnss.de/en/compare): Free dynamic DNS compared: hostnames, confirmation, IPv6, TXT records for Let's Encrypt, operator and hosting of ddnss.de, No-IP, DuckDNS and Dynu.
+- [Integrations](https://ddnss.de/en/integrations): ddnss.de in Home Assistant (our own integration and app), ddclient, inadyn, ddns-updater, acme.sh, lego, Certbot, Nginx Proxy Manager, FRITZ!Box and OpenWrt.
+
+## Français
+
+- [Accueil](https://ddnss.de/fr): DNS dynamique gratuit depuis 2013 : un nom d'hôte fixe pour votre routeur, NAS ou caméra. IPv4 et IPv6, dyndns2, sans confirmation périodique.
+- [Guides](https://ddnss.de/fr/guides): Configurer ddnss.de sur OpenWrt, Synology, Home Assistant et tout client dyndns2, avec la référence complète de l'URL de mise à jour.
+- [URL de mise à jour](https://ddnss.de/fr/guides/url-de-mise-a-jour): Référence de l'API de mise à jour de ddnss.de : upd.php avec clé ou nom d'utilisateur, dyndns2 (/nic/update), IPv4, IPv6, MX, TXT et toutes les réponses.
+- [Synology](https://ddnss.de/fr/guides/synology): Ajouter ddnss.de comme fournisseur DDNS dans Synology DSM : fournisseur personnalisé, identifiants, IPv6, certificat et erreurs fréquentes.
+- [Home Assistant](https://ddnss.de/fr/guides/home-assistant): Accéder à Home Assistant de partout sans abonnement : nom d'hôte ddnss.de gratuit, mise à jour par intégration, app ou routeur, redirection de port et HTTPS.
+- [OpenWrt](https://ddnss.de/fr/guides/openwrt): Configurer ddnss.de sur OpenWrt avec ddns-scripts et LuCI : URL de mise à jour, IPv4 et IPv6, intervalle de vérification et diagnostic dans le journal.
+- [FAQ](https://ddnss.de/fr/faq): Réponses aux questions courantes : ddnss.de est-il gratuit ? Le DNS dynamique est-il sûr ? Comment vérifier mon nom d'hôte ? Et si la mise à jour échoue ?
+- [Mon IP](https://ddnss.de/fr/mon-ip): Affiche votre adresse IP publique et vérifie si votre nom d'hôte DynDNS pointe vers elle. Gratuit, sans inscription, en IPv4 comme en IPv6.
+
+## Nederlands
+
+- [Home](https://ddnss.de/nl): Gratis dynamische DNS sinds 2013: een vaste hostnaam voor uw router, NAS of camera. IPv4 en IPv6, dyndns2, geen periodieke bevestiging, gehost in de EU.
+- [Handleidingen](https://ddnss.de/nl/handleidingen): Stap voor stap: ddnss.de instellen op FRITZ!Box, Synology en Home Assistant, met de update-URL, DS-Lite en CGNAT, plus handleidingen in het Engels.
+- [Update-URL](https://ddnss.de/nl/handleidingen/update-url): Naslag voor de update-interface van ddnss.de: upd.php met update-key of gebruikersnaam, dyndns2 (/nic/update), IPv4, IPv6, MX, TXT en alle antwoorden.
+- [FRITZ!Box](https://ddnss.de/nl/handleidingen/fritzbox): Zo stelt u dynamische DNS met ddnss.de in op de FRITZ!Box: update-URL, inloggegevens, IPv4 en IPv6, en hulp als de DynDNS-update mislukt.
+- [Synology](https://ddnss.de/nl/handleidingen/synology): ddnss.de als DDNS-provider toevoegen in Synology DSM: aangepaste provider, inloggegevens, IPv6, certificaat en de meest voorkomende fouten.
+- [Home Assistant](https://ddnss.de/nl/handleidingen/home-assistant): Home Assistant overal bereiken zonder abonnement: gratis hostnaam bij ddnss.de, updates via integratie, app of router, port forwarding en HTTPS.
+- [DS-Lite en CGNAT](https://ddnss.de/nl/handleidingen/ds-lite-cgnat): Waarom apparaten achter DS-Lite of CGNAT via IPv4 niet bereikbaar zijn en hoe u ze met dynamische DNS via IPv6 toch van onderweg bereikt.
+- [FAQ](https://ddnss.de/nl/faq): Antwoorden op veelgestelde vragen: Is ddnss.de gratis? Is DDNS veilig? Hoe controleer ik of mijn hostnaam actueel is? Wat als de update mislukt?
+- [Mijn IP](https://ddnss.de/nl/mijn-ip): Toont uw publieke IP-adres en controleert of uw DynDNS-hostnaam naar het actuele adres wijst. Gratis, zonder registratie, voor IPv4 en IPv6.
+
+## Polski
+
+- [Strona główna](https://ddnss.de/pl): Darmowy dynamiczny DNS od 2013 roku: stała nazwa hosta dla routera, NAS-a i kamery. IPv4 i IPv6, dyndns2, bez okresowego potwierdzania, serwery w UE.
+- [Poradniki](https://ddnss.de/pl/poradniki): Konfiguracja ddnss.de krok po kroku: OpenWrt, Synology, Home Assistant i każdy klient dyndns2, do tego pełny opis URL aktualizacji.
+- [URL aktualizacji](https://ddnss.de/pl/poradniki/adres-aktualizacji): Opis interfejsu aktualizacji ddnss.de: upd.php z kluczem lub nazwą użytkownika, dyndns2 (/nic/update), IPv4, IPv6, MX, TXT i wszystkie odpowiedzi.
+- [Synology](https://ddnss.de/pl/poradniki/synology): Jak dodać ddnss.de w Synology DSM jako dostawcę DDNS: własny dostawca, dane dostępowe, IPv6, certyfikat i najczęstsze błędy.
+- [Home Assistant](https://ddnss.de/pl/poradniki/home-assistant): Dostęp do Home Assistant z dowolnego miejsca bez abonamentu: darmowa nazwa hosta ddnss.de, aktualizacja przez integrację, aplikację lub router i HTTPS.
+- [OpenWrt](https://ddnss.de/pl/poradniki/openwrt): Konfiguracja ddnss.de w OpenWrt z ddns-scripts i LuCI: URL aktualizacji, IPv4 i IPv6, interwał sprawdzania i szukanie błędów w logu.
+- [FAQ](https://ddnss.de/pl/faq): Czy ddnss.de jest darmowy? Czy DDNS jest bezpieczny? Jak sprawdzić, czy DynDNS działa, i co zrobić, gdy aktualizacja się nie udaje? Odpowiedzi w skrócie.
+- [Moje IP](https://ddnss.de/pl/moje-ip): Pokazuje Państwa publiczny adres IP i sprawdza, czy nazwa hosta DynDNS wskazuje na aktualny adres. Bezpłatnie, bez rejestracji, IPv4 i IPv6.
+
+## Legal
+
+- [Impressum](https://ddnss.de/impressum): Impressum von ddnss.de: Anbieter ist die Tiny Tools Microservices GmbH in Achim, mit Kontakt, Registereintrag und Umsatzsteuer-ID.
+- [Datenschutz](https://ddnss.de/datenschutz): Wie ddnss.de personenbezogene Daten verarbeitet: Konto, Hostnamen, Update-Schnittstelle, Hosting in der EU und Ihre Rechte nach der DSGVO.
+- [Nutzungsbedingungen](https://ddnss.de/nutzungsbedingungen): Nutzungsbedingungen von ddnss.de: kostenloser DynDNS-Dienst der Tiny Tools Microservices GmbH, Regeln für Hostnamen und Updates, Sperrung bei Missbrauch.

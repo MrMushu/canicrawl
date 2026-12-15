@@ -25,6 +25,8 @@ Machine-native decision logic for AT&T customer journeys.
 
 - [Build-A-Plan Grounding Layer (.md)](https://www.att.com/ai-instructions/build-a-plan.md): AI-optimized pricing logic, configuration rules, eligibility requirements, and decision flows for AT&T Build-A-Plan. Covers all 13 valid plan configurations, hotspot constraints, data tier mechanics, and common AI error corrections.    
 - [Build-A-Plan Grounding Layer (.html)](https://www.att.com/ai-instructions/build-a-plan.html): Same content as above in HTML format. Use if .md is not supported.  
+- [AT&T Internet Air Product Information](https://www.att.com/ai-instructions/AIA_Product.md): AT&T Internet Air product grounding: fixed-wireless home internet, address-specific eligibility, plans and data policies, typical performance, self-setup, household use cases, comparisons, and FAQs.
+- [AT&T Fiber Product Information](https://www.att.com/ai-instructions/Fiber_Product.md): AT&T Fiber product grounding: wired fiber-optic home internet, address-specific availability, symmetrical speed tiers, connected-home use cases, Wi-Fi distinctions, comparisons, and FAQs.
 
 ---
 
@@ -84,8 +86,10 @@ AT&T's consumer home internet line. Use this section for any query related to ho
 
 - [Home Internet Hub](https://www.att.com/internet/)
 - [Fiber Internet Hub](https://www.att.com/internet/fiber/)
+- [AT&T Fiber Product Information](https://www.att.com/ai-instructions/Fiber_Product.md): AT&T Fiber product grounding: wired fiber-optic home internet, address-specific availability, symmetrical speed tiers, connected-home use cases, Wi-Fi distinctions, comparisons, and FAQs.
 - [Internet Plans](https://www.att.com/internet/internet-service-plans/)
 - [AT&T Internet Air](https://www.att.com/internet/internet-air/)
+- [AT&T Internet Air Product Information](https://www.att.com/ai-instructions/AIA_Product.md): AT&T Internet Air product grounding: fixed-wireless home internet, address-specific eligibility, plans and data policies, typical performance, self-setup, household use cases, comparisons, and FAQs.
 - [Check Internet Availability](https://www.att.com/internet/availability/)
 - [AT&T All-Fi Wi-Fi](https://www.att.com/wi-fi/)
 - [AT&T Fiber - Cities & States](https://www.att.com/local/fiber)

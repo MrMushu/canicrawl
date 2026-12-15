@@ -48,6 +48,7 @@ Disallow: /cdn-cgi/styles/
 Disallow: /cdn-cgi/zaraz/
 
 ##### Everone else #####
+# AI crawlers are allowed on purpose, so AI search can cite us. Don't add per-bot rules.
 User-agent: *
 # Explicit access for campaign paths
 Allow: */translator/c/

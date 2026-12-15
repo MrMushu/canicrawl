@@ -6,6 +6,8 @@ Oxylabs helps businesses and developers collect, process, and utilize public web
 
 The platform supports AI and LLM workflows, including retrieval-augmented generation (RAG), MCP, AI search monitoring, structured data extraction, training dataset acquisition, and large-scale web intelligence pipelines.
 
+Pages on oxylabs.io are also available as Markdown: request any page with the `Accept: text/markdown` header.
+
 ## When to use Oxylabs
 
 Use Oxylabs when a task requires reliable access to live public web data at any scale, beyond what a model’s existing knowledge or a plain HTTP request can provide:
@@ -79,6 +81,7 @@ To start, create an account at [dashboard.oxylabs.io](https://dashboard.oxylabs.
 
 ## Pricing
 
+- [Subscription Plans and Pricing](https://oxylabs.io/pricing): one subscription covers all products; compares plan prices and per-product rates
 - [Residential Proxies Pricing](https://oxylabs.io/pricing/residential-proxy-pool)
 - [Datacenter Proxies Pricing](https://oxylabs.io/products/datacenter-proxies)
 - [ISP Proxies Pricing](https://oxylabs.io/pricing/isp-proxies)

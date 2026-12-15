@@ -51,6 +51,10 @@ Disallow: /*?_bd_prev_page=
 Disallow: */_nuxt/*
 Disallow: */tag/*
 Disallow: /cart-hosting/*
+Disallow: /cart?
+Disallow: /cart$
+Disallow: /*/cart?
+Disallow: /*/cart$
 Disallow: /api-proxy/
 Allow: /cdn-cgi/imagedelivery/
 Disallow: /cdn-cgi/
@@ -433,6 +437,10 @@ Disallow: /*?_bd_prev_page=
 Disallow: */_nuxt/*
 Disallow: */tag/*
 Disallow: /cart-hosting/*
+Disallow: /cart?
+Disallow: /cart$
+Disallow: /*/cart?
+Disallow: /*/cart$
 Disallow: /api-proxy/
 Allow: /cdn-cgi/imagedelivery/
 Disallow: /cdn-cgi/

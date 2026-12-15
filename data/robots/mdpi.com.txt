@@ -59,8 +59,8 @@ Disallow: /journal/stomachs$
 Disallow: /journal/stomachs/*
 Disallow: /journal/tri$
 Disallow: /journal/tri/*
-Disallow: /journal/rareearths$
-Disallow: /journal/rareearths/*
+Disallow: /journal/rea$
+Disallow: /journal/rea/*
 Disallow: /journal/jsam$
 Disallow: /journal/jsam/*
 Disallow: /journal/cardio$
