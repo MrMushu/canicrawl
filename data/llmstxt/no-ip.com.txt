@@ -52,7 +52,7 @@ Key things to know:
 - [Knowledge Base / Support Center](https://www.noip.com/support/): Help articles and troubleshooting.
 - [FAQs](https://www.noip.com/faqs): Answers to common account, DDNS, and billing questions.
 - [Open a support ticket](https://www.noip.com/ticket): Submit a support request.
-- [Blog](https://blog.noip.com/): Articles on DDNS, remote access, CGNAT, MSPs, and security.
+- [Blog](https://www.noip.com/blog/): Articles on DDNS, remote access, CGNAT, MSPs, and security.
 - [System status](https://status.noip.com/): Live service status.
 - [Sign up](https://www.noip.com/sign-up): Create a free or paid account.
 - [Sign in](https://www.noip.com/login): Log in to an existing account.

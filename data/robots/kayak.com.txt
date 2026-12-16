@@ -1,5 +1,5 @@
-#Build version: R848a
-#Generated on: Tue Dec 15 01:00:00 EST 2026
+#Build version: R848b
+#Generated on: Wed Dec 16 01:00:00 EST 2026
 
 User-agent: *
 Allow: /api/search/V8/hotel/
@@ -37,7 +37,6 @@ Disallow: /s/horizon/common/privacy/AjaxStyleJamHeaderCookiesMessage
 Disallow: /s/horizon/common/layout/StyleJamNavMenu
 Disallow: /charm/horizon/common/privacy/AjaxStyleJamHeaderCookiesMessage
 Disallow: /charm/horizon/flights/flightdeals/frontdoor/FlightDealsLinks
-Disallow: /charm/horizon/common/compareto/slide/SlideCompareToAction
 Disallow: /charm/horizon/common/layout/MoreNavContentApiAction
 Disallow: /charm/horizon/common/layout/NavMenuContent
 Disallow: /charm/horizon/flights/flightroutes/AjaxGoodToKnow
@@ -168,7 +167,6 @@ Disallow: /s/horizon/common/privacy/AjaxStyleJamHeaderCookiesMessage
 Disallow: /s/horizon/common/layout/StyleJamNavMenu
 Disallow: /charm/horizon/common/privacy/AjaxStyleJamHeaderCookiesMessage
 Disallow: /charm/horizon/flights/flightdeals/frontdoor/FlightDealsLinks
-Disallow: /charm/horizon/common/compareto/slide/SlideCompareToAction
 Disallow: /charm/horizon/common/layout/MoreNavContentApiAction
 Disallow: /charm/horizon/common/layout/NavMenuContent
 Disallow: /charm/horizon/flights/flightroutes/AjaxGoodToKnow
@@ -969,7 +967,6 @@ Disallow: /s/horizon/common/privacy/AjaxStyleJamHeaderCookiesMessage
 Disallow: /s/horizon/common/layout/StyleJamNavMenu
 Disallow: /charm/horizon/common/privacy/AjaxStyleJamHeaderCookiesMessage
 Disallow: /charm/horizon/flights/flightdeals/frontdoor/FlightDealsLinks
-Disallow: /charm/horizon/common/compareto/slide/SlideCompareToAction
 Disallow: /charm/horizon/common/layout/MoreNavContentApiAction
 Disallow: /charm/horizon/common/layout/NavMenuContent
 Disallow: /charm/horizon/flights/flightroutes/AjaxGoodToKnow

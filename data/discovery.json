@@ -94,6 +94,16 @@
    "aiHint": true
   },
   {
+   "token": "Diffbot-User",
+   "sites": 15,
+   "sample": [
+    "allrecipes.com",
+    "bbc.co.uk",
+    "bbc.com"
+   ],
+   "aiHint": true
+  },
+  {
    "token": "meta-externalads",
    "sites": 15,
    "sample": [
@@ -110,16 +120,6 @@
     "airbnb.com",
     "dailymail.co.uk",
     "dailymail.com"
-   ],
-   "aiHint": true
-  },
-  {
-   "token": "Diffbot-User",
-   "sites": 13,
-   "sample": [
-    "allrecipes.com",
-    "bbc.co.uk",
-    "bbc.com"
    ],
    "aiHint": true
   },
@@ -466,6 +466,16 @@
    "aiHint": false
   },
   {
+   "token": "Brightbot",
+   "sites": 40,
+   "sample": [
+    "amazon.ca",
+    "amazon.co.jp",
+    "amazon.co.uk"
+   ],
+   "aiHint": false
+  },
+  {
    "token": "Cotoyogi",
    "sites": 40,
    "sample": [
@@ -482,16 +492,6 @@
     "aol.com",
     "bbc.co.uk",
     "bbc.com"
-   ],
-   "aiHint": false
-  },
-  {
-   "token": "Brightbot",
-   "sites": 38,
-   "sample": [
-    "amazon.ca",
-    "amazon.co.jp",
-    "amazon.co.uk"
    ],
    "aiHint": false
   },

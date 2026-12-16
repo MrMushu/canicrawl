@@ -593,7 +593,6 @@ User-agent: KimiCrawler
 User-agent: Kinsta
 User-agent: kinsta-bot
 User-agent: Knowings
-User-agent: Known Agent
 User-agent: KOCMOHABT
 User-agent: KomodiaBot
 User-agent: Konqueror

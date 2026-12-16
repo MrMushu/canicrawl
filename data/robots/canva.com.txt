@@ -124,6 +124,7 @@ Disallow: /ar_sa/
 Disallow: /cdn-cgi/
 Disallow: /*/login/verify-email
 Disallow: /M/
+Allow: *utm_campaign=remove_bg_sunsetting
 
 User-agent: AdsBot-Google
 User-agent: AdsIdxBot

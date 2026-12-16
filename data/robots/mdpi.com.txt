@@ -211,6 +211,10 @@ Disallow: /journal/communityhealth$
 Disallow: /journal/communityhealth/*
 Disallow: /journal/clinneuropathol$
 Disallow: /journal/clinneuropathol/*
+Disallow: /journal/potatoes$
+Disallow: /journal/potatoes/*
+Disallow: /journal/aimath$
+Disallow: /journal/aimath/*
 Sitemap: https://www.mdpi.com/sitemap.xml
 Sitemap: https://www.mdpi.com/sitemap-static.xml
 Sitemap: https://www.mdpi.com/sitemap/sitemap.books.xml

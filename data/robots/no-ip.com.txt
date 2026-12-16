@@ -20,3 +20,4 @@ Disallow: /members 
 Disallow: /sign-up?t=*
 Sitemap: https://www.noip.com/sitemap.xml
 Sitemap: https://www.noip.com/support/sitemap_index.xml
+Sitemap: https://www.noip.com/blog/sitemap_index.xml
