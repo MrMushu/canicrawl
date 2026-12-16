@@ -1325,6 +1325,7 @@
 - [Contextual access management: What does it actually mean?](https://www.okta.com/blog/identity-security/contextual-access-management-what-does-it-actually-mean)
 - [Credential stuffing attacks poised to accelerate with AI | Threat Intelligence](https://www.okta.com/blog/threat-intelligence/credential-stuffing-attacks-poised-to-accelerate-with-ai)
 - [When enrollment isn’t enough: How attackers trick users into MFA downgrades | Threat Intelligence](https://www.okta.com/blog/threat-intelligence/when-enrollment-isnt-enough)
+- [Securing AI agent access to Google resources with Okta and Cross App Access](https://www.okta.com/blog/ai/secure-ai-agents-google-cloud-okta-xaa)
 - [Okta for US Military: A New milestone in DoD IL4 Identity](https://www.okta.com/blog/customers-and-partners/okta-for-us-military-a-new-milestone-in-dod-il4-identity)
 - [Securing AI agents at runtime with Okta’s Agent Gateway](https://www.okta.com/blog/product-innovation/okta-agent-gateway-runtime-security)
 - [Diagnosing modern healthcare identity attacks](https://www.okta.com/blog/industry-insights/healthcare-identity-attacks-defense-guide)

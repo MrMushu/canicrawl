@@ -1,97 +1,52 @@
 User-Agent: *
-
+# Throttle Bingbot
+Crawl-delay: 1
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searches/de/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searchable/de/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/promoted/de/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/static/en/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/landing_pages/en/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/collections/en/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/illustration_searches/en/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searches/en/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searchable/en/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/promoted/en/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searches/es/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searchable/es/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/promoted/es/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searches/fr/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searchable/fr/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/promoted/fr/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searches/id/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searchable/id/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/promoted/id/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searches/it/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searchable/it/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/promoted/it/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searches/ja/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searchable/ja/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/promoted/ja/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searches/ko/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searchable/ko/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/promoted/ko/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searches/pt/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/searchable/pt/sitemap.xml
-
 Sitemap: https://sitemaps.unsplash.com/sitemaps/promoted/pt/sitemap.xml
-
 Allow: /blog
-
 Allow: /de/backgrounds
-
 Allow: /backgrounds
-
 Allow: /es/backgrounds
-
 Allow: /fr/backgrounds
-
 Allow: /id/backgrounds
-
 Allow: /it/backgrounds
-
 Allow: /ja/backgrounds
-
 Allow: /ko/backgrounds
-
 Allow: /pt-br/backgrounds
-
 Disallow: /photos/*/download
-
 Disallow: /illustrations/*/download
-
 Disallow: /ngetty
-
 Disallow: /nautocomplete
-
 Disallow: /nabc
-
 Disallow: /de/account
 Disallow: /de/account/*
 Disallow: /de/b
@@ -111,7 +66,6 @@ Disallow: /de/s/kollektionen/*
 Disallow: /de/s/visuell/*
 Disallow: /de/werben
 Disallow: /de/werben/produktplatzierung
-
 Disallow: /account
 Disallow: /account/*
 Disallow: /b
@@ -123,7 +77,8 @@ Disallow: /plus/r/*
 Disallow: /s/collections/*
 Disallow: /s/users/*
 Disallow: /s/visual/*
-
+Disallow: /s?
+Disallow: /search?
 Disallow: /es/%C3%BAnete
 Disallow: /es/account
 Disallow: /es/account/*
@@ -143,7 +98,6 @@ Disallow: /es/prensa
 Disallow: /es/s/colecciones/*
 Disallow: /es/s/imagen/*
 Disallow: /es/s/usuarios/*
-
 Disallow: /fr/account
 Disallow: /fr/account/*
 Disallow: /fr/b
@@ -163,7 +117,6 @@ Disallow: /fr/s%E2%80%99inscrire
 Disallow: /fr/s/collections/*
 Disallow: /fr/s/utilisateurs/*
 Disallow: /fr/s/visuel/*
-
 Disallow: /id/account
 Disallow: /id/account/*
 Disallow: /id/ada-lowongan
@@ -183,7 +136,6 @@ Disallow: /id/plus/r/*
 Disallow: /id/s/koleksi/*
 Disallow: /id/s/pengguna/*
 Disallow: /id/s/visual/*
-
 Disallow: /it/accedi
 Disallow: /it/account
 Disallow: /it/account/*
@@ -203,7 +155,6 @@ Disallow: /it/s/collezioni/*
 Disallow: /it/s/immagini/*
 Disallow: /it/s/utenti/*
 Disallow: /it/segnalibri
-
 Disallow: /ja/%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3
 Disallow: /ja/%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3
 Disallow: /ja/%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/*
@@ -223,7 +174,6 @@ Disallow: /ja/plus/r/*
 Disallow: /ja/s/%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/*
 Disallow: /ja/s/%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB/*
 Disallow: /ja/s/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC/*
-
 Disallow: /ko/%EA%B0%80%EC%9E%85
 Disallow: /ko/%EA%B3%A0%EC%9A%A9-%EC%A4%91
 Disallow: /ko/%EA%B3%A0%EC%9A%A9-%EC%A4%91/job-posts/*
@@ -243,7 +193,6 @@ Disallow: /ko/b/*
 Disallow: /ko/s/%EC%82%AC%EC%9A%A9%EC%9E%90/*
 Disallow: /ko/s/%EC%8B%9C%EA%B0%81-%EC%9E%90%EB%A3%8C/*
 Disallow: /ko/s/%EC%BB%AC%EB%A0%89%EC%85%98/*
-
 Disallow: /pt-br/account
 Disallow: /pt-br/account/*
 Disallow: /pt-br/anunciar
@@ -263,36 +212,22 @@ Disallow: /pt-br/plus/r/*
 Disallow: /pt-br/s/cole%C3%A7%C3%B5es/*
 Disallow: /pt-br/s/usu%C3%A1rios/*
 Disallow: /pt-br/s/visual/*
-
 User-Agent: ImagesiftBot
-
 Disallow: /
-
 User-Agent: Claude-SearchBot
 User-Agent: ClaudeBot
-
 Disallow: /
-
 User-Agent: Bytespider
-
 Disallow: /
-
 User-Agent: AwarioRssBot
 User-Agent: AwarioSmartBot
-
 Disallow: /
-
 User-Agent: dotbot
-
 Disallow: /
-
 User-Agent: AhrefsBot
 User-Agent: AhrefsSiteAudit
-
 Disallow: /
-
 User-Agent: MJ12bot
-
 User-Agent: SemrushBot-BA
 User-Agent: SemrushBot-ESI
 User-Agent: SemrushBot-FT
@@ -300,21 +235,12 @@ User-Agent: SemrushBot-OCOB
 User-Agent: SemrushBot-SI
 User-Agent: SemrushBot-SWA
 User-Agent: SiteAuditBot
-
 Disallow: /
-
 User-Agent: BrightEdge
-
 Disallow: /
-
 User-agent: proximic
-
 Disallow: /
-
 User-Agent: DataForSeoBot
-
 Disallow: /
-
 User-Agent: SeobilityBot
-
 Disallow: /

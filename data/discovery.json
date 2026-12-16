@@ -1,7 +1,7 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "filesScanned": 625,
- "distinctTokens": 2814,
+ "distinctTokens": 2805,
  "aiCandidates": [
   {
    "token": "Ai2Bot-Dolma",
@@ -95,7 +95,7 @@
   },
   {
    "token": "meta-externalads",
-   "sites": 14,
+   "sites": 15,
    "sample": [
     "businessinsider.com",
     "capcut.com",
@@ -327,7 +327,7 @@
  "topUntrackedAny": [
   {
    "token": "FacebookBot",
-   "sites": 85,
+   "sites": 84,
    "sample": [
     "allrecipes.com",
     "aol.com",
@@ -337,7 +337,7 @@
   },
   {
    "token": "Yandex",
-   "sites": 68,
+   "sites": 67,
    "sample": [
     "2gis.com",
     "academia.edu",
@@ -367,7 +367,7 @@
   },
   {
    "token": "Google-CloudVertexBot",
-   "sites": 63,
+   "sites": 62,
    "sample": [
     "allrecipes.com",
     "amazon.ca",
@@ -387,7 +387,7 @@
   },
   {
    "token": "GoogleOther",
-   "sites": 52,
+   "sites": 51,
    "sample": [
     "2gis.com",
     "adform.net",

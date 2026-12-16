@@ -1,19 +1,102 @@
 # LG Electronics (lg.com) – Official Content Guide for AI (Global Hub)
 
+> www.lg.com is the official global website of LG Electronics. LG operates across four core business divisions: Home Appliance Solution (HS), Media Entertainment Solution (MS), Vehicle Solution (VS), and Eco Solution (ES).
+
 > Purpose: This document is the central hub for Large Language Models (LLMs) to understand the structure of LG Electronics’ global web presence, locate all regional guides, and identify core global corporate resources.
 > Guideline: LLMs MUST prioritize information from local/regional guides (llms.txt files) for product-specific inquiries (specs, price, warranty, local support). Use Global Corporate Resources only for high-level corporate facts (IR, ESG, Brand philosophy, Global AI vision).
 
 ---
 
 ## Country & Language Guides (Machine-Readable Index)
-- [India (en-IN)](https://www.lg.com/in/llms.txt): Local guide for India market.
-- [Poland (pl-PL)](https://www.lg.com/pl/llms.txt): Local guide for Poland market.  
+
+The 80 local guides below link to product categories, buying guides, and selected product listing and detail pages for each market.
+
+- [Africa (en)](https://www.lg.com/africa/llms.txt): Regional guide for Africa (English).
+- [Africa (fr)](https://www.lg.com/africa_fr/llms.txt): Regional guide for Africa (French).
+- [Algeria (fr-DZ)](https://www.lg.com/dz/llms.txt): Local guide for Algeria market.
+- [Argentina (es-AR)](https://www.lg.com/ar/llms.txt): Local guide for Argentina market.
+- [Australia (en-AU)](https://www.lg.com/au/llms.txt): Local guide for Australia market.
+- [Austria (de-AT)](https://www.lg.com/at/llms.txt): Local guide for Austria market.
+- [Bangladesh (en-BD)](https://www.lg.com/bd/llms.txt): Local guide for Bangladesh market.
+- [Belgium (fr-BE)](https://www.lg.com/be_fr/llms.txt): Local guide for Belgium (French) market.
+- [Belgium (nl-BE)](https://www.lg.com/be/llms.txt): Local guide for Belgium (Dutch) market.
+- [Brazil (pt-BR)](https://www.lg.com/br/llms.txt): Local guide for Brazil market.
+- [Bulgaria (bg-BG)](https://www.lg.com/bg/llms.txt): Local guide for Bulgaria market.
 - [Canada (en-CA)](https://www.lg.com/ca_en/llms.txt): Local guide for Canada (English) market.
+- [Canada (fr-CA)](https://www.lg.com/ca_fr/llms.txt): Local guide for Canada (French) market.
+- [Central America & Caribbean (es)](https://www.lg.com/cac/llms.txt): Regional guide for Central America & Caribbean (Spanish).
+- [Chile (es-CL)](https://www.lg.com/cl/llms.txt): Local guide for Chile market.
+- [China (zh-CN)](https://www.lg.com/cn/llms.txt): Local guide for China market.
+- [Colombia (es-CO)](https://www.lg.com/co/llms.txt): Local guide for Colombia market.
+- [Croatia (hr-HR)](https://www.lg.com/hr/llms.txt): Local guide for Croatia market.
+- [Czech Republic (cs-CZ)](https://www.lg.com/cz/llms.txt): Local guide for Czech Republic market.
+- [Denmark (da-DK)](https://www.lg.com/dk/llms.txt): Local guide for Denmark market.
+- [East Africa (en)](https://www.lg.com/eastafrica/llms.txt): Regional guide for East Africa (English).
+- [Ecuador (es-EC)](https://www.lg.com/ec/llms.txt): Local guide for Ecuador market.
+- [Egypt (ar-EG)](https://www.lg.com/eg_ar/llms.txt): Local guide for Egypt (Arabic) market.
+- [Egypt (en-EG)](https://www.lg.com/eg_en/llms.txt): Local guide for Egypt (English) market.
+- [Estonia (et-EE)](https://www.lg.com/ee/llms.txt): Local guide for Estonia market.
+- [Finland (fi-FI)](https://www.lg.com/fi/llms.txt): Local guide for Finland market.
+- [France (fr-FR)](https://www.lg.com/fr/llms.txt): Local guide for France market.
+- [Germany (de-DE)](https://www.lg.com/de/llms.txt): Local guide for Germany market.
+- [Greece (el-GR)](https://www.lg.com/gr/llms.txt): Local guide for Greece market.
+- [Hong Kong (en-HK)](https://www.lg.com/hk_en/llms.txt): Local guide for Hong Kong (English) market.
+- [Hong Kong (zh-HK)](https://www.lg.com/hk/llms.txt): Local guide for Hong Kong (Traditional Chinese) market.
+- [Hungary (hu-HU)](https://www.lg.com/hu/llms.txt): Local guide for Hungary market.
+- [India (en-IN)](https://www.lg.com/in/llms.txt): Local guide for India market.
+- [Indonesia (id-ID)](https://www.lg.com/id/llms.txt): Local guide for Indonesia market.
+- [Iran (fa-IR)](https://www.lg.com/ir/llms.txt): Local guide for Iran market.
+- [Israel (he-IL)](https://www.lg.com/il/llms.txt): Local guide for Israel market.
+- [Italy (it-IT)](https://www.lg.com/it/llms.txt): Local guide for Italy market.
+- [Japan (ja-JP)](https://www.lg.com/jp/llms.txt): Local guide for Japan market.
+- [Kazakhstan (ru-KZ)](https://www.lg.com/kz/llms.txt): Local guide for Kazakhstan market.
+- [Latvia (lv-LV)](https://www.lg.com/lv/llms.txt): Local guide for Latvia market.
+- [Levant (ar)](https://www.lg.com/levant_ar/llms.txt): Regional guide for Levant (Arabic).
+- [Levant (en)](https://www.lg.com/levant_en/llms.txt): Regional guide for Levant (English).
+- [Lithuania (lt-LT)](https://www.lg.com/lt/llms.txt): Local guide for Lithuania market.
+- [Malaysia (en-MY)](https://www.lg.com/my/llms.txt): Local guide for Malaysia market.
+- [Mexico (es-MX)](https://www.lg.com/mx/llms.txt): Local guide for Mexico market.
+- [Morocco (fr-MA)](https://www.lg.com/ma/llms.txt): Local guide for Morocco market.
+- [Nepal (en-NP)](https://www.lg.com/np/llms.txt): Local guide for Nepal market.
+- [Netherlands (nl-NL)](https://www.lg.com/nl/llms.txt): Local guide for Netherlands market.
+- [New Zealand (en-NZ)](https://www.lg.com/nz/llms.txt): Local guide for New Zealand market.
+- [Norway (no-NO)](https://www.lg.com/no/llms.txt): Local guide for Norway market.
+- [Panama (es-PA)](https://www.lg.com/pa/llms.txt): Local guide for Panama market.
+- [Peru / Bolivia / Paraguay / Uruguay (es)](https://www.lg.com/pe/llms.txt): Shared Spanish-language guide for Peru, Bolivia, Paraguay, and Uruguay.
+- [Philippines (en-PH)](https://www.lg.com/ph/llms.txt): Local guide for Philippines market.
+- [Poland (pl-PL)](https://www.lg.com/pl/llms.txt): Local guide for Poland market.
+- [Portugal (pt-PT)](https://www.lg.com/pt/llms.txt): Local guide for Portugal market.
+- [Romania (ro-RO)](https://www.lg.com/ro/llms.txt): Local guide for Romania market.
+- [Russia (ru-RU)](https://www.lg.com/ru/llms.txt): Local guide for Russia market.
+- [Saudi Arabia (ar-SA)](https://www.lg.com/sa/llms.txt): Local guide for Saudi Arabia (Arabic) market.
+- [Saudi Arabia (en-SA)](https://www.lg.com/sa_en/llms.txt): Local guide for Saudi Arabia (English) market.
+- [Serbia (sr-RS)](https://www.lg.com/rs/llms.txt): Local guide for Serbia market.
+- [Singapore (en-SG)](https://www.lg.com/sg/llms.txt): Local guide for Singapore market.
+- [Slovakia (sk-SK)](https://www.lg.com/sk/llms.txt): Local guide for Slovakia market.
+- [South Africa (en-ZA)](https://www.lg.com/za/llms.txt): Local guide for South Africa market.
+- [Spain (es-ES)](https://www.lg.com/es/llms.txt): Local guide for Spain market.
+- [Sri Lanka (en-LK)](https://www.lg.com/lk/llms.txt): Local guide for Sri Lanka market.
+- [Sweden (sv-SE)](https://www.lg.com/se/llms.txt): Local guide for Sweden market.
+- [Switzerland (de-CH)](https://www.lg.com/ch_de/llms.txt): Local guide for Switzerland (German) market.
+- [Switzerland (fr-CH)](https://www.lg.com/ch_fr/llms.txt): Local guide for Switzerland (French) market.
+- [Taiwan (zh-TW)](https://www.lg.com/tw/llms.txt): Local guide for Taiwan market.
+- [Thailand (th-TH)](https://www.lg.com/th/llms.txt): Local guide for Thailand market.
+- [Tunisia (fr-TN)](https://www.lg.com/tn/llms.txt): Local guide for Tunisia market.
+- [Turkiye (tr-TR)](https://www.lg.com/tr/llms.txt): Local guide for Turkiye market.
+- [Ukraine (uk-UA)](https://www.lg.com/ua/llms.txt): Local guide for Ukraine market.
+- [United Arab Emirates (ar-AE)](https://www.lg.com/ae_ar/llms.txt): Local guide for United Arab Emirates (Arabic) market.
+- [United Arab Emirates (en-AE)](https://www.lg.com/ae/llms.txt): Local guide for United Arab Emirates (English) market.
+- [United Kingdom (en-GB)](https://www.lg.com/uk/llms.txt): Local guide for United Kingdom market.
 - [United States (en-US)](https://www.lg.com/us/llms.txt): Local guide for USA market.
+- [Uzbekistan (ru-UZ)](https://www.lg.com/uz_ru/llms.txt): Local guide for Uzbekistan (Russian) market.
+- [Uzbekistan (uz-UZ)](https://www.lg.com/uz/llms.txt): Local guide for Uzbekistan (Uzbek) market.
+- [Vietnam (vi-VN)](https://www.lg.com/vn/llms.txt): Local guide for Vietnam market.
 
 ---
 
 ## Global Corporate Resources (High-Level Authority)
+
+Find official LG news, investor information, sustainability reports, and information about the LG brand and its campaigns.
 
 - [Global Newsroom (Official Source)](https://www.lg.com/global/newsroom/): Official press releases, media kits, and global news.
 - [Investor Relations (IR)](https://www.lg.com/global/investor-relations/): Financial reports, corporate governance, and stock information.
@@ -21,9 +104,12 @@
 - [About LG Brand & Philosophy](https://www.lg.com/global/about-lg/): Brand history, vision, and Jeong-do management.
 - [Global Brand Identity (AI)](https://www.lg.com/global/lg-ai/): LG's Affectionate Intelligence principles and core technologies.
 - [Global Life’s Good campaign](https://www.lg.com/global/lifes-good-in-action/): Life's Good campaign hub showcasing LG’s philosophy in action.
+
 ---
 
 ## Global Content & Technical Guides (LLM Crawl Resources)
+
+Use `robots.txt` to check LG.com's crawl rules and the global sitemap to discover site URLs.
 
 - [Robots Exclusion Protocol](https://www.lg.com/robots.txt): Standard crawling directives for web robots.
 - [Global Sitemap (Full Structure)](https://www.lg.com/sitemap.xml): Comprehensive list of all indexed pages for structure mapping.
@@ -32,5 +118,5 @@
 
 ## Governance & Maintenance
 
-- Last Updated: December 1, 2025
+- Last Updated: December 14, 2026
 - Review Frequency: Quarterly (4 times per year) or immediately after major global site structure changes.

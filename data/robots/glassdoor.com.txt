@@ -10,6 +10,8 @@
 #### Rules for ANY User-Agent
 User-agent: *
 Disallow: /*?*hostSite=*
+Disallow: /*?_rsc=
+Disallow: /*&_rsc=
 Disallow: /1347171559/
 Disallow: /about/board/
 Disallow: /about/contact/

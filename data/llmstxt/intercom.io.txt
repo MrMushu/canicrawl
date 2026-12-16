@@ -321,6 +321,7 @@ Translated versions of the pages below. Prefer the one matching the user's langu
 - https://www.intercom.com/fr-fr/solution-partner-program
 - https://www.intercom.com/fr-fr/startups-program
 - https://www.intercom.com/fr-fr/view-demos
+- https://www.intercom.com/fr-fr/why-choose-intercom
 
 ### Español (Latinoamérica) (es) — /es-la/
 - https://www.intercom.com/es-la
@@ -342,6 +343,7 @@ Translated versions of the pages below. Prefer the one matching the user's langu
 - https://www.intercom.com/es-la/solution-partner-program
 - https://www.intercom.com/es-la/startups-program
 - https://www.intercom.com/es-la/view-demos
+- https://www.intercom.com/es-la/why-choose-intercom
 
 ### Deutsch (de) — /de-de/
 - https://www.intercom.com/de-de
@@ -363,6 +365,7 @@ Translated versions of the pages below. Prefer the one matching the user's langu
 - https://www.intercom.com/de-de/solution-partner-program
 - https://www.intercom.com/de-de/startups-program
 - https://www.intercom.com/de-de/view-demos
+- https://www.intercom.com/de-de/why-choose-intercom
 
 ### Português (Brasil) (pt-BR) — /pt-br/
 - https://www.intercom.com/pt-br
@@ -384,6 +387,7 @@ Translated versions of the pages below. Prefer the one matching the user's langu
 - https://www.intercom.com/pt-br/solution-partner-program
 - https://www.intercom.com/pt-br/startups-program
 - https://www.intercom.com/pt-br/view-demos
+- https://www.intercom.com/pt-br/why-choose-intercom
 
 ---
 

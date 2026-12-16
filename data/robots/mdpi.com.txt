@@ -135,12 +135,8 @@ Disallow: /journal/susenvmgmt$
 Disallow: /journal/susenvmgmt/*
 Disallow: /journal/govpol$
 Disallow: /journal/govpol/*
-Disallow: /journal/zoos$
-Disallow: /journal/zoos/*
 Disallow: /journal/ece$
 Disallow: /journal/ece/*
-Disallow: /journal/eco-environsci$
-Disallow: /journal/eco-environsci/*
 Disallow: /journal/acbr$
 Disallow: /journal/acbr/*
 Disallow: /journal/sjroh$

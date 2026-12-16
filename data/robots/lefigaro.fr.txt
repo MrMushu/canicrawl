@@ -153,6 +153,9 @@ Disallow: /
 User-agent: asterias
 Disallow: /
 
+User-agent: AzureAI-SearchBot
+Disallow: /
+
 User-agent: BlowFish/1.0
 Disallow: /
 
