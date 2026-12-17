@@ -253,7 +253,6 @@ Disallow: /games/*?*deviceid=
 Disallow: /games/*?*flags=
 Disallow: /games/*?*inapp_id=
 Disallow: /games/*?*k50id=
-Disallow: /games/*?*lang=
 Disallow: /games/*?*payload=
 Disallow: /games/*?*pfid=
 Disallow: /games/*?*promo_id=

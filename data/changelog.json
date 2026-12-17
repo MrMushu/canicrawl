@@ -6679,6 +6679,62 @@
    "bot": "Gemini-Deep-Research",
    "from": "restricted",
    "to": "blocked"
+  },
+  {
+   "date": "2026-12-17",
+   "domain": "techcrunch.com",
+   "kind": "bot-flip",
+   "bot": "meta-externalagent",
+   "from": "restricted",
+   "to": "blocked"
+  },
+  {
+   "date": "2026-12-17",
+   "domain": "techcrunch.com",
+   "kind": "bot-flip",
+   "bot": "cohere-training-data-crawler",
+   "from": "restricted",
+   "to": "blocked"
+  },
+  {
+   "date": "2026-12-17",
+   "domain": "techcrunch.com",
+   "kind": "bot-flip",
+   "bot": "omgili",
+   "from": "blocked",
+   "to": "restricted"
+  },
+  {
+   "date": "2026-12-17",
+   "domain": "techcrunch.com",
+   "kind": "bot-flip",
+   "bot": "ImagesiftBot",
+   "from": "restricted",
+   "to": "blocked"
+  },
+  {
+   "date": "2026-12-17",
+   "domain": "techcrunch.com",
+   "kind": "bot-flip",
+   "bot": "Timpibot",
+   "from": "restricted",
+   "to": "blocked"
+  },
+  {
+   "date": "2026-12-17",
+   "domain": "techcrunch.com",
+   "kind": "bot-flip",
+   "bot": "AI2Bot",
+   "from": "restricted",
+   "to": "blocked"
+  },
+  {
+   "date": "2026-12-17",
+   "domain": "techcrunch.com",
+   "kind": "bot-flip",
+   "bot": "PanguBot",
+   "from": "restricted",
+   "to": "blocked"
   }
  ]
 }

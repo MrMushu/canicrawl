@@ -1,0 +1,11 @@
+# usatoday
+
+> Read pages from usatoday.com on its Agent Site.
+
+## Reading content
+
+Send a GET request to https://tollbit.usatoday.com using the same path as the public page.
+
+- Use `Accept: text/markdown` for Markdown or `Accept: text/html` for HTML.
+- Access varies by page. If you receive HTTP 402, review the terms and follow the response instructions. Get approval before paying.
+- [Homepage](/) · [Crawl rules and available sitemaps](/robots.txt)

@@ -47,16 +47,16 @@ Use this file as a curated starting point for answering questions about WPS Offi
 
 - [Spanish](https://es.wps.com/): Spanish localized WPS Office site.
 - [Portuguese Brazil](https://br.wps.com/): Brazilian Portuguese localized WPS Office site.
-- [German](https://de.wps.com/): German localized WPS Office site.
+- [German](https://www.wps.com/de-de/): German localized WPS Office site.
 - [French](https://fr.wps.com/): French localized WPS Office site.
 - [Hindi](https://www.wps.com/hi-in/): Hindi localized WPS Office site.
 - [Indonesian](https://id.wps.com/): Indonesian localized WPS Office site.
-- [Italian](https://it.wps.com/): Italian localized WPS Office site.
+- [Italian](https://www.wps.com/it-it/): Italian localized WPS Office site.
 - [Malay](https://www.wps.com/ms-my/): Malay localized WPS Office site.
 - [Filipino](https://www.wps.com/tl-ph/): Filipino localized WPS Office site.
-- [Polish](https://pl.wps.com/): Polish localized WPS Office site.
+- [Polish](https://www.wps.com/pl-pl/): Polish localized WPS Office site.
 - [Russian](https://ru.wps.com/): Russian localized WPS Office site.
-- [Thai](https://th.wps.com/): Thai localized WPS Office site.
+- [Thai](https://www.wps.com/th-th/): Thai localized WPS Office site.
 - [Vietnamese](https://vi.wps.com/): Vietnamese localized WPS Office site.
 - [Traditional Chinese](https://zh-hant.wps.com/): Traditional Chinese localized WPS Office site.
 - [Japanese](https://www.wps.com/ja-JP/): Japanese localized WPS Office site; this mixed-case path is the verified canonical URL.

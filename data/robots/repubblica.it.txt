@@ -53,6 +53,7 @@ Disallow: 		/mobile-rep/
 Disallow: 		/tv/ 
 Disallow: 		/static/__sdemo__/ 
 Disallow: 		/quotidiano 
+Disallow: 		/pubblicita_pagine/ 
 # 
 Sitemap: 		https://www.repubblica.it/sitemap-n.xml 
 # 

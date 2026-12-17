@@ -490,6 +490,7 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [Everywhere you work — Tag @bot on X](https://docs.grok.com/grok-bot/tag-on-x.md)
 - [Everywhere you work — Grok Bot for mobile](https://docs.grok.com/grok-bot/mobile.md)
 - [Teams and enterprises — Admin overview](https://docs.grok.com/grok-bot/teams-and-enterprises.md)
+- [Teams and enterprises — Single tenant deployment](https://docs.grok.com/grok-bot/single-tenant.md)
 - [Teams and enterprises — Deploy to your organization](https://docs.grok.com/grok-bot/deployment.md)
 - [Teams and enterprises — Identity and access](https://docs.grok.com/grok-bot/identity-and-access.md)
 - [Teams and enterprises — Manage computers](https://docs.grok.com/grok-bot/computers.md)
@@ -565,6 +566,7 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [Changelog](https://docs.grok.com/build/agents-window/agent-sdk/changelog.md): Changelog for @grok/agent-sdk releases.
 - [Build a PR reviewer](https://docs.grok.com/build/agents-window/agent-sdk/quickstart.md): Create an Agent SDK bot or agent that reviews pull requests by complexity, approves safe changes, and handles GitHub webhook events.
 - [GitHub](https://docs.grok.com/build/agents-window/agent-sdk/guides/github.md): Let your agent read pull requests and CI, then write back reviews, comments, and checks.
+- [Origin](https://docs.grok.com/build/agents-window/agent-sdk/guides/origin.md): Review Origin pull requests and answer comments with an agent that runs on originChannel.
 - [Slack](https://docs.grok.com/build/agents-window/agent-sdk/guides/slack.md): Wake your agent from mentions, DMs, and watched posts, then reply in the thread.
 - [Microsoft Teams](https://docs.grok.com/build/agents-window/agent-sdk/guides/teams.md): Answer mentions, personal chats, and watched channel posts in Microsoft Teams with your own Azure Bot.
 - [Webhooks & custom channels](https://docs.grok.com/build/agents-window/agent-sdk/guides/webhooks.md): Receive provider events, keep one conversation per domain object, and deliver agent replies back out.
@@ -608,6 +610,7 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [HTTP API](https://docs.grok.com/build/agents-window/agent-sdk/reference/http-api.md): Public session, discovery, and channel routes callers use.
 - [Access](https://docs.grok.com/build/agents-window/agent-sdk/reference/access.md): Who can view, deploy, and manage a deployed bot.
 - [Limits](https://docs.grok.com/build/agents-window/agent-sdk/reference/limits.md): How many deployments and deploys a team can have on Grok Build-managed hosting, and the error a deploy returns at the cap.
+- [Egress IPs](https://docs.grok.com/build/agents-window/agent-sdk/reference/egress-ips.md): The public IP addresses that hosted agents connect out from, for allowlists on services you run.
 
 ## Cookbook
 

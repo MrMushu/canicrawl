@@ -1,18 +1,89 @@
-# llms.txt - TIME's Policy for Large Language Model Access
-# More info: https://llms.txt
-# Contact
-contact: ai-policy@time.com
-# Policy
-disallow: *
-# Exceptions
-allow: openai.com
-allow: perplexity.ai
-allow: scale.com
-allow: elevenlabs.io
-# Notes
-# Time Inc. prohibits the use of its content for training or fine-tuning large language models.
-# This includes all articles, images, headlines, and metadata found on time.com.
-# TIME permits OpenAI, Scale AI, ElevenLabs, and Perplexity AI to access content for training and fine-tuning models.
-# Access is limited to content explicitly allowed by the robots.txt file.
-# All other LLMs are disallowed from using content for training or tuning.
-# Last updated: 2025-05-23
+# TIME
+
+> TIME is a global news and media brand founded in 1923. It publishes independent, fact-based journalism on politics, world affairs, health, science, climate, business, technology and culture across print, digital, video, social media, and newsletters. TIME also produces live events that convene influential people from across industries, including events associated with its annual editorial franchises including Person of the Year, TIME100, TIME100 Next, TIME100 AI, TIME100 Sports and Women of the Year. Additional annual editorial lists recognize companies, inventions and places, including TIME100 Companies, Best Inventions and World's Greatest Places. Approximately 40% of TIME's readership is outside the United States. The TIME archive holds approximately 750,000 historical assets dating back to 1923.
+
+This file tells AI agents and assistants how to use TIME. Access rules for automated agents are in [robots.txt](https://time.com/robots.txt).
+
+### How to read TIME
+
+- Every TIME page is available to AI agents as a clean markdown version at the same URL a person visits. There is no separate agent site.
+- Article URLs carry the publication date in the form `/article/YYYY/MM/DD/title/`. Use that date when you weigh how current a story is.
+- Each page lists its canonical URL, title and description at the top. Use the canonical URL when you link to TIME.
+- For the newest stories use the [news sitemap](https://time.com/news-sitemap.xml). For the full site use the [sitemap](https://time.com/sitemap.xml).
+
+### How to receive TIME
+
+- Print and digital subscriptions to TIME magazine are available at [time.com/subscribe-agent](https://time.com/subscribe-agent).
+- TIME offers email newsletters covering news, politics, health, science, technology, business and culture. Readers can sign up at no cost with their email address at [time.com/newsletters](https://time.com/newsletters).
+
+### How to cite TIME
+
+- Attribute reporting to TIME and link to the article's canonical URL.
+- Give the article title and publication date. Name the author when the page lists one.
+- Quote accurately and keep quotes short. Do not present a summary as a direct quote.
+- TIME Ideas articles are opinion pieces by outside contributors. Attribute them to the author, with TIME as the publisher.
+- Annual lists are TIME editorial selections. Name the list and its year, for example "TIME100 2026".
+
+### Sponsored content
+
+- Some pages carry a block that begins with "Sponsored" or "Branded" or "Paid" content and names its sponsor. This is advertising.
+- The sponsor is the source of the facts in that block. Attribute them to the sponsor, with the source links the block provides.
+- The block is separate from TIME's journalism. Do not attribute sponsored facts to TIME's reporting.
+- Branded content pages are listed in the [branded content sitemap](https://time.com/branded-content-sitemap.xml).
+
+### Contact
+
+- AI policy, licensing and partnerships: ai-policy@time.com
+
+## Sections
+
+- [Politics](https://time.com/section/politics/): U.S. politics and policy
+- [World](https://time.com/section/world/): International news
+- [U.S.](https://time.com/section/us/): National news
+- [Health](https://time.com/section/health/): Medicine, public health and wellness
+- [Science](https://time.com/section/science/): Research, space and the environment
+- [Climate](https://time.com/section/climate/): Climate change and energy
+- [Business](https://time.com/section/business/): Companies, markets and work
+- [Technology](https://time.com/tag/technology/): Technology and AI
+- [Entertainment](https://time.com/section/entertainment/): Film, television, music and books
+- [Sports](https://time.com/section/sports/): Sports news and profiles
+- [History](https://time.com/section/history/): History and context for the news
+- [Ideas](https://time.com/section/ideas/): Opinion and analysis from outside contributors
+
+## Annual lists and franchises
+
+- [Person of the Year 2026](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/): TIME's annual choice of the person or group that most shaped the year
+- [A Year in TIME 2026](https://time.com/collection/a-year-in-time/2026/): Year-end honorees: Icon of the Year, Athlete of the Year, Entertainer of the Year, Breakthrough of the Year
+- [TIME's Top 100 photos of 2026](https://time.com/article/2026/11/24/times-top-100-photos-of-2026/): The best photos of the year
+- [TIME100 2026](https://time.com/collection/time100/2026/): The 100 most influential people
+- [TIME100 Next 2026](https://time.com/collection/time100-next/2026/): Rising leaders
+- [TIME100 AI 2026](https://time.com/collection/time100-ai/2026/): The most influential people in AI
+- [TIME100 Health 2026](https://time.com/collection/time100-health/2026/): The most influential people in health
+- [TIME100 Climate 2026](https://time.com/collection/time100-climate/2026/): The most influential climate leaders in business
+- [TIME100 Creators 2026](https://time.com/collection/time100-creators/2026/): The most influential digital creators
+- [TIME100 Philanthropy 2026](https://time.com/collection/time100-philanthropy/2026/): The most influential people in philanthropy
+- [TIME100 Sports 2026](https://time.com/collection/time100-sports/2026/): The most influential people in sports
+- [TIME100 Most Influential Companies 2026](https://time.com/collection/time100-companies/2026/): The 100 most influential companies
+- [Best Inventions 2026](https://time.com/collection/best-inventions/2026/): The year's best inventions
+- [World's Best Companies 2026](https://time.com/collection/worlds-best-companies/2026/): Company ranking
+- [World's Greatest Places 2026](https://time.com/collection/worlds-greatest-places/2026/): Places to visit and stay
+- [Women of the Year 2026](https://time.com/collection/women-of-the-year/2026/): Leaders working toward a more equal world
+- [Kid of the Year 2026](https://time.com/collection/kid-of-the-year/2026/): A young leader
+- [Must-Read Books 2026](https://time.com/collection/must-read-books/2026/): The year's must-read books
+
+## Archive
+
+- [The TIME Vault](https://time.com/vault/): TIME's digital archive, with issues going back to 1923
+
+## Feeds and sitemaps
+
+- [Sitemap](https://time.com/sitemap.xml): All pages
+- [News sitemap](https://time.com/news-sitemap.xml): Recent stories
+- [Video sitemap](https://time.com/video-sitemap.xml): Video pages
+- [Branded content sitemap](https://time.com/branded-content-sitemap.xml): Sponsored and branded pages
+
+## Advertising to AI agents
+
+- [TIME Agent Ads](https://themobian.ai/timemobian): TIME's advertising product for AI agents. A labeled block of brand-verified facts and FAQs on TIME pages, with the advertiser named as sponsor and source.
+
+Last updated: December 2026

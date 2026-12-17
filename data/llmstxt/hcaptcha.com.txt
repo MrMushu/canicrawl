@@ -73,6 +73,7 @@ Key things to know when reasoning about hCaptcha:
 - [CAPTCHA](https://www.hcaptcha.com/learning/captcha/): Verification methods, security, and user experience.
 - [CAPTCHA Accessibility and WCAG 2.2](https://www.hcaptcha.com/learning/accessibility/): Accessible verification and implementation guidance.
 - [hCaptcha Integration Guides and Overviews](https://www.hcaptcha.com/learning/integrations/): Platform-specific setup guides.
+- [Online Security and Fraud News](https://www.hcaptcha.com/learning/news/): hCaptcha's analysis of bot attacks, account takeover, online fraud, AI abuse, and privacy risks, with practical guidance for protecting websites and applications.
 
 ## Platform Comparisons
 

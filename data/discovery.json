@@ -1,11 +1,11 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "filesScanned": 625,
  "distinctTokens": 2805,
  "aiCandidates": [
   {
    "token": "Ai2Bot-Dolma",
-   "sites": 49,
+   "sites": 50,
    "sample": [
     "amazon.ca",
     "amazon.co.jp",
@@ -15,7 +15,7 @@
   },
   {
    "token": "img2dataset",
-   "sites": 49,
+   "sites": 50,
    "sample": [
     "amazon.ca",
     "amazon.co.jp",
@@ -25,7 +25,7 @@
   },
   {
    "token": "Kangaroo Bot",
-   "sites": 37,
+   "sites": 38,
    "sample": [
     "amazon.ca",
     "amazon.co.jp",
@@ -94,22 +94,22 @@
    "aiHint": true
   },
   {
+   "token": "meta-externalads",
+   "sites": 16,
+   "sample": [
+    "businessinsider.com",
+    "capcut.com",
+    "disneyplus.com"
+   ],
+   "aiHint": true
+  },
+  {
    "token": "Diffbot-User",
    "sites": 15,
    "sample": [
     "allrecipes.com",
     "bbc.co.uk",
     "bbc.com"
-   ],
-   "aiHint": true
-  },
-  {
-   "token": "meta-externalads",
-   "sites": 15,
-   "sample": [
-    "businessinsider.com",
-    "capcut.com",
-    "disneyplus.com"
    ],
    "aiHint": true
   },
@@ -347,7 +347,7 @@
   },
   {
    "token": "Scrapy",
-   "sites": 66,
+   "sites": 67,
    "sample": [
     "amazon.ca",
     "amazon.co.jp",
@@ -357,7 +357,7 @@
   },
   {
    "token": "Webzio-Extended",
-   "sites": 64,
+   "sites": 65,
    "sample": [
     "airbnb.com",
     "allrecipes.com",
@@ -367,7 +367,7 @@
   },
   {
    "token": "Google-CloudVertexBot",
-   "sites": 62,
+   "sites": 63,
    "sample": [
     "allrecipes.com",
     "amazon.ca",
@@ -377,7 +377,7 @@
   },
   {
    "token": "FriendlyCrawler",
-   "sites": 56,
+   "sites": 57,
    "sample": [
     "allrecipes.com",
     "amazon.ca",
@@ -397,7 +397,7 @@
   },
   {
    "token": "meta-webindexer",
-   "sites": 49,
+   "sites": 50,
    "sample": [
     "allrecipes.com",
     "amazon.ca",
@@ -407,7 +407,7 @@
   },
   {
    "token": "Ai2Bot-Dolma",
-   "sites": 49,
+   "sites": 50,
    "sample": [
     "amazon.ca",
     "amazon.co.jp",
@@ -417,7 +417,7 @@
   },
   {
    "token": "img2dataset",
-   "sites": 49,
+   "sites": 50,
    "sample": [
     "amazon.ca",
     "amazon.co.jp",
@@ -427,7 +427,7 @@
   },
   {
    "token": "ICC-Crawler",
-   "sites": 48,
+   "sites": 49,
    "sample": [
     "amazon.ca",
     "amazon.co.jp",
@@ -447,7 +447,7 @@
   },
   {
    "token": "VelenPublicWebCrawler",
-   "sites": 45,
+   "sites": 46,
    "sample": [
     "allrecipes.com",
     "amazon.ca",
@@ -457,7 +457,7 @@
   },
   {
    "token": "ShapBot",
-   "sites": 42,
+   "sites": 43,
    "sample": [
     "allrecipes.com",
     "amazon.ca",
@@ -497,13 +497,23 @@
   },
   {
    "token": "Kangaroo Bot",
-   "sites": 37,
+   "sites": 38,
    "sample": [
     "amazon.ca",
     "amazon.co.jp",
     "amazon.co.uk"
    ],
    "aiHint": true
+  },
+  {
+   "token": "AwarioSmartBot",
+   "sites": 37,
+   "sample": [
+    "allrecipes.com",
+    "aol.com",
+    "businessinsider.com"
+   ],
+   "aiHint": false
   },
   {
    "token": "TurnitinBot",
@@ -516,12 +526,12 @@
    "aiHint": false
   },
   {
-   "token": "AwarioSmartBot",
+   "token": "AwarioRssBot",
    "sites": 36,
    "sample": [
     "allrecipes.com",
     "aol.com",
-    "businessinsider.com"
+    "cnbc.com"
    ],
    "aiHint": false
   },
@@ -532,16 +542,6 @@
     "amazon.ca",
     "amazon.co.jp",
     "amazon.co.uk"
-   ],
-   "aiHint": false
-  },
-  {
-   "token": "AwarioRssBot",
-   "sites": 35,
-   "sample": [
-    "allrecipes.com",
-    "aol.com",
-    "cnbc.com"
    ],
    "aiHint": false
   },
@@ -576,6 +576,16 @@
    "aiHint": false
   },
   {
+   "token": "ISSCyberRiskCrawler",
+   "sites": 30,
+   "sample": [
+    "allrecipes.com",
+    "amazon.ca",
+    "amazon.co.jp"
+   ],
+   "aiHint": false
+  },
+  {
    "token": "LinkUpBot",
    "sites": 30,
    "sample": [
@@ -587,16 +597,6 @@
   },
   {
    "token": "iaskspider",
-   "sites": 29,
-   "sample": [
-    "allrecipes.com",
-    "amazon.ca",
-    "amazon.co.jp"
-   ],
-   "aiHint": false
-  },
-  {
-   "token": "ISSCyberRiskCrawler",
    "sites": 29,
    "sample": [
     "allrecipes.com",
