@@ -568,6 +568,7 @@ Sitemap: https://www.agora.io/sitemap.xml
 - [Get Started with Agora RESTful APIs](https://www.agora.io/en/blog/get-started-with-agora-restful-apis.md)
 - [Getting Started with Agora Engine and Magic Leap 2](https://www.agora.io/en/blog/getting-started-with-agora-engine-and-magic-leap-2.md)
 - [GPT Realtime 2 Is Here — And Preambles Change How Voice Agents Feel](https://www.agora.io/en/blog/gpt-realtime-2-is-here-and-preambles-change-how-voice-agents-feel.md)
+- [Gradium Full-Duplex TTS comes to Agora in preview](https://www.agora.io/en/blog/gradium-full-duplex-tts-comes-to-agora.md)
 - [Group Video Calling Using the Agora Flutter SDK](https://www.agora.io/en/blog/group-video-calling-using-the-agora-flutter-sdk.md)
 - [Highlighting the Active Speaker using the Agora Flutter SDK](https://www.agora.io/en/blog/highlighting-the-active-speaker-using-the-agora-flutter-sdk.md)
 - [Highlighting The Active Speakers During A Group Video Call](https://www.agora.io/en/blog/highlighting-the-active-speakers-during-a-group-video-call.md)

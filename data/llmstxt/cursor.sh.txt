@@ -1,6 +1,6 @@
 # SpaceXSI Docs
 
-> Official SpaceXSI (xAI) developer documentation at https://docs.grok.com — Grok models, REST API reference, SDKs, guides, pricing, and app docs. The API is served at https://api.x.ai.
+> Official SpaceXSI (xAI) developer documentation at https://docs.grok.com — Grok models, REST API reference, SDKs, guides, pricing, and app docs. The API is served at https://api.grok.com.
 
 Every documentation page is available as markdown: append `.md` to its URL, or request the page URL with an `Accept: text/markdown` header.
 
@@ -294,6 +294,7 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [Cloud Agents — Settings](https://docs.grok.com/build/agents-window/cloud-agent/settings.md)
 - [Cloud Agents — Mobile](https://docs.grok.com/build/agents-window/cloud-agent/mobile.md)
 - [Cloud Agents — Mobile — Grok Build for iOS](https://docs.grok.com/build/agents-window/help/ai-features/mobile-app.md)
+- [Cloud Agents — Mobile — Grok Build for Android](https://docs.grok.com/build/agents-window/help/ai-features/android-app.md)
 - [Cloud Agents — Capabilities](https://docs.grok.com/build/agents-window/cloud-agent/capabilities.md)
 - [Cloud Agents — Capabilities — Agent metadata](https://docs.grok.com/build/agents-window/cloud-agent/metadata.md)
 - [Cloud Agents — Capabilities — Access other repositories](https://docs.grok.com/build/agents-window/cloud-agent/repo-access.md)
@@ -485,6 +486,7 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [Work with your Bot — Vault and secure sign-in](https://docs.grok.com/grok-bot/vault.md)
 - [Everywhere you work — Team Bots](https://docs.grok.com/grok-bot/team-bots.md)
 - [Everywhere you work — Team Bots — Create and share a Team Bot](https://docs.grok.com/grok-bot/create-a-team-bot.md)
+- [Everywhere you work — Slack](https://docs.grok.com/grok-bot/slack.md)
 - [Everywhere you work — Microsoft Teams](https://docs.grok.com/grok-bot/microsoft-teams.md)
 - [Everywhere you work — Meetings](https://docs.grok.com/grok-bot/meetings.md)
 - [Everywhere you work — Tag @bot on X](https://docs.grok.com/grok-bot/tag-on-x.md)
@@ -645,7 +647,7 @@ Add the programming language you want code examples in to the `Accept-Language` 
 
 ## Machine-readable resources
 
-- [OpenAPI specification](https://docs.grok.com/openapi.json): OpenAPI schema for the Grok API (https://api.x.ai)
+- [OpenAPI specification](https://docs.grok.com/openapi.json): OpenAPI schema for the Grok API (https://api.grok.com)
 - [API catalog](https://docs.grok.com/.well-known/api-catalog): RFC 9727 linkset for the Grok API
 - [MCP server](https://docs.grok.com/api/mcp): Model Context Protocol server with docs search and retrieval tools
 - [MCP server card](https://docs.grok.com/.well-known/mcp/server-card.json): connection metadata for the MCP server

@@ -77,6 +77,7 @@ This file indexes vercel.com for AI agents. Most vercel.com pages are available 
 ## Deploy and operate
 
 - [Deployments](https://vercel.com/docs/deployments.md): Deploy on every Git push. Each deployment gets a unique URL.
+- [Vercel CI](https://vercel.com/docs/ci.md) (beta): Run continuous integration checks (lint, typecheck, tests, and builds) on every GitHub push with Turborepo task graphs and zero-config Remote Cache.
 - [Environments](https://vercel.com/docs/deployments/environments.md): Manage local, preview, and production environments and their variables.
 - [Rolling Releases](https://vercel.com/docs/rolling-releases.md) (Pro and Enterprise): Release a new deployment to some users before everyone.
 - [Instant Rollback](https://vercel.com/docs/instant-rollback.md): Revert production to a previous deployment after a bad release.

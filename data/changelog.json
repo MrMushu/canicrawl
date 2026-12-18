@@ -6735,6 +6735,38 @@
    "bot": "PanguBot",
    "from": "restricted",
    "to": "blocked"
+  },
+  {
+   "date": "2026-12-18",
+   "domain": "amazonvideo.com",
+   "kind": "bot-flip",
+   "bot": "ChatGPT-User",
+   "from": "blocked",
+   "to": "restricted"
+  },
+  {
+   "date": "2026-12-18",
+   "domain": "amazonvideo.com",
+   "kind": "bot-flip",
+   "bot": "Claude-User",
+   "from": "blocked",
+   "to": "restricted"
+  },
+  {
+   "date": "2026-12-18",
+   "domain": "primevideo.com",
+   "kind": "bot-flip",
+   "bot": "ChatGPT-User",
+   "from": "blocked",
+   "to": "restricted"
+  },
+  {
+   "date": "2026-12-18",
+   "domain": "primevideo.com",
+   "kind": "bot-flip",
+   "bot": "Claude-User",
+   "from": "blocked",
+   "to": "restricted"
   }
  ]
 }

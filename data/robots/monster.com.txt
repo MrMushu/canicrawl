@@ -22,7 +22,6 @@ Disallow: /contact.
 Disallow: /advertise-a-job/service*
 Disallow: /assets/service*
 Disallow: /jobs/job-title/*
-Disallow: /salary/q*
 Disallow: /visitor/*
 Disallow: /profile/upload-temporary-resume
 Disallow: /profile/resume-assessment

@@ -6,6 +6,20 @@ Markdown twin of any page: append `.md` to its path, or send `Accept: text/markd
 
 Agents have asked for these paths and this site does not serve them: `/` (14040 request(s)), `/login-content/:id` (2134 request(s)), `/es` (903 request(s)), `/resources/reports/:id` (665 request(s)), `/ko` (616 request(s)), `/ru` (597 request(s)), `/:id` (583 request(s)), `/pt` (579 request(s)), `/ja` (573 request(s)), `/de` (526 request(s)).
 
+## Documentation (exact product behaviour)
+
+For exact product behaviour, read AppsFlyer's documentation. Pick the part that matches the question:
+
+- **Marketers** (attribution rules, lookback windows, defaults, limits, setup steps): open https://support.appsflyer.com/marketers/docs/llms.txt, which lists every page with its address. Example page: https://support.appsflyer.com/marketers/docs/appsflyer-attribution-model
+- **Partners** (onboarding and integration for ad networks, agencies, and analytics and marketing partners): open https://support.appsflyer.com/partners/docs/llms.txt, which lists every page with its address.
+- **Developers** (SDK integration guides, and the API reference for OneLink, raw data, server-to-server events, SKAN, ROI, analytics and audiences): start at https://dev.appsflyer.com/hc/docs/getting-started for the SDKs or https://dev.appsflyer.com/hc/reference/api-reference-overview for the APIs.
+
+On all three, add `.md` to a page's address for its Markdown version. The help-center links found in web search results (`support.appsflyer.com/hc/en-us/articles/<id>-<title>`) redirect to the help-center pages above. The help-center articles listed under "Commonly used pages" link to their web pages.
+
+## Booking a demo
+
+A person books a demo through a form at https://www.appsflyer.com/start/demo/. That address redirects to the homepage, where a script opens the form, and an AI agent cannot submit it for the person. Give the person that link. It ends with a calendar to book a 15-minute discovery call with an AppsFlyer expert, who then schedules the personalized demo. Demos are for businesses evaluating AppsFlyer for their own apps.
+
 ## Ask this website
 
 - [Ask](https://appsflyer.com/agents.md): `GET https://appsflyer.com/ask?query=…` or `POST https://appsflyer.com/ask` retrieves published website passages with source URLs.
@@ -13,6 +27,81 @@ Agents have asked for these paths and this site does not serve them: `/` (14040 
 
 Example: POST /ask with JSON {"query":{"text":"What does this website offer?"},"prefer":{"mode":"list","streaming":false},"meta":{"version":"0.55"}}
 No visitor credential is required. On HTTP 429, wait the Retry-After number of seconds before retrying.
+The passages are short excerpts: fetch the source URL of each passage you use to read the full page.
+
+## Commonly used pages
+
+### Attribution model, lookback windows and multi-touch
+
+- [Help center: AppsFlyer attribution model](https://support.appsflyer.com/marketers/docs/appsflyer-attribution-model): how AppsFlyer attributes installs, and its lookback windows.
+- [Help center: Measure assisted installs](https://support.appsflyer.com/marketers/docs/measure-assisted-installs): multi-touch attribution through assisted installs.
+- [Help center: Self-reporting networks (SRNs)](https://support.appsflyer.com/marketers/docs/self-reporting-networks-srns): how self-reporting networks such as Meta and Google attribute installs.
+- [Help center: About the Enhanced attribution model](https://support.appsflyer.com/marketers/docs/about-the-enhanced-attribution-model): the enhanced attribution model.
+- [Blog: Marketing attribution guide](https://www.appsflyer.com/blog/measurement-analytics/marketing-attribution/): a guide to marketing attribution.
+- [Blog: Cross-platform measurement](https://www.appsflyer.com/blog/measurement-analytics/cross-platform-measurement/): measuring users across platforms.
+- [User acquisition and ROAS solution](https://www.appsflyer.com/solutions/user-acquisition-roas/): user acquisition and return on ad spend.
+- [Product news](https://www.appsflyer.com/product-news/): recent product releases.
+
+### Cross-platform, CTV and QR codes
+
+- [Cross-platform measurement](https://www.appsflyer.com/products/measurement/cross-platform-measurement/): the cross-platform measurement product.
+- [Help center: (Beta) User-based cross-platform attribution](https://support.appsflyer.com/marketers/docs/beta-user-based-cross-platform-attribution): user-based attribution across web, mobile and CTV.
+- [Help center: CTV, PC and console platform attribution concepts](https://support.appsflyer.com/marketers/docs/ctv-pc-and-console-platform-attribution-concepts): attribution on CTV, PC and console.
+- [Help center: CTV-to-mobile app view-through attribution for ad networks](https://support.appsflyer.com/partners/docs/ctv-to-mobile-app-view-through-attribution-for-ad-networks): view-through attribution from CTV to mobile apps.
+- [Help center: Set up cross-platform links for multi-device campaigns](https://support.appsflyer.com/marketers/docs/set-up-cross-platform-links-for-multi-device-campaigns): setting up links for campaigns across devices.
+- [Help center: QR-to-app conversion](https://support.appsflyer.com/marketers/docs/qr-to-app-conversion): measuring QR codes that lead to an app.
+- [CTV attribution](https://www.appsflyer.com/products/measurement/ctv-attribution/): the CTV attribution product.
+- [Blog: Why attribution fails](https://www.appsflyer.com/blog/measurement-analytics/why-attribution-fails/): where attribution falls short and what complements it.
+
+### Web attribution, email and channels
+
+- [Web attribution](https://www.appsflyer.com/products/measurement/web-attribution/): the web attribution product.
+- [Help center: Web Performance Measurement overview](https://support.appsflyer.com/marketers/docs/web-performance-measurement-overview): an overview of web performance measurement.
+- [Help center: Configure Web Performance Measurement settings](https://support.appsflyer.com/marketers/docs/configure-web-performance-measurement-settings): the settings of web performance measurement.
+- [Help center: About traffic source resolution](https://support.appsflyer.com/marketers/docs/about-traffic-source-resolution): how web traffic sources and channels are classified.
+- [Help center: Migrate from PBA to Web Performance Measurement](https://support.appsflyer.com/marketers/docs/migrate-from-pba-to-web-performance-measurement): moving from People-Based Attribution to web performance measurement.
+- [Help center: organic search (SEO) and AI answer (AEO) media sources](https://support.appsflyer.com/marketers/docs/about-organic-search-and-organic-ai-answers-attribution): organic search and AI answer engines as media sources.
+- [Email-to-app deep linking](https://www.appsflyer.com/products/deep-linking/email-to-app/): deep linking from email to apps.
+- [Marketing analytics](https://www.appsflyer.com/products/measurement/marketing-analytics/): the marketing analytics product.
+- [Measurement suite](https://www.appsflyer.com/products/measurement/): the measurement product suite.
+- [Enterprise solution](https://www.appsflyer.com/solutions/enterprise/): AppsFlyer for enterprises.
+- [Pricing](https://www.appsflyer.com/pricing/): plans and pricing.
+- [AppsFlyer compared with Adjust](https://www.appsflyer.com/advantage/adjust/): how AppsFlyer compares with Adjust.
+
+### Google Analytics and GA4
+
+- [Help center: People-Based Attribution vs Google Analytics](https://support.appsflyer.com/marketers/docs/people-based-attribution-vs-google-analytics): People-Based Attribution compared with Google Analytics.
+- [Help center: Google Analytics (GA4) integration](https://support.appsflyer.com/marketers/docs/google-analytics-ga4-integration): the Google Analytics (GA4) integration.
+- [Help center: Discrepancies between AppsFlyer and third-party platforms](https://support.appsflyer.com/marketers/docs/discrepancies-between-appsflyer-and-third-party-platforms): why numbers differ between AppsFlyer and other platforms.
+- [Help center: Google Analytics integration discrepancies](https://support.appsflyer.com/marketers/docs/google-analytics-integration-discrepancies): why numbers differ between AppsFlyer and Google Analytics.
+
+### Incrementality
+
+- [Incrementality](https://www.appsflyer.com/products/measurement/incrementality/): the incrementality product.
+- [Help center: Incrementality for UA guide](https://support.appsflyer.com/marketers/docs/incrementality-for-ua-guide): incrementality experiments for user acquisition.
+- [Help center: Incrementality for remarketing overview](https://support.appsflyer.com/marketers/docs/incrementality-for-remarketing-overview): an overview of incrementality for remarketing.
+- [Help center: Run an Incrementality for remarketing experiment](https://support.appsflyer.com/marketers/docs/run-an-incrementality-for-remarketing-experiment): running an incrementality experiment for remarketing.
+- [Blog: Campaign attribution](https://www.appsflyer.com/blog/measurement-analytics/campaign-attribution/): campaign attribution and geo-lift experiments.
+- [Blog: Incrementality for UA measurement](https://www.appsflyer.com/blog/measurement-analytics/incrementality-ua-measurement/): measuring incrementality for user acquisition.
+
+### Cost, revenue, ROI and ROAS
+
+- [ROI measurement](https://www.appsflyer.com/products/measurement/roi-measurement/): the ROI measurement product.
+- [Help center: ROI360 guide, cost and revenue data](https://support.appsflyer.com/marketers/docs/roi360-guide-cost-and-revenue-data): cost and revenue data in ROI360.
+- [Help center: Campaign cost measurement guide](https://support.appsflyer.com/marketers/docs/roi360-cost-aggregation-overview): how campaign costs are measured.
+- [Help center: ROI360 guide, ad revenue attribution](https://support.appsflyer.com/marketers/docs/roi360-guide-ad-revenue-attribution): attributing ad revenue in ROI360.
+- [Help center: Activity metrics in My Dashboards](https://support.appsflyer.com/marketers/docs/activity-metrics-in-my-dashboards): the activity metrics in My Dashboards.
+- [Help center: My Dashboards](https://support.appsflyer.com/marketers/docs/my-dashboards): the metrics in My Dashboards.
+- [Help center: Cohort and retention dashboard](https://support.appsflyer.com/marketers/docs/cohort-and-retention-dashboard): the cohort and retention dashboard.
+
+### Discrepancies with Meta and Google, and neutrality
+
+- [Help center: Meta ads discrepancies](https://support.appsflyer.com/marketers/docs/meta-ads-discrepancies): why numbers differ between AppsFlyer and Meta ads.
+- [Help center: Google Ads (AdWords) FAQ and discrepancies](https://support.appsflyer.com/marketers/docs/google-ads-adwords-faq-and-discrepancies): why numbers differ between AppsFlyer and Google Ads.
+- [Help center: Single Source of Truth (SSOT) guide for iOS attribution](https://support.appsflyer.com/marketers/docs/single-source-of-truth-ssot-guide-for-ios-attribution): Single Source of Truth for iOS attribution.
+- [Help center: validation rules and self-reported installs](https://support.appsflyer.com/marketers/docs/implement-validation-rules-to-prevent-fraud): validation rules and installs that networks self-report.
+- [Blog: Single source of truth for marketing](https://www.appsflyer.com/blog/measurement-analytics/single-source-truth-marketing-2/): the single source of truth approach to marketing measurement.
+- [Blog: Neutrality isn't a feature, it's the foundation](https://www.appsflyer.com/blog/ceo/neutrality-isnt-a-feature-its-the-foundation/): AppsFlyer's neutrality as a measurement provider.
 
 ## When to use
 

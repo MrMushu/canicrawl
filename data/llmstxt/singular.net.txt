@@ -9,6 +9,9 @@ Used by leading mobile-first and enterprise brands, Singular provides actionable
 
 ## Pages
 
+- [Singular vs Adjust](https://www.singular.net/singular-vs-adjust/): Singular vs Adjust Why teams choose Singular over Adjust Cost data from 1,200+ sources, joined to attribution down to the...
+- [Singular vs Branch](https://www.singular.net/singular-vs-branch/): Singular vs Branch Why teams choose Singular over Branch Deep linking, attribution, cost aggregation and omnichannel measurement across mobile, web,...
+- [Singular vs AppsFlyer](https://www.singular.net/singular-vs-appsflyer/): Singular vs AppsFlyer Why teams choose Singular over AppsFlyer Attribution, cost aggregation, fraud prevention and omnichannel measurement across mobile, web,...
 - [Glossary Resource](https://www.singular.net/glossary/): Glossary Mobile Marketing Terminology
 - [Book a Demo](https://www.singular.net/demo/): Your call with Singular Experience a live walkthrough with customized views I know that Singular is the best-in-class MMP. We’re...
 - [Growth Masterminds Podcast](https://www.singular.net/podcast/): Growth Masterminds Podcast Growth experts sharing insights on strategy, tactics, and trends Product questions Check out our help center for...
@@ -978,6 +981,9 @@ Used by leading mobile-first and enterprise brands, Singular provides actionable
 
 
 ### Pages
+
+
+
 
 
 

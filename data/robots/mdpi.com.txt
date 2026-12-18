@@ -95,12 +95,8 @@ Disallow: /journal/afsd$
 Disallow: /journal/afsd/*
 Disallow: /journal/xscience$
 Disallow: /journal/xscience/*
-Disallow: /journal/epilepsy$
-Disallow: /journal/epilepsy/*
 Disallow: /journal/chemeco$
 Disallow: /journal/chemeco/*
-Disallow: /journal/aiagents$
-Disallow: /journal/aiagents/*
 Disallow: /journal/sustainagric$
 Disallow: /journal/sustainagric/*
 Disallow: /journal/metamaterialsadv$
@@ -215,6 +211,10 @@ Disallow: /journal/potatoes$
 Disallow: /journal/potatoes/*
 Disallow: /journal/aimath$
 Disallow: /journal/aimath/*
+Disallow: /journal/cardiothoracsurg$
+Disallow: /journal/cardiothoracsurg/*
+Disallow: /journal/decisions$
+Disallow: /journal/decisions/*
 Sitemap: https://www.mdpi.com/sitemap.xml
 Sitemap: https://www.mdpi.com/sitemap-static.xml
 Sitemap: https://www.mdpi.com/sitemap/sitemap.books.xml

@@ -163,6 +163,8 @@ New Relic provides comprehensive observability solutions for modern software tea
 
 ## Blog
 
+- [Inside the session: AMC Theatres and Alight on the Journey to AI-Ready Operations](https://newrelic.com/blog/observability/amc-theatres-alight-ai-ready-operations): AMC Theatres and Alight joined New Relic CTO Michael Frendo at Gartner IOCS 2026 to share their path from dashboards to agents and AI-Ready Operations
+- [Trusted autonomy starts with observability: Impressions from Gartner IOCS 2026](https://newrelic.com/blog/observability/trusted-autonomy-observability-gartner-iocs-2026): What I heard at Gartner IOCS 2026 about governing AI agents, AI SRE, AI cost and open telemetry, plus five questions to ask before agents act.
 - [Set Up Governance Before You Spend](https://newrelic.com/blog/observability/govern-observability-spend-set-up): Know which team drives your Compute spend. Set Up maps accounts, owners, and access so cost traces back to the team behind it.
 - [Federated Logs helps you meet data residency requirements without running a second logging stack](https://newrelic.com/blog/news/federated-logs-data-residency): New Relic Federated Logs is now GA. Keep log data in your region to meet data residency requirements without running a second logging stack.
 - [Why engineering fundamentals matter more than ever](https://newrelic.com/blog/ai/why-engineering-fundamentals-matter-more-than-ever): Why Engineering Fundamentals Matter More Than Ever:Our Principles for Software Engineering in the AI Era
@@ -181,8 +183,6 @@ New Relic provides comprehensive observability solutions for modern software tea
 - [Introducing New Relic AI playground and datasets](https://newrelic.com/blog/news/introducing-new-relic-ai-playground-and-datasets): Turn live traces into test suites and A/B test prompts across LLMs with New Relic AI Playground and AI Datasets.
 - [Kubernetes Cost Optimization: Strategies and Tools to Cut Cloud Spend](https://newrelic.com/blog/infrastructure-monitoring/kubernetes-cost-optimization): Practical Kubernetes cost optimization strategies, including rightsizing and autoscaling, plus how to connect spend to the workloads actually driving it.
 - [What Is Cloud Cost Optimization? Strategies, Best Practices & Tools](https://newrelic.com/blog/infrastructure-monitoring/what-is-cloud-cost-optimization): Cloud cost optimization is the practice of reducing cloud spend without sacrificing performance. Learn the key strategies, common pitfalls, and how observability makes optimization continuous — not a one-time fix.
-- [Generative AI Monitoring: What to Track Once LLMs Are in Production](https://newrelic.com/blog/observability/generative-ai-monitoring): Learn what generative AI monitoring covers — hallucination detection, token cost, latency, and model comparison — and how to add it to your existing APM.
-- [Alert Fatigue: Why It Happens and How AIOps Fixes It](https://newrelic.com/blog/observability/alert-fatigue): Alert fatigue quietly erodes on-call trust and MTTR. See what causes it and how AI-powered, intelligent alerting cuts noise without hiding real incidents.
 ## Events
 
 - [Events](https://newrelic.com/events): The global virtual event for engineers making the next generation of modern software. Master Observability & level up your game.

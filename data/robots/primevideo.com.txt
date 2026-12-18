@@ -75,12 +75,6 @@ Disallow: /
 User-agent: ChatGLM-Spider
 Disallow: /
 
-User-agent: ChatGPT-User
-Disallow: /
-
-User-agent: Claude-User
-Disallow: /
-
 User-agent: Cloudflare-AutoRAG
 Disallow: /
 
@@ -139,6 +133,9 @@ User-agent: FriendlyCrawler
 Disallow: /
 
 User-agent: Gemini-Deep-Research
+Disallow: /
+
+User-agent: Google-Agent
 Disallow: /
 
 User-agent: Google-CloudVertexBot

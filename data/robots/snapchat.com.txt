@@ -127,6 +127,11 @@ Disallow: /
 User-agent: Googlebot
 Disallow: /getreplies
 Disallow: /explore/
+Disallow: /*?*web_client_id=
+Disallow: /scan$
+Disallow: /scan?
+Disallow: /share$
+Disallow: /share?
 
 # Google-Extended
 User-agent: Google-Extended

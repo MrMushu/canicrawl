@@ -44,6 +44,7 @@ Allow: /ko/backgrounds
 Allow: /pt-br/backgrounds
 Disallow: /photos/*/download
 Disallow: /illustrations/*/download
+Disallow: /ndownload
 Disallow: /ngetty
 Disallow: /nautocomplete
 Disallow: /nabc

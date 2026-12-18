@@ -31,8 +31,6 @@ Disallow: /computer/thanks-partner
 Disallow: /*/computer/thanks-partner
 Disallow: /ofa/
 Disallow: /*/ofa/
-Disallow: /oma/
-Disallow: /*/oma/
 Disallow: */tlp/*
 Disallow: */lp/*
 Disallow: /tutorials
