@@ -6767,6 +6767,14 @@
    "bot": "Claude-User",
    "from": "blocked",
    "to": "restricted"
+  },
+  {
+   "date": "2026-12-19",
+   "domain": "realtor.com",
+   "kind": "bot-flip",
+   "bot": "GPTBot",
+   "from": "restricted",
+   "to": "blocked"
   }
  ]
 }

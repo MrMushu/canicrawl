@@ -283,11 +283,13 @@ Add the programming language you want code examples in to the `Accept-Language` 
 
 - [Cloud Agents — Overview](https://docs.grok.com/build/agents-window/cloud-agent.md)
 - [Cloud Agents — Overview — Quick guide](https://docs.grok.com/build/agents-window/help/ai-features/cloud-agents.md)
+- [Cloud Agents — Overview — Mobile development guide](https://docs.grok.com/build/agents-window/cloud-agent/mobile-development.md)
 - [Cloud Agents — Environment setup](https://docs.grok.com/build/agents-window/cloud-agent/setup.md)
 - [Cloud Agents — Environment setup — Configuration in code](https://docs.grok.com/build/agents-window/cloud-agent/configuration-in-code.md)
 - [Cloud Agents — Environment setup — Base configuration](https://docs.grok.com/build/agents-window/cloud-agent/base-configuration.md)
 - [Cloud Agents — Environment setup — Docker image](https://docs.grok.com/build/agents-window/cloud-agent/docker-image.md)
 - [Cloud Agents — Environment setup — Windows Cloud Agents](https://docs.grok.com/build/agents-window/cloud-agent/windows.md)
+- [Cloud Agents — Environment setup — macOS Cloud Agents](https://docs.grok.com/build/agents-window/cloud-agent/macos.md)
 - [Cloud Agents — Environment setup — Nested virtualization](https://docs.grok.com/build/agents-window/cloud-agent/nested-virtualization.md)
 - [Cloud Agents — Best practices](https://docs.grok.com/build/agents-window/cloud-agent/best-practices.md)
 - [Cloud Agents — Choose where agents run](https://docs.grok.com/build/agents-window/cloud-agent/self-hosted/choose-runtime.md)
@@ -347,6 +349,16 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [Origin — Code tours](https://docs.grok.com/build/agents-window/origin/code-tours.md)
 - [Origin — Browse](https://docs.grok.com/build/agents-window/origin/browse.md)
 - [Origin — Agents](https://docs.grok.com/build/agents-window/origin/agents.md)
+- [Origin — CI](https://docs.grok.com/build/agents-window/origin/ci.md)
+- [Origin — CI — Get started](https://docs.grok.com/build/agents-window/origin/ci/getting-started.md)
+- [Origin — CI — Choosing jobs](https://docs.grok.com/build/agents-window/origin/ci/choosing-jobs.md)
+- [Origin — CI — Inside a job](https://docs.grok.com/build/agents-window/origin/ci/job-environment.md)
+- [Origin — CI — Network access](https://docs.grok.com/build/agents-window/origin/ci/network-access.md)
+- [Origin — CI — Cloud credentials (OIDC)](https://docs.grok.com/build/agents-window/origin/ci/oidc.md)
+- [Origin — CI — Results and reruns](https://docs.grok.com/build/agents-window/origin/ci/results-and-reruns.md)
+- [Origin — CI — Caching and outputs](https://docs.grok.com/build/agents-window/origin/ci/caching-and-outputs.md)
+- [Origin — CI — Limits](https://docs.grok.com/build/agents-window/origin/ci/limits.md)
+- [Origin — CI — Config reference](https://docs.grok.com/build/agents-window/origin/ci/config-reference.md)
 - [Origin — CloneKit CI](https://docs.grok.com/build/agents-window/origin/clonekit-ci.md)
 - [Origin — Apps](https://docs.grok.com/build/agents-window/origin/apps.md)
 - [Origin — Apps — Build an app](https://docs.grok.com/build/agents-window/origin/apps/build-app.md)
@@ -577,6 +589,7 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [GitLab](https://docs.grok.com/build/agents-window/agent-sdk/guides/gitlab.md): Review merge requests, answer notes, and triage failed pipelines on GitLab.com or self-managed GitLab.
 - [Bitbucket](https://docs.grok.com/build/agents-window/agent-sdk/guides/bitbucket.md): Review pull requests, answer comments, and triage pushes on Bitbucket Cloud or Data Center.
 - [PagerDuty](https://docs.grok.com/build/agents-window/agent-sdk/guides/pagerduty.md): Respond to PagerDuty incidents by investigating a page, following it through acknowledgement and resolution, and ignoring your own actions.
+- [Linear](https://docs.grok.com/build/agents-window/agent-sdk/guides/linear.md): Start a turn for each new Linear issue, so your agent can triage a ticket as soon as someone files it.
 - [Extensions](https://docs.grok.com/build/agents-window/agent-sdk/reference/extensions.md): Mount a namespaced package of tools, skills, connections, and other agent capabilities, then inspect or override what it adds.
 - [Grok Build cloud agents](https://docs.grok.com/build/agents-window/agent-sdk/guides/cloud-agents.md): Let an Agent SDK agent hand coding work to Grok Build cloud agents and steer them: mount the extension and pick the repositories it may touch.
 - [Self-improvement](https://docs.grok.com/build/agents-window/agent-sdk/guides/improve.md): Let an agent propose a change to its own source through a branch and pull request, with review and deployment kept separate.

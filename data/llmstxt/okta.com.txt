@@ -1366,6 +1366,7 @@
 - [State-aligned ARTEX operator targets chipmakers and newsmakers](https://www.okta.com/blog/threat-intelligence/state-aligned-artex-operator-targets-chipmakers-and-newsmakers)
 - [Configuration Designer: Govern AI agent connections in one view](https://www.okta.com/blog/ai/configuration-designer-govern-ai-agent-connections)
 - [What is single sign-on (SSO)?](https://www.okta.com/blog/identity-security/single-sign-on-sso)
+- [Perspectives on 2027 from Okta Ventures portfolio leaders](https://www.okta.com/blog/industry-insights/okta-ventures-predictions-2027)
 
 ## Newsroom
 
@@ -1631,4 +1632,5 @@
 - [Phishing resistance in the AI era with Okta Deputy CSO Charlotte Wylie](https://www.okta.com/newsroom/articles/phishing-resistance-in-the-ai-era-with-okta-deputy-cso-charlotte-wylie)
 - [Okta for AI Agents now works out-of-the-box with multiple third-party identity providers](https://www.okta.com/newsroom/press-releases/okta-for-ai-agents-now-works-out-of-the-box-with-multiple-third-party-identity-providers)
 - [OpenAI adopting Cross App Access is a milestone moment for secure AI agent connections](https://www.okta.com/newsroom/articles/openai-adopts-cross-app-access)
+- [Okta names Paddy Srinivasan to board of directors](https://www.okta.com/newsroom/press-releases/okta-names-paddy-srinivasan-to-board-of-directors)
 

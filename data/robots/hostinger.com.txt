@@ -58,7 +58,6 @@ Disallow: /*/cart$
 Disallow: /api-proxy/
 Allow: /cdn-cgi/imagedelivery/
 Disallow: /cdn-cgi/
-Disallow: /cake/
 Disallow: /domain-name-results
 Disallow: /transfer-domain-results
 Disallow: /special/000webhost
@@ -444,7 +443,6 @@ Disallow: /*/cart$
 Disallow: /api-proxy/
 Allow: /cdn-cgi/imagedelivery/
 Disallow: /cdn-cgi/
-Disallow: /cake/
 Disallow: /domain-name-results
 Disallow: /transfer-domain-results
 Disallow: /special/000webhost

@@ -9,5 +9,6 @@ Disallow: /404.html
 Disallow: /template/*
 Disallow: /pa/
 Disallow: /hp-abc-test/
+Disallow: /agent-control-ab-test/
 
 Sitemap: https://launchdarkly.com/sitemap.xml

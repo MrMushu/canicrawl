@@ -15,6 +15,7 @@ This file indexes vercel.com for AI agents. Most vercel.com pages are available 
 
 **How agents can use this index:**
 
+- To find a product, check the [product taxonomy](https://vercel.com/docs/taxonomy.json) first. It lists names, aliases, and deprecations, with docs links, summaries, and release stages when available. Use the [docs sitemap](https://vercel.com/docs/sitemap.md) for pages the taxonomy doesn't cover.
 - For REST API calls, read the OpenAPI description and authentication guide first. Ask for approval before changing account resources.
 - For Vercel MCP, use an OAuth-capable MCP client and let the user authorize access to their Vercel account.
 - To search from a terminal without logging in, run `npx vercel@latest docs search "<query>"` for the docs and `npx vercel@latest kb search "<query>"` for Knowledge Base guides.
@@ -66,7 +67,8 @@ This file indexes vercel.com for AI agents. Most vercel.com pages are available 
 - [Services](https://vercel.com/docs/services.md) (beta) and [Daemons](https://vercel.com/docs/daemons.md) (public beta): Deploy APIs and always-on background workers in Node.js, Python, or Go with the frontend, including [Express](https://vercel.com/docs/frameworks/backend/express.md) and [FastAPI](https://vercel.com/docs/frameworks/backend/fastapi.md).
 - [WebSockets](https://vercel.com/docs/functions/websockets.md): Keep a two-way connection open for realtime features such as chat and collaboration.
 - [Queues](https://vercel.com/docs/queues.md) (beta): Process agent events and background work reliably.
-- [Cron Jobs](https://vercel.com/docs/cron-jobs.md): Run scheduled jobs to automate recurring tasks.
+- [Vercel Schedules](https://vercel.com/docs/schedules.md) (beta): Run recurring jobs or create one-time schedules at runtime with a queue target.
+- [Cron Jobs](https://vercel.com/docs/schedules/cron-jobs.md) (legacy): Call a production route on a recurring UTC schedule.
 - [Storage](https://vercel.com/docs/storage.md): Store files in Vercel Blob, runtime configuration in Global Config, and third-party databases from the Vercel Marketplace.
 - [Integrations](https://vercel.com/docs/integrations.md): Connect databases, AI providers, CMSs, and logging tools from the Vercel Marketplace.
 - [Routing Middleware](https://vercel.com/docs/routing-middleware.md): Run code before a request reaches your app, for example to check a session or assign an A/B test.
@@ -148,6 +150,5 @@ This file indexes vercel.com for AI agents. Most vercel.com pages are available 
 - [Changelog sitemap](https://vercel.com/changelog/sitemap.md): Every changelog entry, by year.
 - [Blog sitemap](https://vercel.com/blog/sitemap.md): Every blog post, by category.
 - [Agent resource catalog](https://vercel.com/.well-known/ai-catalog.json): Experimental list of agent resources.
-- [Product taxonomy](https://vercel.com/docs/taxonomy.json): Product names, aliases, and deprecations.
 - [Documentation graph](https://vercel.com/docs/graph.json): Links, prerequisites, and related docs.
 - [Brand assets](https://vercel.com/geist/brands.md): Logos and usage guidelines.

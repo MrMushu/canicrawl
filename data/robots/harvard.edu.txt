@@ -13,5 +13,6 @@ Sitemap: https://www.harvard.edu/ai/sitemap_index.xml
 Sitemap: https://www.harvard.edu/community/sitemap_index.xml
 Sitemap: https://legacyofslavery.harvard.edu/sitemap_index.xml
 Sitemap: https://www.harvard.edu/federal-lawsuits/sitemap_index.xml
+Sitemap: https://www.harvard.edu/huwg/sitemap_index.xml
 # ---------------------------
 # END YOAST BLOCK

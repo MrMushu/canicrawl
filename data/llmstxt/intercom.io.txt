@@ -303,6 +303,7 @@ Translated versions of the pages below. Prefer the one matching the user's langu
 
 ### Français (fr) — /fr-fr/
 - https://www.intercom.com/fr-fr
+- https://www.intercom.com/fr-fr/ai-chatbot
 - https://www.intercom.com/fr-fr/contact-sales
 - https://www.intercom.com/fr-fr/early-stage
 - https://www.intercom.com/fr-fr/helpdesk
@@ -318,6 +319,7 @@ Translated versions of the pages below. Prefer the one matching the user's langu
 - https://www.intercom.com/fr-fr/live-chat
 - https://www.intercom.com/fr-fr/pricing
 - https://www.intercom.com/fr-fr/pricing/calculator
+- https://www.intercom.com/fr-fr/security
 - https://www.intercom.com/fr-fr/solution-partner-program
 - https://www.intercom.com/fr-fr/startups-program
 - https://www.intercom.com/fr-fr/view-demos
@@ -325,6 +327,7 @@ Translated versions of the pages below. Prefer the one matching the user's langu
 
 ### Español (Latinoamérica) (es) — /es-la/
 - https://www.intercom.com/es-la
+- https://www.intercom.com/es-la/ai-chatbot
 - https://www.intercom.com/es-la/contact-sales
 - https://www.intercom.com/es-la/early-stage
 - https://www.intercom.com/es-la/helpdesk
@@ -340,6 +343,7 @@ Translated versions of the pages below. Prefer the one matching the user's langu
 - https://www.intercom.com/es-la/live-chat
 - https://www.intercom.com/es-la/pricing
 - https://www.intercom.com/es-la/pricing/calculator
+- https://www.intercom.com/es-la/security
 - https://www.intercom.com/es-la/solution-partner-program
 - https://www.intercom.com/es-la/startups-program
 - https://www.intercom.com/es-la/view-demos
@@ -347,6 +351,7 @@ Translated versions of the pages below. Prefer the one matching the user's langu
 
 ### Deutsch (de) — /de-de/
 - https://www.intercom.com/de-de
+- https://www.intercom.com/de-de/ai-chatbot
 - https://www.intercom.com/de-de/contact-sales
 - https://www.intercom.com/de-de/early-stage
 - https://www.intercom.com/de-de/helpdesk
@@ -362,6 +367,7 @@ Translated versions of the pages below. Prefer the one matching the user's langu
 - https://www.intercom.com/de-de/live-chat
 - https://www.intercom.com/de-de/pricing
 - https://www.intercom.com/de-de/pricing/calculator
+- https://www.intercom.com/de-de/security
 - https://www.intercom.com/de-de/solution-partner-program
 - https://www.intercom.com/de-de/startups-program
 - https://www.intercom.com/de-de/view-demos
@@ -369,6 +375,7 @@ Translated versions of the pages below. Prefer the one matching the user's langu
 
 ### Português (Brasil) (pt-BR) — /pt-br/
 - https://www.intercom.com/pt-br
+- https://www.intercom.com/pt-br/ai-chatbot
 - https://www.intercom.com/pt-br/contact-sales
 - https://www.intercom.com/pt-br/early-stage
 - https://www.intercom.com/pt-br/helpdesk
@@ -384,6 +391,7 @@ Translated versions of the pages below. Prefer the one matching the user's langu
 - https://www.intercom.com/pt-br/live-chat
 - https://www.intercom.com/pt-br/pricing
 - https://www.intercom.com/pt-br/pricing/calculator
+- https://www.intercom.com/pt-br/security
 - https://www.intercom.com/pt-br/solution-partner-program
 - https://www.intercom.com/pt-br/startups-program
 - https://www.intercom.com/pt-br/view-demos

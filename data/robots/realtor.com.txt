@@ -73,7 +73,6 @@ User-agent: DuckDuckBot
 User-agent: Applebot
 User-agent: ChatGPT-User
 User-agent: OAI-SearchBot
-User-agent: GPTBot
 User-agent: Google-Ads-Creatives-Assistant
 User-agent: adidxbot
 User-agent: ias_crawler
