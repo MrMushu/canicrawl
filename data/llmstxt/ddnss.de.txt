@@ -6,10 +6,12 @@
 
 - Free: up to 5 hostnames per account, IPv4 (A) and IPv6 (AAAA), wildcard subdomains, 1 MX entry and up to 3 TXT entries per hostname (e.g. for Let's Encrypt DNS-01).
 - No periodic confirmation: hostnames do not have to be confirmed or renewed by e-mail or login to stay active.
+- Paid plans (optional, yearly, gross prices incl. 19 % German VAT where due; card or SEPA Direct Debit via Stripe): Plus EUR 19.90 per year (25 hostnames included, up to 50 at EUR 1.00 per extra hostname and year, 10 TXT and 5 MX entries per hostname, team of up to 5 people, 1 own domain included), Pro EUR 49.90 per year (100 hostnames included, up to 500, 25 TXT and 10 MX entries, team of up to 10, 5 own domains included, 1,440 changing updates per hostname and day). The free plan stays free. Beyond Pro: individual terms on request (tier "Individuell", sales form on the pricing page). Pricing: https://ddnss.de/preise
+- Own domains (Plus and Pro): delegate a domain registered elsewhere to the ddnss.de nameservers and manage dynamic hosts in it, including the domain itself (apex) and Let's Encrypt DNS-01. Guide: https://ddnss.de/docs/eigene-domain
 - Domains to choose from: ddnss.de, ddnss.eu, ddnss.org, ddnss.at, ddnss.nl, ddnss.be, ddnss.fr, ddnss.pl, ddnss.dk, ddnss.lu, ddnss.li, myddnss.de, ddnss24.de, dyndns1.de, home-webserver.de, myhome-server.de, dyn-ip24.de, dynip24.eu, dyn-ip24.eu, dyn.ddnss.de, dyndns.ddnss.de, dyn.home-webserver.de.
 - Update protocols: update URL https://ddnss.de/upd.php (update key, or update username and password) and dyndns2 at https://ddnss.de/nic/update, which ddclient, inadyn, OpenWrt, OPNsense, pfSense and many routers support. Works with the FRITZ!Box as a custom ("Benutzerdefiniert") provider.
 - Records are published with a TTL of 15 seconds.
-- Servers in Germany and the Netherlands; no advertising, no tracking cookies; privacy policy under the GDPR.
+- Servers in Germany and the Netherlands, hosting and DNS in the EU (payments are processed by Stripe); no advertising, no tracking cookies; privacy policy under the GDPR.
 - The website is available in German, English, French, Dutch and Polish; the Control Center (account management) is in German.
 - Current IP address: https://ddnss.de/meineip.php (HTML) and https://ddnss.de/jsonip.php (JSON).
 - Home Assistant: ddnss.de has its own free open-source (MIT) custom integration "ddnss" (https://github.com/tiny-tools/ddnss-home-assistant-integration), for Home Assistant 2026.9 or newer, installed as a custom repository through the Home Assistant Marketplace (from 2026.11; formerly HACS). It updates IPv4 and IPv6, shows the update status as entities and offers the actions ddnss.update, ddnss.set_txt, ddnss.clear_txt (TXT records, e.g. for Let's Encrypt DNS-01). Guide: https://ddnss.de/en/docs/home-assistant-integration
@@ -35,6 +37,15 @@
 - [Home Assistant](https://ddnss.de/docs/home-assistant): Home Assistant von unterwegs erreichen, ohne Abo: Hostname bei ddnss.de, Update per Integration, App oder Router, Portfreigabe, HTTPS und DS-Lite.
 - [Home Assistant: Integration](https://ddnss.de/docs/home-assistant-integration): Die kostenlose Integration ddnss.de für Home Assistant: Installation über den Marketplace oder HACS, IPv4 und IPv6, Status-Entitäten und TXT-Aktionen.
 - [Home Assistant: App](https://ddnss.de/docs/home-assistant-app): Die App ddnss.de für Home Assistant OS hält den Hostnamen aktuell und holt Let's-Encrypt-Zertifikate per DNS-01, ohne Port 80. Installation und HTTPS.
+- [Eigene Domain](https://ddnss.de/docs/eigene-domain): Eigene Domain mit ddnss.de: Domain bestätigen, Nameserver umstellen, Hosts und weitere DNS-Einträge anlegen, SPF, DMARC und DKIM einrichten.
+- [DynDNS mit eigener Domain](https://ddnss.de/dyndns-eigene-domain): DynDNS mit eigener Domain: eine vorhandene Domain kostenlos per CNAME nutzen oder ganz per Nameserver bei ddnss.de verwalten, für FRITZ!Box und NAS.
+- [Domain bei Strato](https://ddnss.de/dyndns-eigene-domain/strato): DynDNS für Ihre Domain bei Strato: was Strato selbst bietet, kostenlos per CNAME auf ddnss.de oder Nameserver auf ddnss.de umstellen.
+- [Domain bei IONOS](https://ddnss.de/dyndns-eigene-domain/ionos): DynDNS für Ihre Domain bei IONOS: was IONOS selbst bietet, kostenlos per CNAME auf ddnss.de oder Nameserver auf ddnss.de umstellen.
+- [Domain bei Cloudflare](https://ddnss.de/dyndns-eigene-domain/cloudflare): DynDNS für Ihre Domain bei Cloudflare: was Cloudflare selbst bietet, kostenlos per CNAME auf ddnss.de oder Nameserver auf ddnss.de umstellen.
+- [Domain bei netcup](https://ddnss.de/dyndns-eigene-domain/netcup): DynDNS für Ihre Domain bei netcup: was netcup selbst bietet, kostenlos per CNAME auf ddnss.de oder Nameserver auf ddnss.de umstellen.
+- [Domain bei Hetzner](https://ddnss.de/dyndns-eigene-domain/hetzner): DynDNS für Ihre Domain bei Hetzner: was Hetzner selbst bietet, kostenlos per CNAME auf ddnss.de oder Nameserver auf ddnss.de umstellen.
+- [Team und Rollen](https://ddnss.de/docs/team): Weitere Personen in Ihr Konto bei ddnss.de einladen: Rollen Inhaber, Administrator, Mitglied und Lesezugriff, Einladungen, Grenzen je Tarif und weitere Konten.
+- [Preise](https://ddnss.de/preise): Was ddnss.de kostet: Der kostenlose Umfang bleibt kostenlos. Plus und Pro bringen mehr Hosts und ein Team, darüber hinaus individuelle Konditionen.
 - [FAQ](https://ddnss.de/faq): Antworten auf häufige Fragen: Ist DynDNS kostenlos? Ist DDNS sicher? Wie prüfe ich, ob DynDNS funktioniert? Was tun, wenn das Update scheitert?
 - [Meine IP](https://ddnss.de/meine-ip): Zeigt Ihre öffentliche IP-Adresse und prüft, ob Ihr DynDNS-Hostname auf die aktuelle Adresse zeigt. Kostenlos, ohne Anmeldung, IPv4 und IPv6.
 - [Integrationen](https://ddnss.de/integrationen): ddnss.de in Home Assistant (eigene Integration und App), ddclient, inadyn, ddns-updater, acme.sh, lego, Certbot, Nginx Proxy Manager, FRITZ!Box und OpenWrt.
@@ -64,6 +75,11 @@
 - [My IP](https://ddnss.de/en/my-ip): Shows your public IP address and checks whether your dynamic DNS hostname points to it. Free, no sign-up, works with IPv4 and IPv6.
 - [Compare](https://ddnss.de/en/compare): Free dynamic DNS compared: hostnames, confirmation, IPv6, TXT records for Let's Encrypt, operator and hosting of ddnss.de, No-IP, DuckDNS and Dynu.
 - [Integrations](https://ddnss.de/en/integrations): ddnss.de in Home Assistant (our own integration and app), ddclient, inadyn, ddns-updater, acme.sh, lego, Certbot, Nginx Proxy Manager, FRITZ!Box and OpenWrt.
+- [Own domain](https://ddnss.de/en/dynamic-dns-own-domain): Dynamic DNS under your own domain: a free CNAME from your registrar or the ddnss.de nameservers. Guides for Cloudflare, Namecheap and more.
+- [Domain at Cloudflare](https://ddnss.de/en/dynamic-dns-own-domain/cloudflare): Dynamic DNS for your domain at Cloudflare: what Cloudflare offers itself, a free CNAME to ddnss.de or switching the nameservers to ddnss.de.
+- [Domain at Namecheap](https://ddnss.de/en/dynamic-dns-own-domain/namecheap): Dynamic DNS for your domain at Namecheap: what Namecheap offers itself, a free CNAME to ddnss.de or switching the nameservers to ddnss.de.
+- [Domain at GoDaddy](https://ddnss.de/en/dynamic-dns-own-domain/godaddy): Dynamic DNS for your domain at GoDaddy: what GoDaddy offers itself, a free CNAME to ddnss.de or switching the nameservers to ddnss.de.
+- [Domain at Porkbun](https://ddnss.de/en/dynamic-dns-own-domain/porkbun): Dynamic DNS for your domain at Porkbun: what Porkbun offers itself, a free CNAME to ddnss.de or switching the nameservers to ddnss.de.
 
 ## Français
 
@@ -75,6 +91,11 @@
 - [OpenWrt](https://ddnss.de/fr/guides/openwrt): Configurer ddnss.de sur OpenWrt avec ddns-scripts et LuCI : URL de mise à jour, IPv4 et IPv6, intervalle de vérification et diagnostic dans le journal.
 - [FAQ](https://ddnss.de/fr/faq): Réponses aux questions courantes : ddnss.de est-il gratuit ? Le DNS dynamique est-il sûr ? Comment vérifier mon nom d'hôte ? Et si la mise à jour échoue ?
 - [Mon IP](https://ddnss.de/fr/mon-ip): Affiche votre adresse IP publique et vérifie si votre nom d'hôte DynDNS pointe vers elle. Gratuit, sans inscription, en IPv4 comme en IPv6.
+- [Votre domaine](https://ddnss.de/fr/dns-dynamique-nom-de-domaine): Le DNS dynamique sous votre propre nom de domaine : CNAME gratuit ou serveurs de noms de ddnss.de. Guides pour OVHcloud, Gandi, IONOS, Cloudflare.
+- [Domaine chez OVHcloud](https://ddnss.de/fr/dns-dynamique-nom-de-domaine/ovhcloud): DNS dynamique pour votre domaine chez OVHcloud : ce que propose OVHcloud, un CNAME gratuit vers ddnss.de ou les serveurs de noms de ddnss.de.
+- [Domaine chez Gandi](https://ddnss.de/fr/dns-dynamique-nom-de-domaine/gandi): DNS dynamique pour votre domaine chez Gandi : ce que propose Gandi, un CNAME gratuit vers ddnss.de ou les serveurs de noms de ddnss.de.
+- [Domaine chez IONOS](https://ddnss.de/fr/dns-dynamique-nom-de-domaine/ionos): DNS dynamique pour votre domaine chez IONOS : ce que propose IONOS, un CNAME gratuit vers ddnss.de ou les serveurs de noms de ddnss.de.
+- [Domaine chez Cloudflare](https://ddnss.de/fr/dns-dynamique-nom-de-domaine/cloudflare): DNS dynamique pour votre domaine chez Cloudflare : ce que propose Cloudflare, un CNAME gratuit vers ddnss.de ou les serveurs de noms de ddnss.de.
 
 ## Nederlands
 
@@ -87,6 +108,11 @@
 - [DS-Lite en CGNAT](https://ddnss.de/nl/handleidingen/ds-lite-cgnat): Waarom apparaten achter DS-Lite of CGNAT via IPv4 niet bereikbaar zijn en hoe u ze met dynamische DNS via IPv6 toch van onderweg bereikt.
 - [FAQ](https://ddnss.de/nl/faq): Antwoorden op veelgestelde vragen: Is ddnss.de gratis? Is DDNS veilig? Hoe controleer ik of mijn hostnaam actueel is? Wat als de update mislukt?
 - [Mijn IP](https://ddnss.de/nl/mijn-ip): Toont uw publieke IP-adres en controleert of uw DynDNS-hostnaam naar het actuele adres wijst. Gratis, zonder registratie, voor IPv4 en IPv6.
+- [Eigen domein](https://ddnss.de/nl/dyndns-eigen-domein): Dynamische DNS onder uw eigen domein: gratis met een CNAME of met onze nameservers. Handleidingen voor TransIP, Hostnet en meer.
+- [Domein bij TransIP](https://ddnss.de/nl/dyndns-eigen-domein/transip): Dynamische DNS voor uw domein bij TransIP: wat TransIP zelf biedt, gratis met een CNAME naar ddnss.de of de nameservers omzetten naar ddnss.de.
+- [Domein bij Hostnet](https://ddnss.de/nl/dyndns-eigen-domein/hostnet): Dynamische DNS voor uw domein bij Hostnet: wat Hostnet zelf biedt, gratis met een CNAME naar ddnss.de of de nameservers omzetten naar ddnss.de.
+- [Domein bij Mijndomein](https://ddnss.de/nl/dyndns-eigen-domein/mijndomein): Dynamische DNS voor uw domein bij Mijndomein: wat Mijndomein zelf biedt, gratis met een CNAME naar ddnss.de of de nameservers omzetten naar ddnss.de.
+- [Domein bij Cloudflare](https://ddnss.de/nl/dyndns-eigen-domein/cloudflare): Dynamische DNS voor uw domein bij Cloudflare: wat Cloudflare zelf biedt, gratis met een CNAME naar ddnss.de of de nameservers omzetten naar ddnss.de.
 
 ## Polski
 
@@ -98,9 +124,16 @@
 - [OpenWrt](https://ddnss.de/pl/poradniki/openwrt): Konfiguracja ddnss.de w OpenWrt z ddns-scripts i LuCI: URL aktualizacji, IPv4 i IPv6, interwał sprawdzania i szukanie błędów w logu.
 - [FAQ](https://ddnss.de/pl/faq): Czy ddnss.de jest darmowy? Czy DDNS jest bezpieczny? Jak sprawdzić, czy DynDNS działa, i co zrobić, gdy aktualizacja się nie udaje? Odpowiedzi w skrócie.
 - [Moje IP](https://ddnss.de/pl/moje-ip): Pokazuje Państwa publiczny adres IP i sprawdza, czy nazwa hosta DynDNS wskazuje na aktualny adres. Bezpłatnie, bez rejestracji, IPv4 i IPv6.
+- [Własna domena](https://ddnss.de/pl/ddns-wlasna-domena): Dynamiczny DNS we własnej domenie: bezpłatny CNAME lub serwery DNS ddnss.de. Poradniki dla home.pl, nazwa.pl, OVHcloud i Cloudflare.
+- [Domena w home.pl](https://ddnss.de/pl/ddns-wlasna-domena/home-pl): Dynamiczny DNS dla domeny w home.pl: co oferuje sam home.pl, bezpłatny CNAME na ddnss.de lub zmiana serwerów DNS na ddnss.de.
+- [Domena w nazwa.pl](https://ddnss.de/pl/ddns-wlasna-domena/nazwa-pl): Dynamiczny DNS dla domeny w nazwa.pl: co oferuje sam nazwa.pl, bezpłatny CNAME na ddnss.de lub zmiana serwerów DNS na ddnss.de.
+- [Domena w OVHcloud](https://ddnss.de/pl/ddns-wlasna-domena/ovhcloud): Dynamiczny DNS dla domeny w OVHcloud: co oferuje sam OVHcloud, bezpłatny CNAME na ddnss.de lub zmiana serwerów DNS na ddnss.de.
+- [Domena w Cloudflare](https://ddnss.de/pl/ddns-wlasna-domena/cloudflare): Dynamiczny DNS dla domeny w Cloudflare: co oferuje sam Cloudflare, bezpłatny CNAME na ddnss.de lub zmiana serwerów DNS na ddnss.de.
 
 ## Legal
 
 - [Impressum](https://ddnss.de/impressum): Impressum von ddnss.de: Anbieter ist die Tiny Tools Microservices GmbH in Achim, mit Kontakt, Registereintrag und Umsatzsteuer-ID.
-- [Datenschutz](https://ddnss.de/datenschutz): Wie ddnss.de personenbezogene Daten verarbeitet: Konto, Hostnamen, Update-Schnittstelle, Hosting in der EU und Ihre Rechte nach der DSGVO.
+- [Datenschutz](https://ddnss.de/datenschutz): Wie ddnss.de personenbezogene Daten verarbeitet: Konto, Hostnamen, Update-Schnittstelle, Zahlungen, Domains, Hosting in der EU und Ihre Rechte nach der DSGVO.
 - [Nutzungsbedingungen](https://ddnss.de/nutzungsbedingungen): Nutzungsbedingungen von ddnss.de: kostenloser DynDNS-Dienst der Tiny Tools Microservices GmbH, Regeln für Hostnamen und Updates, Sperrung bei Missbrauch.
+- [Tarifbedingungen](https://ddnss.de/tarifbedingungen): Bedingungen für die Bezahltarife Plus und Pro, zusätzliche Hosts, eigene Domains und Domainregistrierung bei ddnss.de, mit Widerrufsbelehrung.
+- [Verträge kündigen](https://ddnss.de/kuendigen): Kündigen Sie hier Ihren Tarif Plus oder Pro oder eine über ddnss.de gekaufte Domain, ohne Anmeldung. Sie erhalten sofort eine Bestätigung per E-Mail.
