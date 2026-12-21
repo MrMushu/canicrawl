@@ -38,7 +38,7 @@ This file indexes the canonical WordPress.com pages for AI systems. The product 
 
 ## AI tools
 
-- [WordPress AI](https://wordpress.com/ai/): Overview of AI on WordPress.com: edit a site from ChatGPT or Claude, use the WordPress Agent in the editor, or build locally with Studio.
+- [WordPress AI](https://wordpress.com/ai/): Overview of AI on WordPress.com: edit a site from ChatGPT or Claude, use the WordPress Agent in the editor, or build locally with WordPress Studio.
 - [AI website builder](https://wordpress.com/ai-website-builder/): Describe a site and get a real WordPress.com site in minutes, then keep refining it with AI or by hand.
 - [WordPress Agent](https://wordpress.com/support/ai/wordpress-agent/): The AI agent built into WordPress.com on paid plans, also called the WordPress AI Assistant. It writes and edits content, designs pages, generates images, manages plugins, and reviews stats, in the editor or by email, Slack, or Telegram.
 - [Edit your site with Claude](https://wordpress.com/support/mcp/connect-claude/): Connect Claude through the official WordPress connector.
@@ -87,7 +87,7 @@ This file indexes the canonical WordPress.com pages for AI systems. The product 
 - [SSH access](https://wordpress.com/support/ssh/): Connect to a site over SSH on paid plans.
 - [GitHub deployments](https://wordpress.com/support/github-deployments/): Deploy themes, plugins, or whole sites from a GitHub repository.
 - [Staging sites](https://wordpress.com/support/how-to-create-a-staging-site/): Clone a production site to test changes (Business and Commerce plans).
-- [WordPress Studio](https://developer.wordpress.com/studio/): Free, open source local development app and CLI for macOS, Windows, and Linux, with a built-in agent and sync to WordPress.com.
+- [WordPress Studio](https://wordpress.studio/): Free, open source local development app and CLI for macOS, Windows, and Linux, with a built-in agent and sync to WordPress.com.
 - [Agent Skills](https://developer.wordpress.com/docs/agent-skills/): Reusable skills that help AI coding agents with WordPress development tasks.
 
 ## Help and support

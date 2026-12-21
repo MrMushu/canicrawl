@@ -431,12 +431,22 @@ Sitemap: https://en.wikipedia.org/w/rest.php/site/v1/sitemap/0
 #
 #
 # Localisable part of robots.txt for en.wikipedia.org
+# 
 #
 # Edit at https://en.wikipedia.org/w/index.php?title=MediaWiki:Robots.txt&action=edit
 # Don't add newlines here. All rules set here are active for every user-agent.
 #
 # Please check any changes using a syntax validator
 # Enter https://en.wikipedia.org/robots.txt as the URL to check.
+#
+#
+# ENGLISH WIKIPEDIA POLICIES FOR AGENTS:
+# User-Agent: *
+# AI-Agent-Policy: https://en.wikipedia.org/wiki/Wikipedia:AI_agent_policy
+# Robot-Policy: https://wikitech.wikimedia.org/wiki/Robot_policy
+#
+#
+#
 #
 # https://phabricator.wikimedia.org/T16075
 Disallow: /wiki/MediaWiki:Spam-blacklist

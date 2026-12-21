@@ -244,6 +244,7 @@ Disallow: /autoteka-report-by-identifier/
 Disallow: /user/review
 Disallow: /order/
 Disallow: /rewards/
+Disallow: /rewards?
 Disallow: /avcalls-window
 Disallow: /booking/
 Disallow: /promotions/
@@ -279,10 +280,15 @@ Disallow: /str/moderation/
 Disallow: /webview/
 Disallow: /hotel/book/
 Disallow: /lf/
+Disallow: /verificationView/
 Disallow: /*?slocation=
 Disallow: /*&slocation=
 Disallow: /*?bs_session=
 Disallow: /*&bs_session=
+Disallow: /*?iid=
+Disallow: /*&iid=
+Disallow: /*?profileSession=
+Disallow: /*&profileSession=
 Disallow: */category*/otzyvy*
 Sitemap: https://www.avito.ru/sitemap/index.xml
 Sitemap: https://www.avito.ru/sitemap/site/canonical_serp_detskaya_odezhda_i_obuv_29_8_0.xml.gz
@@ -432,6 +438,7 @@ Disallow: /autoteka-report-by-identifier/
 Disallow: /user/review
 Disallow: /order/
 Disallow: /rewards/
+Disallow: /rewards?
 Disallow: /avcalls-window
 Disallow: /booking/
 Disallow: /promotions/
@@ -467,6 +474,7 @@ Disallow: /str/moderation/
 Disallow: /webview/
 Disallow: /hotel/book/
 Disallow: /lf/
+Disallow: /verificationView/
 Disallow: */category*/otzyvy*
 Sitemap: https://www.avito.ru/sitemap/index.xml
 
