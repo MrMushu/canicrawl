@@ -403,7 +403,6 @@
 - [Login Security](https://www.okta.com/products/login-security)
 - [User Management](https://www.okta.com/products/user-management)
 - [User Authentication](https://www.okta.com/products/authentication)
-- [Advanced Server Access](https://www.okta.com/products/advanced-server-access)
 - [Universal Login](https://www.okta.com/products/universal-login)
 - [Actions (CIC)](https://www.okta.com/products/actions)
 - [Access Management](https://www.okta.com/products/access-management)
@@ -508,7 +507,6 @@
 - [How Okta is helping society prepare for future cyberthreats](https://www.okta.com/blog/identity-security/how-okta-is-helping-society-prepare-for-future-cyberthreats)
 - [Okta Workflows How-To: Determine User Sign-In Location](https://www.okta.com/blog/identity-security/determine-user-sign-in-location)
 - [Thought leadership series: Exploring CMMC 2.0 identity requirements](https://www.okta.com/blog/identity-security/how-okta-can-help-meet-cmmc-2-0-identity-and-access-management-requirements)
-- [Help reshape Identity security: Join the IPSIE working group ](https://www.okta.com/blog/identity-security/help-reshape-identity-security-join-the-ipsie-working-group)
 - [Passkeys 101: What they are and how they will replace passwords](https://www.okta.com/blog/identity-security/passkeys-101-what-they-are-and-how-they-will-replace-passwords)
 - [Leveraging Identity to discover vulnerabilities and determine proper access](https://www.okta.com/blog/identity-security/leveraging-identity-to-discover-vulnerabilities-and-determine-proper-access)
 - [Highly Regulated Identity: The key to easier, more secure customer interactions](https://www.okta.com/blog/identity-security/highly-regulated-identity-the-key-to-easier-more-secure-customer-interactions)
@@ -1367,6 +1365,9 @@
 - [Configuration Designer: Govern AI agent connections in one view](https://www.okta.com/blog/ai/configuration-designer-govern-ai-agent-connections)
 - [What is single sign-on (SSO)?](https://www.okta.com/blog/identity-security/single-sign-on-sso)
 - [Perspectives on 2027 from Okta Ventures portfolio leaders](https://www.okta.com/blog/industry-insights/okta-ventures-predictions-2027)
+- [Help reshape Identity security: Join the IPSIE working group ](https://www.okta.com/blog/identity-security/help-reshape-identity-security-join-the-ipsie-working-group)
+- [How we use Okta for AI Agents to control AI agent access in Okta One](https://www.okta.com/blog/industry-insights/control-ai-agent-access-delegated-identity)
+- [The state of agentic AI security in federal government: New GovExec survey](https://www.okta.com/blog/industry-insights/disconnected-identity-tools-risk-federal-ai-agents)
 
 ## Newsroom
 

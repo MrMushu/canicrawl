@@ -86,6 +86,7 @@ Disallow: /watch/vsyo-v-tvoih-rukah-rannij-dostup/*
 Disallow: /watch/skoraya-pomosch-2018-rannij-dostup/*
 Disallow: /watch/zheltuga-2026/*
 Disallow: /watch/hozyain-rannij-dostup/*
+Disallow: /watch/akusher-rannij-dostup/*
 
 
 Clean-param: sort
@@ -211,6 +212,7 @@ Disallow: /watch/vsyo-v-tvoih-rukah-rannij-dostup/*
 Disallow: /watch/skoraya-pomosch-2018-rannij-dostup/*
 Disallow: /watch/zheltuga-2026/*
 Disallow: /watch/hozyain-rannij-dostup/*
+Disallow: /watch/akusher-rannij-dostup/*
 
 User-agent: Twitterbot
 Disallow:

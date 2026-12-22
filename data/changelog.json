@@ -6775,6 +6775,14 @@
    "bot": "GPTBot",
    "from": "restricted",
    "to": "blocked"
+  },
+  {
+   "date": "2026-12-22",
+   "domain": "huffpost.com",
+   "kind": "bot-flip",
+   "bot": "Google-Extended",
+   "from": "blocked",
+   "to": "restricted"
   }
  ]
 }

@@ -3,6 +3,7 @@ User-Agent: *
 # Allow robots to be able to crawl the OG Image API route and all the subpaths
 Allow: /api/og/*
 Allow: /api/docs-og*
+Allow: /api/vercel-docs/og/*
 Allow: /api/product-og*
 Allow: /api/dynamic-og*
 Allow: /api/model-og*

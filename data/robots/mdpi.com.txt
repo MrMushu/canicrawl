@@ -101,8 +101,6 @@ Disallow: /journal/sustainagric$
 Disallow: /journal/sustainagric/*
 Disallow: /journal/metamaterialsadv$
 Disallow: /journal/metamaterialsadv/*
-Disallow: /journal/humanoids$
-Disallow: /journal/humanoids/*
 Disallow: /journal/bioactives$
 Disallow: /journal/bioactives/*
 Disallow: /journal/cancersurviv$
@@ -215,6 +213,8 @@ Disallow: /journal/cardiothoracsurg$
 Disallow: /journal/cardiothoracsurg/*
 Disallow: /journal/decisions$
 Disallow: /journal/decisions/*
+Disallow: /journal/vegetables$
+Disallow: /journal/vegetables/*
 Sitemap: https://www.mdpi.com/sitemap.xml
 Sitemap: https://www.mdpi.com/sitemap-static.xml
 Sitemap: https://www.mdpi.com/sitemap/sitemap.books.xml
