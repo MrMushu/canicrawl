@@ -372,6 +372,7 @@ Add the programming language you want code examples in to the `Accept-Language` 
 - [Origin — Access policies](https://docs.grok.com/build/agents-window/origin/access-policies.md)
 - [SDKs — TypeScript](https://docs.grok.com/build/agents-window/sdk/typescript.md)
 - [SDKs — Python](https://docs.grok.com/build/agents-window/sdk/python.md)
+- [SDKs — Background commands](https://docs.grok.com/build/agents-window/sdk/background-commands.md)
 - [SDKs — Bridge](https://docs.grok.com/build/agents-window/sdk/bridge.md)
 - [SDKs — Run Grok Build in your evals](https://docs.grok.com/build/agents-window/evals.md)
 - [SDKs — Changelog](https://docs.grok.com/build/agents-window/sdk/changelog.md)

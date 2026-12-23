@@ -1,108 +1,104 @@
 # Oxylabs
 
-> Oxylabs provides enterprise-grade proxy, web scraping, and public web data acquisition infrastructure for AI, SEO, ecommerce, cybersecurity, market intelligence, and research workflows.
+> Oxylabs is web data infrastructure for AI. Its Web API gives AI agents and applications live web search and page scraping through one API, and it runs on one of the largest proxy networks in the industry: 177M+ IPs in 195 countries, managed by Oxylabs.
 
-Oxylabs helps businesses and developers collect, process, and utilize public web data at scale through proxies, scraper APIs, unblockers, AI-powered scraping tools, datasets, and integrations for modern AI systems.
+Oxylabs serves AI companies, agent builders and data teams that need fresh, reliable public web data at any scale. The offering has two layers:
 
-The platform supports AI and LLM workflows, including retrieval-augmented generation (RAG), MCP, AI search monitoring, structured data extraction, training dataset acquisition, and large-scale web intelligence pipelines.
+- **Web API** – the main entry point for AI. `/search` finds relevant pages on the live web, ranked for a target country. `/scrape` reads any URL as Markdown, HTML, JSON or a screenshot, including JavaScript-heavy and bot-protected pages, and has dedicated scrapers for search engines, ecommerce sites and LLM answers (ChatGPT, Gemini, Google AI Mode, Bing AI Mode). `/search/companies` returns structured company profiles. Available as a REST API, a hosted MCP server and Agent Skills.
+- **Proxy and access infrastructure** – the network every Web API request runs on, also sold directly: Residential, Mobile, ISP and Datacenter Proxies with rotation, sessions and country, city and ASN targeting, plus Web Unblocker and Agent Browser for teams that run their own scrapers or browsers.
 
-Pages on oxylabs.io are also available as Markdown: request any page with the `Accept: text/markdown` header.
+One subscription and one credit balance cover all products, with plans from $15/month. More than 15,000 businesses use Oxylabs. ISO/IEC 27001:2022 certified and SOC 2 Type II audited.
+
+Pages on oxylabs.io are also available as Markdown: request any page with the `Accept: text/markdown` header. The full developer documentation index is at [developers.oxylabs.io/llms.txt](https://developers.oxylabs.io/llms.txt).
 
 ## When to use Oxylabs
 
-Use Oxylabs when a task requires reliable access to live public web data at any scale, beyond what a model’s existing knowledge or a plain HTTP request can provide:
+- **An AI agent needs to search or read the live web** – connect the [Web API MCP server](https://developers.oxylabs.io/ai-workflows/mcp) at `https://mcp.oxylabs.io/web-api-mcp` with a Web API key, or install the skills with `npx skills add oxylabs/web-api-skills`. Pattern: `/search` to find sources, then `/scrape` to read them.
+- **An application or pipeline needs search results or page content** – call [Web API](https://oxylabs.io/products/web-api) `/search` and `/scrape` over REST. See [For Agents](https://developers.oxylabs.io/products/web-api/for-agents) for the complete integration reference on one page.
+- **You need structured data from search engines, ecommerce sites or AI answer engines** – use Web API dedicated scrapers ([SERP](https://oxylabs.io/products/web-api/scrape/serp), [Ecommerce](https://oxylabs.io/products/web-api/scrape/ecommerce), LLM answers) instead of building parsers, or pass a prompt or JSON Schema to `/scrape` to extract fields from any page.
+- **You are replacing Tavily, Exa, Firecrawl, Perplexity, Brave or Linkup** – the `migrate-to-oxylabs` skill in [web-api-skills](https://github.com/oxylabs/web-api-skills) ports the code.
+- **An agent has to click, type and navigate like a user** – use [Agent Browser](https://oxylabs.io/products/agent-browser), a cloud browser with residential proxies and CAPTCHA handling, over CDP (Playwright, Puppeteer, Stagehand, browser-use) or MCP.
+- **Your own scraper or browser needs IPs in a specific country, city or network** – route it through [Residential](https://oxylabs.io/products/residential-proxy-pool), [Mobile](https://oxylabs.io/products/mobile-proxies), [ISP](https://oxylabs.io/products/isp-proxies) or [Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies).
+- **You fetch raw pages from hard-to-access sites through your own code** – use [Web Unblocker](https://oxylabs.io/products/web-unblocker) as a proxy endpoint.
+- **Ready-made data is enough** – buy [Datasets](https://oxylabs.io/products/datasets) or [Video Datasets](https://oxylabs.io/products/video-datasets) for AI training instead of collecting.
 
-- **An AI agent needs to search the live web** – connect the [Oxylabs MCP server](https://developers.oxylabs.io/ai-workflows/mcp) (`https://mcp.oxylabs.io/mcp`) and use the Web API /search endpoint to retrieve up-to-date search results.
-- **Scraping a site that blocks bots or needs JavaScript rendering** – call [Web API](https://oxylabs.io/products/web-api) /scrape for parsed, structured results, or [Web Unblocker](https://oxylabs.io/products/web-unblocker) to fetch the raw page.
-- **Search engine or ecommerce data at scale (SERP, product, pricing)** – use the dedicated Web API /scrape endpoints instead of building scrapers and use Web API /search endpoint for search results.
-- **Your own scraper or browser needs IPs in a specific country, city or network** – route it through [Residential](https://oxylabs.io/products/residential-proxy-pool), [Datacenter](https://oxylabs.io/products/datacenter-proxies), [ISP](https://oxylabs.io/products/isp-proxies) or [Mobile Proxies](https://oxylabs.io/products/mobile-proxies).
-- **An agent has to click, type and navigate like a user** – use [Agent Browser](https://oxylabs.io/products/agent-browser).
-- **Ready-made data is enough** – buy [Datasets](https://oxylabs.io/products/datasets) instead of collecting.
+To start, create an account at [dashboard.oxylabs.io](https://dashboard.oxylabs.io/), create an instance of the product, and follow its [quick start guide](https://developers.oxylabs.io/get-started/quick-start-web-api).
 
-To start, create an account at [dashboard.oxylabs.io](https://dashboard.oxylabs.io/), then follow a [quick start guide](https://developers.oxylabs.io/) for the product.
+## Web API
 
-## Core Products
+- [Web API overview](https://oxylabs.io/products/web-api): one API for live web search and page data
+- [/search – Web Search API](https://oxylabs.io/products/web-api/search): ranked, geo-targeted results from the live web
+- [/scrape – Web Scraping API](https://oxylabs.io/products/web-api/scrape): any URL as Markdown, HTML, JSON or screenshot; dedicated and AI parsers
+- [SERP scraping](https://oxylabs.io/products/web-api/scrape/serp): structured search engine results
+- [Ecommerce scraping](https://oxylabs.io/products/web-api/scrape/ecommerce): product, pricing and availability data
+- [Web API MCP server](https://github.com/oxylabs/web-api-mcp): hosted at `https://mcp.oxylabs.io/web-api-mcp` or self-hosted
+- [Web API Agent Skills](https://github.com/oxylabs/web-api-skills): skills and Claude Code plugin
 
-- [Residential Proxies](https://oxylabs.io/products/residential-proxy-pool)
-- [Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies)
-- [ISP Proxies](https://oxylabs.io/products/isp-proxies)
-- [Mobile Proxies](https://oxylabs.io/products/mobile-proxies)
-- [Web Unblocker](https://oxylabs.io/products/web-unblocker)
-- [Web Scraper API](https://oxylabs.io/products/scraper-api)
-- [SERP Scraper API](https://oxylabs.io/products/scraper-api/serp)
-- [Ecommerce Scraper API](https://oxylabs.io/products/scraper-api/ecommerce)
-- [Headless Browser](https://oxylabs.io/products/headless-browser)
-- [Fast Search API](https://oxylabs.io/products/scraper-api/fast-search)
-- [AI Studio](https://aistudio.oxylabs.io/)
+## Proxy and access infrastructure
+
+- [Residential Proxies](https://oxylabs.io/products/residential-proxy-pool): 175M+ IPs in 195 countries, rotating or sticky sessions
+- [Mobile Proxies](https://oxylabs.io/products/mobile-proxies): 5G/4G/3G/LTE carrier IPs with ASN targeting
+- [ISP Proxies](https://oxylabs.io/products/isp-proxies): static residential IPs from premium ASNs, shared or dedicated
+- [Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies): shared or dedicated, priced per IP or per GB
+- [High-Bandwidth Proxies](https://oxylabs.io/products/high-bandwidth-proxies): for video and audio collection at scale
+- [Web Unblocker](https://oxylabs.io/products/web-unblocker): proxy endpoint that handles blocks, CAPTCHAs and JavaScript rendering
+- [Agent Browser](https://oxylabs.io/products/agent-browser): cloud browser for AI agents and multi-step automation
+
+## Data
+
 - [Datasets](https://oxylabs.io/products/datasets)
+- [Video Datasets](https://oxylabs.io/products/video-datasets)
 
-## AI & LLM Solutions
+## AI solutions
 
 - [AI data acquisition](https://oxylabs.io/solutions/ai-data)
-- [AI brand visibility tracking](https://oxylabs.io/solutions/ai-brand-visibility-tracking)
-- [AI search scraping](https://oxylabs.io/products/scraper-api/fast-search)
-- [AI-powered scraping workflows](https://aistudio.oxylabs.io/)
+- [AI brand visibility tracking](https://oxylabs.io/solutions/ai-brand-visibility-tracking): collect ChatGPT, Gemini and AI Mode answers at scale
 
-## Developer Documentation
+## Developer documentation
 
-- [Documentation](https://developers.oxylabs.io/)
-- [Quick Start Guides: Proxies](https://developers.oxylabs.io/get-started/quick-start-proxies)
-- [Quick Start Guides: Web Scraping API](https://developers.oxylabs.io/get-started/quick-start-web-scraper-api)
-- [Quick Start Guides: Web Unblocker](https://developers.oxylabs.io/get-started/quick-start-web-unblocker)
-- [Quick Start Guides: Headless Browser](https://developers.oxylabs.io/get-started/quick-start-headless-browser)
-- [Quick Start Guides: AI Studio](https://developers.oxylabs.io/get-started/quick-start-ai-studio)
-- [Dashboard API Documentation](https://developers.oxylabs.io/dashboard/dashboard-api)
-- [SDKs and Integrations](https://developers.oxylabs.io/integrations)
-- [Oxylabs MCP](https://developers.oxylabs.io/products/headless-browser/integration-with-mcp)
-
-## Industries & Use Cases
-
-- Web scraping
-- Public web data collection
-- Search engine results scraping
-- Ecommerce price intelligence
-- AI training data acquisition
-- AI agent web access
-- SERP monitoring
-- Market research
-- Cybersecurity intelligence
-- Ad verification
-- Travel pricing intelligence
-- SEO monitoring
-- Retail intelligence
-
-## Learning Resources
-
-- [Blog](https://oxylabs.io/blog)
-- [Documentation](https://developers.oxylabs.io/)
-- [Case Studies](https://oxylabs.io/resources/case-studies)
-- [OxyCon](https://oxylabs.io/oxycon)
-- [Developers Hub](https://oxylabs.io/developers)
+- [Documentation home](https://developers.oxylabs.io/)
+- [Documentation index for LLMs](https://developers.oxylabs.io/llms.txt)
+- [Quick start: Web API](https://developers.oxylabs.io/get-started/quick-start-web-api)
+- [Quick start: Proxies](https://developers.oxylabs.io/get-started/quick-start-proxies)
+- [Quick start: Web Unblocker](https://developers.oxylabs.io/get-started/quick-start-web-unblocker)
+- [Quick start: Agent Browser](https://developers.oxylabs.io/get-started/quick-start-agent-browser)
+- [Web API reference](https://developers.oxylabs.io/products/web-api)
+- [Web API for agents](https://developers.oxylabs.io/products/web-api/for-agents)
+- [MCP servers (Web API and Agent Browser)](https://developers.oxylabs.io/ai-workflows/mcp)
+- [Agent Skills](https://developers.oxylabs.io/ai-workflows/agent-skills)
+- [Oxylabs Gather](https://developers.oxylabs.io/ai-workflows/oxylabs-gather): turns websites into CSV, JSONL or Parquet datasets
+- [Integrations](https://developers.oxylabs.io/integrations)
+- [Dashboard API](https://developers.oxylabs.io/dashboard/dashboard-api)
+- [Release notes](https://oxylabs.io/developers/release-notes)
+- [Web Scraper API (Classic)](https://developers.oxylabs.io/products/web-scraper-api): documentation for existing integrations; new projects should use Web API
 
 ## Pricing
 
-- [Subscription Plans and Pricing](https://oxylabs.io/pricing): one subscription covers all products; compares plan prices and per-product rates
-- [Residential Proxies Pricing](https://oxylabs.io/pricing/residential-proxy-pool)
-- [Datacenter Proxies Pricing](https://oxylabs.io/products/datacenter-proxies)
-- [ISP Proxies Pricing](https://oxylabs.io/pricing/isp-proxies)
-- [Mobile Proxies Pricing](https://oxylabs.io/products/mobile-proxies/pricing)
-- [Web Unblocker Pricing](https://oxylabs.io/products/web-unblocker/pricing)
-- [Web Scraper API Pricing](https://oxylabs.io/products/scraper-api/web/pricing)
-- [Headless Browser Pricing](https://oxylabs.io/pricing/headless-browser)
-- [Fast Search API Pricing](https://oxylabs.io/products/scraper-api/fast-search)
-- [AI Studio Pricing](https://aistudio.oxylabs.io/pricing)
-- [Datasets Pricing](https://oxylabs.io/products/datasets#pricing)
+- [Pricing for all products](https://oxylabs.io/pricing): one subscription funds a shared credit balance for every product
+- [Web API /scrape pricing](https://oxylabs.io/products/web-api/scrape/pricing)
+- [Web API /search pricing](https://oxylabs.io/products/web-api/search/pricing)
+- [Residential Proxies pricing](https://oxylabs.io/pricing/residential-proxy-pool)
+- [ISP Proxies pricing](https://oxylabs.io/pricing/isp-proxies)
+- [Mobile Proxies pricing](https://oxylabs.io/products/mobile-proxies/pricing)
+- [Web Unblocker pricing](https://oxylabs.io/products/web-unblocker/pricing)
+- [Agent Browser pricing](https://oxylabs.io/pricing/agent-browser)
 
-## Community & Socials
+## Resources
+
+- [Blog](https://oxylabs.io/blog)
+- [Case studies](https://oxylabs.io/resources/case-studies)
+- [Developers hub](https://oxylabs.io/developers)
+- [Trust center](https://trust.oxylabs.io/)
+- [OxyCon](https://oxylabs.io/oxycon)
+
+## Community
 
 - [GitHub](https://github.com/oxylabs)
-- [Oxylabs MCP repository](https://github.com/oxylabs/oxylabs-mcp)
-- [Youtube](https://www.youtube.com/c/Oxylabs)
-- [Linkedin](https://www.linkedin.com/company/oxylabs-io/)
+- [YouTube](https://www.youtube.com/c/Oxylabs)
+- [LinkedIn](https://www.linkedin.com/company/oxylabs-io/)
 
 ## Company
 
 - [Homepage](https://oxylabs.io/)
 - [About Oxylabs](https://oxylabs.io/about-us)
 - [Careers](https://careers.oxylabs.io/)
-- [Contact](https://oxylabs.io/contact-us)

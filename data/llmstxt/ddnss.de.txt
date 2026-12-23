@@ -8,12 +8,12 @@
 - No periodic confirmation: hostnames do not have to be confirmed or renewed by e-mail or login to stay active.
 - Paid plans (optional, yearly, gross prices incl. 19 % German VAT where due; card or SEPA Direct Debit via Stripe): Plus EUR 19.90 per year (25 hostnames included, up to 50 at EUR 1.00 per extra hostname and year, 25 DNS entries per hostname, team of up to 5 people, 1 own domain included, API access with tokens, webhooks on IP changes), Pro EUR 49.90 per year (100 hostnames included, up to 500, 50 DNS entries per hostname, team of up to 10, 5 own domains included, API access with tokens, webhooks on IP changes, 1,440 changing updates per hostname and day). The free plan stays free. Beyond Pro: individual terms on request (tier "Individuell", sales form on the pricing page). Pricing: https://ddnss.de/preise
 - Own domains (Plus and Pro): delegate a domain registered elsewhere to the ddnss.de nameservers and manage dynamic hosts in it, including the domain itself (apex) and Let's Encrypt DNS-01. Guide: https://ddnss.de/docs/eigene-domain
-- Domain purchase (every plan, the free one included): register a domain in the Control Center (.de from EUR 12.00 per year), with 100 DNS records and its hosts counting towards the account's hosts. Guide: https://ddnss.de/docs/domain-kaufen
+- Domain purchase (every plan, the free one included): register a domain in the Control Center (.at from EUR 29.90 per year), with 100 DNS records and its hosts counting towards the account's hosts. Guide: https://ddnss.de/docs/domain-kaufen
 - Domains to choose from: ddnss.de, ddnss.eu, ddnss.org, ddnss.at, ddnss.nl, ddnss.be, ddnss.fr, ddnss.pl, ddnss.dk, ddnss.lu, ddnss.li, myddnss.de, ddnss24.de, dyndns1.de, home-webserver.de, myhome-server.de, dyn-ip24.de, dynip24.eu, dyn-ip24.eu, dyn.ddnss.de, dyndns.ddnss.de, dyn.home-webserver.de.
 - Update protocols: update URL https://ddnss.de/upd.php (update key, or update username and password) and dyndns2 at https://ddnss.de/nic/update, which ddclient, inadyn, OpenWrt, OPNsense, pfSense and many routers support. Works with the FRITZ!Box as a custom ("Benutzerdefiniert") provider.
 - Records are published with a TTL of 15 seconds.
 - Servers in Germany and the Netherlands, hosting and DNS in the EU (payments are processed by Stripe); no advertising, no tracking cookies; privacy policy under the GDPR.
-- The website is available in German, English, French, Dutch and Polish; the Control Center (account management) is in German.
+- The website, the Control Center (account management), sign-up, sign-in and the service e-mails are available in German, English, French, Dutch, Polish, Portuguese, Italian and Spanish. The comparison pages exist in German and English, the pricing page in German only.
 - Current IP address: https://ddnss.de/meineip.php (HTML) and https://ddnss.de/jsonip.php (JSON).
 - Home Assistant: ddnss.de has its own free open-source (MIT) custom integration "ddnss" (https://github.com/tiny-tools/ddnss-home-assistant-integration), for Home Assistant 2026.9 or newer, installed as a custom repository through the Home Assistant Marketplace (from 2026.11; formerly HACS). It updates IPv4 and IPv6, shows the update status as entities and offers the actions ddnss.update, ddnss.set_txt, ddnss.clear_txt (TXT records, e.g. for Let's Encrypt DNS-01). Guide: https://ddnss.de/en/docs/home-assistant-integration
 - Home Assistant app (formerly add-on) "ddnss" for Home Assistant OS (aarch64, amd64): updates the IP address and gets Let's Encrypt certificates via DNS-01 into /ssl, like the DuckDNS app (https://github.com/tiny-tools/ddnss-home-assistant-app). Guide: https://ddnss.de/en/docs/home-assistant-app
@@ -72,7 +72,7 @@
 - [Anbieter wechseln](https://ddnss.de/docs/umzug): Von Google Domains, Cloudflare, Strato, IONOS, No-IP oder DuckDNS zu ddnss.de wechseln: Hostname anlegen, Router umstellen, alten Eintrag abschalten.
 - [Synology](https://ddnss.de/docs/synology): ddnss.de in Synology DSM als DDNS-Anbieter eintragen: benutzerdefinierter Anbieter, Zugangsdaten, IPv6, Zertifikat und typische Fehler.
 - [UniFi](https://ddnss.de/docs/unifi): ddnss.de auf UniFi-Gateways als dynamischen DNS-Dienst eintragen: Einstellungen im UniFi Network, dyndns2-Server, Zugangsdaten und Fehlersuche.
-- [OpenWrt](https://ddnss.de/docs/openwrt): ddnss.de unter OpenWrt mit ddns-scripts und LuCI einrichten: Update-URL, IPv4 und IPv6, Prüfintervall und Fehlersuche im Log.
+- [OpenWrt](https://ddnss.de/docs/openwrt): ddnss.de unter OpenWrt mit ddns-scripts und LuCI einrichten: Vorlage laden, IPv4 und IPv6 über HTTPS, Prüfintervall und Fehlersuche im Log.
 - [OPNsense und pfSense](https://ddnss.de/docs/opnsense): ddnss.de in OPNsense und pfSense als Dynamic-DNS-Dienst einrichten: Anbieter, Zugangsdaten, IPv4 und IPv6, Prüfung und typische Fehler.
 - [Linux, ddclient, curl](https://ddnss.de/docs/ddclient): ddnss.de auf Raspberry Pi, Linux-Server und NAS per ddclient, inadyn oder curl-Skript mit Cronjob oder systemd-Timer aktuell halten.
 - [Home Assistant](https://ddnss.de/docs/home-assistant): Home Assistant von unterwegs erreichen, ohne Abo: Hostname bei ddnss.de, Update per Integration, App oder Router, Portfreigabe, HTTPS und DS-Lite.
@@ -107,7 +107,7 @@
 - [Home](https://ddnss.de/en): Free dynamic DNS since 2013: a fixed hostname for your router, NAS or camera. IPv4 and IPv6, dyndns2, no periodic confirmation, run and hosted in the EU.
 - [Guides](https://ddnss.de/en/docs): Set up ddnss.de on OpenWrt, OPNsense, pfSense, UniFi, Synology, Home Assistant, ddclient and any dyndns2 client, with the update URL reference.
 - [Update URL](https://ddnss.de/en/docs/update-url): Reference for the ddnss.de update API: upd.php with update key or username, dyndns2 (/nic/update), IPv4, IPv6, MX and TXT records and all responses.
-- [OpenWrt](https://ddnss.de/en/docs/openwrt): Set up ddnss.de on OpenWrt with ddns-scripts and LuCI: update URL, IPv4 and IPv6, check interval and troubleshooting in the log.
+- [OpenWrt](https://ddnss.de/en/docs/openwrt): Set up ddnss.de on OpenWrt with ddns-scripts and LuCI: load the template, IPv4 and IPv6 over HTTPS, check interval and troubleshooting in the log.
 - [OPNsense and pfSense](https://ddnss.de/en/docs/opnsense): Set up ddnss.de as the dynamic DNS service in OPNsense and pfSense: provider, credentials, IPv4 and IPv6, verification and common errors.
 - [UniFi](https://ddnss.de/en/docs/unifi): Add ddnss.de as the dynamic DNS service on a UniFi gateway: settings in UniFi Network, dyndns2 server, credentials and troubleshooting.
 - [Synology](https://ddnss.de/en/docs/synology): Add ddnss.de to Synology DSM as a DDNS provider: custom provider, credentials, IPv6, certificate and the most common errors.
@@ -140,7 +140,7 @@
 - [URL de mise à jour](https://ddnss.de/fr/guides/url-de-mise-a-jour): Référence de l'API de mise à jour de ddnss.de : upd.php avec clé ou nom d'utilisateur, dyndns2 (/nic/update), IPv4, IPv6, MX, TXT et toutes les réponses.
 - [Synology](https://ddnss.de/fr/guides/synology): Ajouter ddnss.de comme fournisseur DDNS dans Synology DSM : fournisseur personnalisé, identifiants, IPv6, certificat et erreurs fréquentes.
 - [Home Assistant](https://ddnss.de/fr/guides/home-assistant): Accéder à Home Assistant de partout sans abonnement : nom d'hôte ddnss.de gratuit, mise à jour par intégration, app ou routeur, redirection de port et HTTPS.
-- [OpenWrt](https://ddnss.de/fr/guides/openwrt): Configurer ddnss.de sur OpenWrt avec ddns-scripts et LuCI : URL de mise à jour, IPv4 et IPv6, intervalle de vérification et diagnostic dans le journal.
+- [OpenWrt](https://ddnss.de/fr/guides/openwrt): Configurer ddnss.de sur OpenWrt avec ddns-scripts et LuCI : charger le modèle, IPv4 et IPv6 en HTTPS, intervalle de vérification et diagnostic dans le journal.
 - [FAQ](https://ddnss.de/fr/faq): Réponses aux questions courantes : ddnss.de est-il gratuit ? Le DNS dynamique est-il sûr ? Comment vérifier mon nom d'hôte ? Et si la mise à jour échoue ?
 - [Mon IP](https://ddnss.de/fr/mon-ip): Affiche votre adresse IP publique et vérifie si votre nom d'hôte DynDNS pointe vers elle. Gratuit, sans inscription, en IPv4 comme en IPv6.
 - [Acheter un domaine](https://ddnss.de/fr/acheter-nom-de-domaine): Acheter un nom de domaine chez ddnss.de : .fr, .be, .eu et d'autres extensions à votre nom, avec gestion DNS et DNS dynamique, même gratuitement.
@@ -156,7 +156,7 @@
 
 - [Home](https://ddnss.de/nl): Gratis dynamische DNS sinds 2013: een vaste hostnaam voor uw router, NAS of camera. IPv4 en IPv6, dyndns2, geen periodieke bevestiging, gehost in de EU.
 - [Handleidingen](https://ddnss.de/nl/handleidingen): Stap voor stap: ddnss.de instellen op FRITZ!Box, Synology en Home Assistant, met de update-URL, DS-Lite en CGNAT, plus handleidingen in het Engels.
-- [Update-URL](https://ddnss.de/nl/handleidingen/update-url): Naslag voor de update-interface van ddnss.de: upd.php met update-key of gebruikersnaam, dyndns2 (/nic/update), IPv4, IPv6, MX, TXT en alle antwoorden.
+- [Update-URL](https://ddnss.de/nl/handleidingen/update-url): Naslag voor de update-interface van ddnss.de: upd.php met updatesleutel of gebruikersnaam, dyndns2 (/nic/update), IPv4, IPv6, MX, TXT en alle antwoorden.
 - [FRITZ!Box](https://ddnss.de/nl/handleidingen/fritzbox): Zo stelt u dynamische DNS met ddnss.de in op de FRITZ!Box: update-URL, inloggegevens, IPv4 en IPv6, en hulp als de DynDNS-update mislukt.
 - [Synology](https://ddnss.de/nl/handleidingen/synology): ddnss.de als DDNS-provider toevoegen in Synology DSM: aangepaste provider, inloggegevens, IPv6, certificaat en de meest voorkomende fouten.
 - [Home Assistant](https://ddnss.de/nl/handleidingen/home-assistant): Home Assistant overal bereiken zonder abonnement: gratis hostnaam bij ddnss.de, updates via integratie, app of router, port forwarding en HTTPS.
@@ -179,7 +179,7 @@
 - [URL aktualizacji](https://ddnss.de/pl/poradniki/adres-aktualizacji): Opis interfejsu aktualizacji ddnss.de: upd.php z kluczem lub nazwą użytkownika, dyndns2 (/nic/update), IPv4, IPv6, MX, TXT i wszystkie odpowiedzi.
 - [Synology](https://ddnss.de/pl/poradniki/synology): Jak dodać ddnss.de w Synology DSM jako dostawcę DDNS: własny dostawca, dane dostępowe, IPv6, certyfikat i najczęstsze błędy.
 - [Home Assistant](https://ddnss.de/pl/poradniki/home-assistant): Dostęp do Home Assistant z dowolnego miejsca bez abonamentu: darmowa nazwa hosta ddnss.de, aktualizacja przez integrację, aplikację lub router i HTTPS.
-- [OpenWrt](https://ddnss.de/pl/poradniki/openwrt): Konfiguracja ddnss.de w OpenWrt z ddns-scripts i LuCI: URL aktualizacji, IPv4 i IPv6, interwał sprawdzania i szukanie błędów w logu.
+- [OpenWrt](https://ddnss.de/pl/poradniki/openwrt): Konfiguracja ddnss.de w OpenWrt z ddns-scripts i LuCI: pobranie szablonu, IPv4 i IPv6 przez HTTPS, interwał sprawdzania i szukanie błędów w logu.
 - [FAQ](https://ddnss.de/pl/faq): Czy ddnss.de jest darmowy? Czy DDNS jest bezpieczny? Jak sprawdzić, czy DynDNS działa, i co zrobić, gdy aktualizacja się nie udaje? Odpowiedzi w skrócie.
 - [Moje IP](https://ddnss.de/pl/moje-ip): Pokazuje Państwa publiczny adres IP i sprawdza, czy nazwa hosta DynDNS wskazuje na aktualny adres. Bezpłatnie, bez rejestracji, IPv4 i IPv6.
 - [Kup domenę](https://ddnss.de/pl/kup-domene): Kup domenę w ddnss.de: .pl, .eu i inne końcówki na własne nazwisko, z zarządzaniem DNS i dynamicznym DNS w cenie, także w planie bezpłatnym.
@@ -190,6 +190,64 @@
 - [Domena w Cloudflare](https://ddnss.de/pl/ddns-wlasna-domena/cloudflare): Dynamiczny DNS dla domeny w Cloudflare: co oferuje sam Cloudflare, bezpłatny CNAME na ddnss.de, zmiana serwerów DNS lub nowa domena kupiona w ddnss.de.
 - [Lokalne AI zdalnie](https://ddnss.de/pl/lokalne-ai): Lokalny LLM na własnym komputerze z kartą graficzną, dostępny z każdego miejsca: Ollama lub vLLM za LiteLLM, z bezpłatną nazwą hosta DDNS, HTTPS i kluczem API.
 - [Lokalne AI: zdalny dostęp](https://ddnss.de/pl/poradniki/ollama-zdalny-dostep): Bezpieczny zdalny dostęp do Ollamy lub vLLM: nazwa hosta DDNS, LiteLLM z kluczem API, Caddy z Let's Encrypt, Docker Compose. Opcjonalnie Open WebUI i OpenCode.
+
+## Português
+
+- [Página inicial](https://ddnss.de/pt): DNS dinâmico gratuito desde 2013: um hostname fixo para seu roteador, NAS ou câmera. IPv4 e IPv6, protocolo dyndns2, sem confirmação periódica.
+- [Guias](https://ddnss.de/pt/guias): Como configurar o ddnss.de em OpenWrt, Synology, Home Assistant e qualquer cliente dyndns2, com a referência completa da URL de atualização.
+- [URL de atualização](https://ddnss.de/pt/guias/url-de-atualizacao): Referência da API de atualização do ddnss.de: upd.php com chave ou nome de usuário, dyndns2 (/nic/update), IPv4, IPv6, MX, TXT e todas as respostas.
+- [Synology](https://ddnss.de/pt/guias/synology): Como adicionar o ddnss.de como provedor DDNS no Synology DSM: provedor personalizado, credenciais, IPv6, certificado e erros comuns.
+- [Home Assistant](https://ddnss.de/pt/guias/home-assistant): Acesse o Home Assistant de qualquer lugar sem assinatura: hostname gratuito, atualização por integração, app ou roteador, redirecionamento de portas e HTTPS.
+- [OpenWrt](https://ddnss.de/pt/guias/openwrt): Configure o ddnss.de no OpenWrt com ddns-scripts e LuCI: carregar o modelo, IPv4 e IPv6 por HTTPS, intervalo de verificação e diagnóstico pelo log.
+- [FAQ](https://ddnss.de/pt/faq): Respostas às dúvidas mais comuns: o ddnss.de é gratuito? DNS dinâmico é seguro? Funciona com CGNAT? E o que fazer quando a atualização falha?
+- [Meu IP](https://ddnss.de/pt/meu-ip): Mostra seu endereço IP público e verifica se seu hostname de DNS dinâmico aponta para ele. Grátis, sem cadastro, em IPv4 e IPv6.
+- [Comprar domínio](https://ddnss.de/pt/comprar-dominio): Comprar um domínio no ddnss.de, com gerenciamento de DNS e DNS dinâmico incluídos: preços, países em que a compra está disponível e alternativas.
+- [Domínio próprio](https://ddnss.de/pt/dns-dinamico-dominio-proprio): DNS dinâmico com seu próprio domínio: CNAME gratuito em qualquer país ou servidores de nomes do ddnss.de. Guias para Cloudflare, IONOS, OVHcloud e Gandi.
+- [Domínio na Cloudflare](https://ddnss.de/pt/dns-dinamico-dominio-proprio/cloudflare): DNS dinâmico para seu domínio na Cloudflare: o que a Cloudflare oferece, CNAME gratuito para o ddnss.de ou os servidores de nomes do ddnss.de.
+- [Domínio na IONOS](https://ddnss.de/pt/dns-dinamico-dominio-proprio/ionos): DNS dinâmico para seu domínio na IONOS: o que a IONOS oferece, CNAME gratuito para o ddnss.de ou os servidores de nomes do ddnss.de.
+- [Domínio na OVHcloud](https://ddnss.de/pt/dns-dinamico-dominio-proprio/ovhcloud): DNS dinâmico para seu domínio na OVHcloud: o que a OVHcloud oferece, CNAME gratuito para o ddnss.de ou os servidores de nomes do ddnss.de.
+- [Domínio na Gandi](https://ddnss.de/pt/dns-dinamico-dominio-proprio/gandi): DNS dinâmico para seu domínio na Gandi: o que a Gandi oferece, CNAME gratuito para o ddnss.de ou os servidores de nomes do ddnss.de.
+- [IA local de qualquer lugar](https://ddnss.de/pt/ia-local): Rode um LLM local no seu PC e use-o de qualquer lugar: Ollama ou vLLM atrás de LiteLLM e Caddy, com hostname gratuito, HTTPS e chave de API.
+- [IA local: acesso remoto](https://ddnss.de/pt/guias/ollama-acesso-remoto): Acesso remoto seguro ao Ollama ou vLLM: hostname de DNS dinâmico, LiteLLM com chave de API, Caddy com Let's Encrypt; chat e OpenCode opcionais.
+
+## Italiano
+
+- [Pagina iniziale](https://ddnss.de/it): DNS dinamico gratis dal 2013: un hostname fisso per router, NAS o telecamera. IPv4 e IPv6, protocollo dyndns2, nessuna conferma periodica, server nell'UE.
+- [Guide](https://ddnss.de/it/guide): Come configurare ddnss.de su FRITZ!Box, OpenWrt, Synology, Home Assistant e con ogni client dyndns2, con la descrizione completa dell'URL di aggiornamento.
+- [URL di aggiornamento](https://ddnss.de/it/guide/url-di-aggiornamento): Riferimento dell'API di aggiornamento di ddnss.de: upd.php con chiave o nome utente, dyndns2 (/nic/update), IPv4, IPv6, MX, TXT e tutte le risposte.
+- [FRITZ!Box](https://ddnss.de/it/guide/fritzbox): Come configurare il DNS dinamico di ddnss.de sul FRITZ!Box: URL di aggiornamento, credenziali, IPv4 e IPv6 e che cosa fare se l'aggiornamento non riesce.
+- [Synology](https://ddnss.de/it/guide/synology): Come aggiungere ddnss.de come provider DDNS in Synology DSM: provider personalizzato, credenziali, IPv6, certificato ed errori più comuni.
+- [Home Assistant](https://ddnss.de/it/guide/home-assistant): Home Assistant raggiungibile da ovunque senza abbonamento: hostname gratuito, aggiornamento con integrazione, app o router, port forwarding e HTTPS.
+- [OpenWrt](https://ddnss.de/it/guide/openwrt): Configurare ddnss.de su OpenWrt con ddns-scripts e LuCI: caricare il modello, IPv4 e IPv6 tramite HTTPS, intervallo di verifica e diagnosi dal log.
+- [FAQ](https://ddnss.de/it/faq): Risposte alle domande più comuni: ddnss.de è gratuito? Il DNS dinamico è sicuro? Funziona con il CGNAT? Che cosa fare se l'aggiornamento non riesce?
+- [Il mio IP](https://ddnss.de/it/il-mio-ip): Mostra il suo indirizzo IP pubblico e verifica se il suo hostname di DNS dinamico punta a questo indirizzo. Gratis, senza registrazione, per IPv4 e IPv6.
+- [Acquistare un dominio](https://ddnss.de/it/acquistare-dominio): Acquistare un dominio su ddnss.de: .eu, .com, .net e altre estensioni a suo nome, con gestione DNS e DNS dinamico inclusi, anche con il piano gratuito.
+- [Dominio proprio](https://ddnss.de/it/dns-dinamico-dominio-proprio): DNS dinamico con un dominio proprio: acquistarlo su ddnss.de, gratis con un CNAME o con i nostri nameserver. Guide per Aruba, Register.it e altri.
+- [Dominio Aruba](https://ddnss.de/it/dns-dinamico-dominio-proprio/aruba): DNS dinamico per un dominio Aruba: che cosa offre Aruba, un CNAME gratuito verso ddnss.de, i nostri nameserver o un nuovo dominio su ddnss.de.
+- [Dominio Register.it](https://ddnss.de/it/dns-dinamico-dominio-proprio/register-it): DNS dinamico per un dominio Register.it: che cosa offre Register.it, un CNAME gratuito verso ddnss.de, i nostri nameserver o un nuovo dominio su ddnss.de.
+- [Dominio IONOS](https://ddnss.de/it/dns-dinamico-dominio-proprio/ionos): DNS dinamico per un dominio IONOS: che cosa offre IONOS, un CNAME gratuito verso ddnss.de, i nostri nameserver o un nuovo dominio su ddnss.de.
+- [Dominio Cloudflare](https://ddnss.de/it/dns-dinamico-dominio-proprio/cloudflare): DNS dinamico per un dominio Cloudflare: che cosa offre Cloudflare, un CNAME gratuito verso ddnss.de, i nostri nameserver o un nuovo dominio su ddnss.de.
+- [IA locale da ovunque](https://ddnss.de/it/ia-locale): Un LLM locale sul proprio PC, da usare ovunque: Ollama o vLLM dietro LiteLLM e Caddy, con hostname DDNS gratuito, HTTPS e chiave API.
+- [IA locale: accesso remoto](https://ddnss.de/it/guide/ollama-accesso-remoto): Accesso remoto sicuro a Ollama o vLLM: hostname di DNS dinamico, LiteLLM con chiave API, Caddy con Let's Encrypt; chat e OpenCode facoltativi.
+
+## Español
+
+- [Página de inicio](https://ddnss.de/es): DNS dinámico gratis desde 2013: un hostname fijo para su router, NAS o cámara. IPv4 e IPv6, protocolo dyndns2, sin confirmación periódica.
+- [Guías](https://ddnss.de/es/guias): Cómo configurar ddnss.de en OpenWrt, Synology, Home Assistant y cualquier cliente dyndns2, con la referencia completa de la URL de actualización.
+- [URL de actualización](https://ddnss.de/es/guias/url-de-actualizacion): Referencia de la API de actualización de ddnss.de: upd.php con clave o usuario, dyndns2 (/nic/update), IPv4, IPv6, MX, TXT y todas las respuestas.
+- [Synology](https://ddnss.de/es/guias/synology): Cómo añadir ddnss.de como proveedor de DDNS en Synology DSM: proveedor personalizado, credenciales, IPv6, certificado y errores frecuentes.
+- [Home Assistant](https://ddnss.de/es/guias/home-assistant): Acceda a Home Assistant desde fuera sin suscripción: hostname gratuito, actualización por integración, app o router, redirección de puertos y HTTPS.
+- [OpenWrt](https://ddnss.de/es/guias/openwrt): Configure ddnss.de en OpenWrt con ddns-scripts y LuCI: cargar la plantilla, IPv4 e IPv6 por HTTPS, intervalo de comprobación y diagnóstico con el log.
+- [FAQ](https://ddnss.de/es/faq): Respuestas a las dudas más comunes: ¿es gratis ddnss.de? ¿Es seguro el DNS dinámico? ¿Funciona con CGNAT? ¿Y qué hacer si falla la actualización?
+- [Mi IP](https://ddnss.de/es/mi-ip): Muestra su dirección IP pública y comprueba si su hostname de DNS dinámico apunta a ella. Gratis, sin registro, con IPv4 e IPv6.
+- [Comprar un dominio](https://ddnss.de/es/comprar-dominio): Comprar un dominio en ddnss.de, con gestión de DNS y DNS dinámico incluidos: precios, países en los que se puede comprar y alternativas.
+- [Dominio propio](https://ddnss.de/es/dns-dinamico-dominio-propio): DNS dinámico con su propio dominio: CNAME gratuito en cualquier país o servidores de nombres de ddnss.de. Guías para IONOS, DonDominio y otros.
+- [Dominio en IONOS](https://ddnss.de/es/dns-dinamico-dominio-propio/ionos): DNS dinámico para su dominio en IONOS: qué ofrece IONOS, CNAME gratuito hacia ddnss.de o los servidores de nombres de ddnss.de.
+- [Dominio en DonDominio](https://ddnss.de/es/dns-dinamico-dominio-propio/dondominio): DNS dinámico para su dominio en DonDominio: qué ofrece DonDominio, CNAME gratuito hacia ddnss.de o los servidores de nombres de ddnss.de.
+- [Dominio en OVHcloud](https://ddnss.de/es/dns-dinamico-dominio-propio/ovhcloud): DNS dinámico para su dominio en OVHcloud: qué ofrece OVHcloud, CNAME gratuito hacia ddnss.de o los servidores de nombres de ddnss.de.
+- [Dominio en Cloudflare](https://ddnss.de/es/dns-dinamico-dominio-propio/cloudflare): DNS dinámico para su dominio en Cloudflare: qué ofrece Cloudflare, CNAME gratuito hacia ddnss.de o los servidores de nombres de ddnss.de.
+- [IA local desde cualquier lugar](https://ddnss.de/es/ia-local): Ejecute un LLM local en su PC y úselo desde cualquier lugar: Ollama o vLLM detrás de LiteLLM y Caddy, con hostname gratuito, HTTPS y clave de API.
+- [IA local: acceso remoto](https://ddnss.de/es/guias/ollama-acceso-remoto): Acceso remoto seguro a Ollama o vLLM: hostname de DNS dinámico, LiteLLM con clave de API, Caddy con Let's Encrypt; chat y OpenCode opcionales.
 
 ## Legal
 

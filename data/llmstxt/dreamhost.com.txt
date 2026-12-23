@@ -49,7 +49,6 @@ VPS hosting includes full root/sudo access and one-click deployment for popular 
 - [Node.js](https://www.dreamhost.com/hosting/vps/nodejs/) - Node.js 24 LTS with fnm (Fast Node Manager), PM2, Nginx reverse proxy, and Certbot SSL
 - [GitLab CE](https://www.dreamhost.com/hosting/vps/gitlab/) - Self-hosted Git, CI/CD pipelines, and container registry
 - [Ghost](https://www.dreamhost.com/hosting/vps/ghost/) - Publishing platform for blogs, newsletters, and memberships
-- [Nextcloud](https://www.dreamhost.com/hosting/vps/nextcloud/) - Private file storage, calendars, and collaboration suite
 - [Dokploy](https://www.dreamhost.com/hosting/vps/dokploy/) - Self-hosted PaaS for deploying apps with Git-based deploys and automatic SSL
 - [OpenClaw](https://www.dreamhost.com/hosting/vps/openclaw/) - Open-source AI assistant for WhatsApp, Telegram, and Slack
 - [Hermes Agent](https://www.dreamhost.com/hosting/vps/hermes-agent/) - Open-source AI agent by Nous Research with persistent memory, self-improving skills, and a web UI
@@ -198,8 +197,8 @@ VPS hosting includes full root/sudo access and one-click deployment for popular 
 - [Knowledge Base](https://help.dreamhost.com/hc/en-us) - 3000+ technical articles and guides
 - [24/7 Support](https://www.dreamhost.com/support/) - In-house expert support team
 - [System Status](https://www.dreamhoststatus.com/) - Real-time service monitoring
-- [WordPress Help Center](https://help.dreamhost.com/hc/en-us/sections/203242577-WordPress) - WordPress-specific guides
-- [Migration Guides](https://help.dreamhost.com/hc/en-us/sections/115000054687-Moving-to-DreamHost) - Step-by-step migration help
+- [WordPress Help Center](https://help.dreamhost.com/hc/en-us/categories/202198418-WordPress) - WordPress-specific guides
+- [Migration Guides](https://help.dreamhost.com/hc/en-us/sections/115000043671-Migrations-moves-and-transfers) - Step-by-step migration help
 
 ## Developer Resources
 

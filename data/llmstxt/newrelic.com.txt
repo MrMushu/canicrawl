@@ -163,6 +163,7 @@ New Relic provides comprehensive observability solutions for modern software tea
 
 ## Blog
 
+- [Cause or Symptom?](https://newrelic.com/blog/observability/cause-or-symptom): Understand why a lot of time waiting for a particular application or service doesn’t mean that it’s the root cause and the problem may lie elsewhere.
 - [Inside the session: AMC Theatres and Alight on the Journey to AI-Ready Operations](https://newrelic.com/blog/observability/amc-theatres-alight-ai-ready-operations): AMC Theatres and Alight joined New Relic CTO Michael Frendo at Gartner IOCS 2026 to share their path from dashboards to agents and AI-Ready Operations
 - [Trusted autonomy starts with observability: Impressions from Gartner IOCS 2026](https://newrelic.com/blog/observability/trusted-autonomy-observability-gartner-iocs-2026): What I heard at Gartner IOCS 2026 about governing AI agents, AI SRE, AI cost and open telemetry, plus five questions to ask before agents act.
 - [Set Up Governance Before You Spend](https://newrelic.com/blog/observability/govern-observability-spend-set-up): Know which team drives your Compute spend. Set Up maps accounts, owners, and access so cost traces back to the team behind it.
@@ -182,15 +183,14 @@ New Relic provides comprehensive observability solutions for modern software tea
 - [Govern Your Observability Spend So Your Teams Can Keep Building](https://newrelic.com/blog/observability/govern-observability-spend): Spend is rising and that’s fine if you can see it coming. Learn the four stages of governing New Relic usage: Set Up, Control, Track, and Optimize.
 - [Introducing New Relic AI playground and datasets](https://newrelic.com/blog/news/introducing-new-relic-ai-playground-and-datasets): Turn live traces into test suites and A/B test prompts across LLMs with New Relic AI Playground and AI Datasets.
 - [Kubernetes Cost Optimization: Strategies and Tools to Cut Cloud Spend](https://newrelic.com/blog/infrastructure-monitoring/kubernetes-cost-optimization): Practical Kubernetes cost optimization strategies, including rightsizing and autoscaling, plus how to connect spend to the workloads actually driving it.
-- [What Is Cloud Cost Optimization? Strategies, Best Practices & Tools](https://newrelic.com/blog/infrastructure-monitoring/what-is-cloud-cost-optimization): Cloud cost optimization is the practice of reducing cloud spend without sacrificing performance. Learn the key strategies, common pitfalls, and how observability makes optimization continuous — not a one-time fix.
 ## Events
 
 - [Events](https://newrelic.com/events): The global virtual event for engineers making the next generation of modern software. Master Observability & level up your game.
+- [Sainsbury's x New Relic M.A.R.S. GameDay Challenge (March 2027)](https://newrelic.com/events/2027-03-30/sainsburys-mars-gameday): Sainsbury's, join New Relic on 30 March and discover how the New Relic Intelligent Observability platform opens up unexpected possibilities—and then get hands-on in a M.A.R.S. GameDay. 
 - [Hiscox x New Relic M.A.R.S. GameDay Challenge](https://newrelic.com/events/2027-02-19/hiscox-mars-gameday): Hiscox, join New Relic on 19 February for a M.A.R.S. GameDay Challenge to discover how the New Relic Intelligent Observability platform opens up unexpected possibilities.
 - [re:Invent in 30: The AWS & New Relic Wrap-Up (on demand)](https://newrelic.com/events/2026-12-10/new-relic-aws-reinvent-fireside-chat-on-demand): Join us our AWS and New Relic specialists break down the biggest announcements from AWS re:Invent
 - [Visit New Relic’s Booth #2710 at NRF 2027: Retail’s Big Show](https://newrelic.com/events/2027-01-10/nrf-big-show): Visit New Relic’s Booth #2710 at NRF 2027
 - [[On-demand] re:Invent Unpacked: The AWS & New Relic Wrap-Up + SAP Innovations (EMEA)](https://newrelic.com/events/2026-12-09/new-relic-aws-reinvent-sap-emea-on-demand): Join AWS and New Relic as they break down the biggest announcements from Las Vegas and deep-dive into the next frontier of New Relic + AWS SAP innovations.
-- [o11y Hacks: Berlin](https://newrelic.com/events/2027-01-28/o11y-hacks-berlin): Join us on Thursday, 28 January at Factory Berlin! We’ll show how to Start your Superhuman Era, diving into the latest product innovations in Intelligent Observability and AI.
 ## New Relic University
 
 - [New Relic University](https://learn.newrelic.com): Free training courses, certifications, and hands-on labs to master observability with New Relic.

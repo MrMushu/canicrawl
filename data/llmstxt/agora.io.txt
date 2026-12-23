@@ -724,6 +724,7 @@ Sitemap: https://www.agora.io/sitemap.xml
 - [Vision Pro Unity Quickstart with Agora SDK](https://www.agora.io/en/blog/vision-pro-unity-quickstart-with-agora-sdk.md)
 - [Add Cross-Session Memory to an Agora Voice Agent](https://www.agora.io/en/blog/voice-agent-cross-session-memory-agora.md)
 - [Voice AI Gets Real in Production](https://www.agora.io/en/blog/voice-ai-gets-real-in-production.md)
+- [Voice AI interruption handling: how barge-in works and how to tune it](https://www.agora.io/en/blog/voice-ai-interruption-handling.md)
 - [Voice AI on Android: Beyond Speech-to-Text](https://www.agora.io/en/blog/voice-ai-on-android-beyond-speech-to-text.md)
 - [Voice AI That Listens While It Talks: Inside GPT-Live-1](https://www.agora.io/en/blog/voice-ai-that-listens-while-it-talks-inside-gpt-live-1.md)
 - [Voice Calls with SwiftUI and Agora](https://www.agora.io/en/blog/voice-calls-with-swiftui-and-agora.md)

@@ -178,5 +178,6 @@ Sitemap: https://www.meta.com/sitemap/www_meta_com_community_sitemap_languages.x
 Sitemap: https://www.meta.com/sitemap/www_meta_com_legal_sitemap_languages.xml.gz
 Sitemap: https://www.meta.com/sitemap/www_meta_com_media_gallery_sitemap_languages.xml.gz
 Sitemap: https://www.meta.com/sitemap/www_meta_com_metaverse_sitemap_languages.xml.gz
+Sitemap: https://www.meta.com/sitemap/www_meta_com_services_sitemap_languages.xml.gz
 Sitemap: https://www.meta.com/sitemap/www_meta_com_technologies_sitemap_languages.xml.gz
 Sitemap: https://www.meta.com/sitemap/www_meta_com_emerging_tech_sitemap_languages.xml.gz

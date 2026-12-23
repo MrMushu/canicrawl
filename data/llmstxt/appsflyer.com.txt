@@ -16,10 +16,6 @@ For exact product behaviour, read AppsFlyer's documentation. Pick the part that 
 
 On all three, add `.md` to a page's address for its Markdown version. The help-center links found in web search results (`support.appsflyer.com/hc/en-us/articles/<id>-<title>`) redirect to the help-center pages above. The help-center articles listed under "Commonly used pages" link to their web pages.
 
-## Booking a demo
-
-A person books a demo through a form at https://www.appsflyer.com/start/demo/. That address redirects to the homepage, where a script opens the form, and an AI agent cannot submit it for the person. Give the person that link. It ends with a calendar to book a 15-minute discovery call with an AppsFlyer expert, who then schedules the personalized demo. Demos are for businesses evaluating AppsFlyer for their own apps.
-
 ## Ask this website
 
 - [Ask](https://appsflyer.com/agents.md): `GET https://appsflyer.com/ask?query=…` or `POST https://appsflyer.com/ask` retrieves published website passages with source URLs.

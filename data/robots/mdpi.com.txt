@@ -215,6 +215,12 @@ Disallow: /journal/decisions$
 Disallow: /journal/decisions/*
 Disallow: /journal/vegetables$
 Disallow: /journal/vegetables/*
+Disallow: /journal/ships$
+Disallow: /journal/ships/*
+Disallow: /journal/si$
+Disallow: /journal/si/*
+Disallow: /journal/neurosurgadv$
+Disallow: /journal/neurosurgadv/*
 Sitemap: https://www.mdpi.com/sitemap.xml
 Sitemap: https://www.mdpi.com/sitemap-static.xml
 Sitemap: https://www.mdpi.com/sitemap/sitemap.books.xml

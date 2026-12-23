@@ -137,19 +137,15 @@ Crawl-delay: 5
 # bot supports such a thing using the 'Crawl-delay' or another
 # instruction, please let us know.
 #
-# There is a special exception for API mobileview to allow dynamic
-# mobile web & app views to load section content.
-# These views aren't HTTP-cached but use parser cache aggressively
-# and don't expose Special-pages and other uncached content.
+# Exempt REST API documentation, located at /api/rest_v1/?doc.
 #
-# Another exception is for REST API documentation, located at
-# /api/rest_v1/?doc.
+# Exempt Special:Redirect/page for SEO, used by media link sharing (T428296).
 #
 User-agent: *
-Allow: /w/api.php?action=mobileview&
 Allow: /w/load.php?
 Allow: /api/rest_v1/?doc
 Allow: /w/rest.php/site/v1/sitemap
+Allow: /wiki/Special:Redirect/page/
 Disallow: /w/
 Disallow: /api/
 Disallow: /trap/
