@@ -159,5 +159,15 @@ Disallow: /
 User-agent: SBIntuitions-SearchBot
 Disallow: /
 
+User-agent: Googlebot
+Allow: /markets/kabu/stkcomp/$
+Allow: /markets/kabu/gyoshucomp/$
+Disallow: /.tools
+Disallow: /markets/kabu/stkcomp/
+Disallow: /markets/kabu/gyoshucomp/
+Disallow: /.resources/k-components/rtoaster/
+Disallow: /markets/ir/irftp/data/tdnr/tdnetg3/
+Disallow: /markets/ir/irftp/ednr/
+
 Sitemap: https://www.nikkei.com/sitemap.xml
 Sitemap: https://www.nikkei.com/sitemaps/topics_sitemap_index.xml

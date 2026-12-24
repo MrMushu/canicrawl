@@ -439,6 +439,7 @@ Sitemap: https://www.agora.io/sitemap.xml
 - [AI-Driven Innovation Takes Center Stage at CEE 2024](https://www.agora.io/en/blog/ai-driven-innovation-takes-center-stage-at-cee-2024.md)
 - [AI in Telehealth: Boosting Accuracy and Accessibility](https://www.agora.io/en/blog/ai-in-telehealth-boosting-accuracy-and-accessibility.md)
 - [AI-Powered Fan Engagement: From Celebrity Avatars to IP-Based Characters](https://www.agora.io/en/blog/ai-powered-fan-engagement-from-celebrity-avatars-to-ip-based-characters.md)
+- [How to build an AI speaking coach: call flow, prompts, and code](https://www.agora.io/en/blog/ai-speaking-coach-voice-agent.md)
 - [AI With a Face: Interactive Avatars That Feel Human](https://www.agora.io/en/blog/ai-with-a-face-interactive-avatars-that-feel-human.md)
 - [Event Recap: AIoT 2023 – Connect, Engage, Entertain](https://www.agora.io/en/blog/aiot-2023-event-recap.md)
 - [Amazon IVS Real-Time Streaming vs. Agora: Comparison of Real-Time Engagement Performance](https://www.agora.io/en/blog/amazon-ivs-real-time-streaming-vs-agora.md)

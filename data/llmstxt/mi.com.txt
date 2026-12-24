@@ -1,0 +1,11 @@
+# Xiaomi 小米官网（www.mi.com）
+
+> 小米官方网站：以人为中心，构建「人车家全生态」，提供手机、智能汽车、智能家居等全品类产品与服务。
+
+- [小米官网](https://www.mi.com/): 小米官方网站首页，小米手机、Xiaomi 智能汽车、智能家居与生态链产品一站式入口。
+- [小米商城](https://www.mi.com/shop): 小米官方线上商城，提供手机、智能家居及生态链产品的选购、下单与订单服务。
+- [关于小米](https://www.mi.com/about): 关于小米集团的公司信息与企业介绍。
+- [小米AI](https://www.mi.com/miai): 小米人工智能布局与小爱同学原生大模型入口。
+- [小米技术](https://www.mi.com/technology): 小米技术战略与技术研发进展。
+- [人车家全生态](https://www.mi.com/human-car-home): 小米「人车家全生态」战略与小米澎湃OS。
+- [CyberOne 全尺寸人形仿生机器人](https://www.mi.com/cyberone): 小米机器人实验室全尺寸人形仿生机器人页面。

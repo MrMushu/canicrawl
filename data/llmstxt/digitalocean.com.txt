@@ -43,7 +43,7 @@ DigitalOcean is a cloud platform for building, deploying and scaling application
 - [Load Balancers](https://www.digitalocean.com/products/load-balancers): Load balancing, simplified. Scale your apps and improve availability, security and performance across your infrastructure.
 - [Managed Agents](https://www.digitalocean.com/products/managed-agents)
 - [Managed Databases](https://www.digitalocean.com/products/managed-databases)
-- [Managed Databases Kafka](https://www.digitalocean.com/products/managed-databases-kafka): Managed Kafka, an open-source distributed event and stream-processing platform for real-time data feeds.
+- [Managed Apache Kafka as a Service](https://www.digitalocean.com/products/managed-databases-kafka): Build high-throughput, low-latency data streams with DigitalOcean Managed Kafka. Get started in minutes with automatic topic creation, scaling, and monitoring.
 - [Managed Databases MongoDB](https://www.digitalocean.com/products/managed-databases-mongodb): Managed MongoDB, a source-available, cross-platform document-oriented database for high-volume storage.
 - [Worry-Free Managed MySQL Hosting](https://www.digitalocean.com/products/managed-databases-mysql): Leave the complexity of MySQL administration to us. Our managed MySQL hosting solution offers automatic updates, daily backups, and monitoring.
 - [Managed Databases OpenSearch](https://www.digitalocean.com/products/managed-databases-opensearch): Managed OpenSearch, an open-source search and analytics suite.
@@ -56,7 +56,7 @@ DigitalOcean is a cloud platform for building, deploying and scaling application
 - [Secrets Manager](https://www.digitalocean.com/products/secrets): DigitalOcean Secrets Manager stores API keys, database credentials, and tokens in one place, with IAM access control and audit logs.
 - [Spaces](https://www.digitalocean.com/products/spaces): S3-compatible object storage with a built-in CDN that makes scaling easy, reliable, and affordable.
 - [Network File Storage](https://www.digitalocean.com/products/storage/network-file-storage): Simplify storage for data-heavy workloads with managed, high-performance NFS. Supports AI/ML, POSIX shares, snapshots, backup & recovery.
-- [Support](https://www.digitalocean.com/products/support): Open support requests, compare support plans and find troubleshooting articles for your DigitalOcean account and infrastructure.
+- [Support](https://www.digitalocean.com/products/support): DigitalOcean's four levels of support are designed to meet your needs whether you are a startup, small business or anything in between.
 - [Tools and Integrations](https://www.digitalocean.com/products/tools-and-integrations): Manage infrastructure from the command line with doctl, automate deployments with Terraform, Ansible and Chef, or build your own tools with our API libraries.
 - [Uptime Monitoring](https://www.digitalocean.com/products/uptime-monitoring): Collect metrics, monitor application performance, and receive alerts if infrastructure issues arise with DigitalOcean Uptime.
 - [Virtual Private Cloud](https://www.digitalocean.com/products/vpc): Easily secure your cloud resources within private, isolated virtual private cloud networks with DigitalOcean.

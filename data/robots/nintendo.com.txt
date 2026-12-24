@@ -105,6 +105,7 @@ Sitemap: https://www.nintendo.com/sg/data/sitemap/sitemap.xml
 Sitemap: https://www.nintendo.com/th/data/sitemap/sitemap.xml
 Sitemap: https://www.nintendo.com/my/data/sitemap/sitemap.xml
 Sitemap: https://www.nintendo.com/ph/data/sitemap/sitemap.xml
+Sitemap: https://www.nintendo.com/id/data/sitemap/sitemap.xml
 Sitemap: https://www.nintendo.com/us/whatsnew/sitemap.xml
 Sitemap: https://www.nintendo.com/us/nintendo-direct/sitemap.xml
 Sitemap: https://www.nintendo.com/us/store/sitemap.xml

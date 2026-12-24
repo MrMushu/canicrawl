@@ -50,4 +50,4 @@ Disallow: /mshots/v1/
 Disallow: /next/
 Disallow: /public.api/
 
-# This file was generated on Wed, 23 Dec 2026 05:19:00 +0000
+# This file was generated on Thu, 24 Dec 2026 11:29:45 +0000

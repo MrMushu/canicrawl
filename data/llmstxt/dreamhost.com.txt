@@ -70,6 +70,7 @@ VPS hosting includes full root/sudo access and one-click deployment for popular 
 - [.ORG Domains](https://www.dreamhost.com/domains/org/) - .org registration
 - [.IO Domains](https://www.dreamhost.com/domains/io/) - Tech startup domains
 - [.AI Domains](https://www.dreamhost.com/domains/ai/) - AI and tech domains
+- [.WEB Domains](https://www.dreamhost.com/domains/web/) - New TLD from Verisign. Owners of the matching .com at DreamHost can register from January 11, 2027; open to everyone from April 5, 2027. $21.99/year for standard names
 
 ## Email Services
 

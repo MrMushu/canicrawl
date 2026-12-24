@@ -130,6 +130,7 @@ Disallow: /static/feedbackWP.js
 Disallow: */answers/user-threads?username=
 Disallow: */form-templates/*?card$
 Disallow: */integrations/*?workflows$
+Allow: /integrations/linkedin?workflows$
 Disallow: */amp/
 Disallow: /academy/*/verify
 Disallow: /academy/badge
@@ -298,6 +299,7 @@ Disallow: /static/feedbackWP.js
 Disallow: */answers/user-threads?username=
 Disallow: */form-templates/*?card$
 Disallow: */integrations/*?workflows$
+Allow: /integrations/linkedin?workflows$
 Disallow: */amp/
 Disallow: /academy/*/verify
 Disallow: /academy/badge
@@ -461,6 +463,7 @@ Disallow: /static/feedbackWP.js
 Disallow: */answers/user-threads?username=
 Disallow: */form-templates/*?card$
 Disallow: */integrations/*?workflows$
+Allow: /integrations/linkedin?workflows$
 Disallow: */amp/
 Disallow: /academy/*/verify
 Disallow: /academy/badge
