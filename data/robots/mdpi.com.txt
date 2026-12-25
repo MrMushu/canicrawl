@@ -221,6 +221,12 @@ Disallow: /journal/si$
 Disallow: /journal/si/*
 Disallow: /journal/neurosurgadv$
 Disallow: /journal/neurosurgadv/*
+Disallow: /journal/physiatry$
+Disallow: /journal/physiatry/*
+Disallow: /journal/soa$
+Disallow: /journal/soa/*
+Disallow: /journal/head-neck$
+Disallow: /journal/head-neck/*
 Sitemap: https://www.mdpi.com/sitemap.xml
 Sitemap: https://www.mdpi.com/sitemap-static.xml
 Sitemap: https://www.mdpi.com/sitemap/sitemap.books.xml

@@ -163,6 +163,7 @@ New Relic provides comprehensive observability solutions for modern software tea
 
 ## Blog
 
+- [From "SAP unavailable" to root cause with RISE visibility](https://newrelic.com/blog/observability/new-relic-sap-logserv-integration-for-aws): New Relic Observability for SAP LogServ integration for AWS
 - [Cause or Symptom?](https://newrelic.com/blog/observability/cause-or-symptom): Understand why a lot of time waiting for a particular application or service doesn’t mean that it’s the root cause and the problem may lie elsewhere.
 - [Building and Shipping at New Relic: The 2026 Edition](https://newrelic.com/blog/news/building-shipping-nr-2026):  Explore New Relic’s 2026 year-in-review covering agentic AI launches, OpenTelemetry innovations, key event recaps, customer success stories, and deep dives.
 - [10 Best API Monitoring Tools for Engineering Teams](https://newrelic.com/blog/observability/api-monitoring-tools): Compare the best API monitoring tools for engineering teams, from synthetic API checks to tracing and analytics, and find the right fit for your stack.
@@ -182,7 +183,6 @@ New Relic provides comprehensive observability solutions for modern software tea
 - [What is New Relic Compute? A Five-Minute Guide](https://newrelic.com/blog/observability/what-is-new-relic-compute): Learn what New Relic Compute is, what a CCU measures, what uses Compute, and where to see your usage before the invoice arrives.
 - [Leadership Spotlight: Hein Hellemons, CRO](https://newrelic.com/blog/news/leadership-spotlight-hein-hellemons-cro): New Relic CRO Hein Hellemons shares how to build a customer-obsessed GTM engine, win in the AI era, and foster a global sales culture built on trust.
 - [re:Invent—Announcing the next frontier of New Relic + AWS AI and SAP innovations ](https://newrelic.com/blog/news/reinvent-announcing-the-next-frontier-of-new-relic-aws-ai-and-sap-innovations): Discover New Relic’s latest AWS integrations: Preflight for Kiro IDE, Autopilot for AWS DevOps Agent, and Observability for SAP Solutions—Cloud Edition.
-- [Accelerate SAP Modernization on AWS with New Relic Observability](https://newrelic.com/blog/observability/new-relic-observability-sap-cloud-edition-ga): New Relic Observability for SAP Cloud Edition Is Generally Available.
 ## Events
 
 - [Events](https://newrelic.com/events): The global virtual event for engineers making the next generation of modern software. Master Observability & level up your game.
