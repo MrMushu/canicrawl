@@ -43,9 +43,9 @@ Article pages use /article/{id}, news items /news/{id}, press releases /pr/{id} 
 
 - [Help Center](https://help.seekingalpha.com/): Answers about accounts, subscriptions and features
 - [Market Data Sources](https://help.seekingalpha.com/basic/where-do-you-source-your-market-data-from): Where Seeking Alpha market data comes from
-- [About Seeking Alpha](https://about.seekingalpha.com/): Company information
-- [Terms of Use](https://about.seekingalpha.com/terms)
-- [Privacy Policy](https://about.seekingalpha.com/privacy)
+- [About Seeking Alpha](https://seekingalpha.com/about): Company information
+- [Terms of Use](https://seekingalpha.com/about/terms)
+- [Privacy Policy](https://seekingalpha.com/about/privacy)
 - [Content Licensing](https://seekingalpha.com/partnership/form): Licensing and partnership enquiries
 
 ## Optional
@@ -54,4 +54,4 @@ Article pages use /article/{id}, news items /news/{id}, press releases /pr/{id} 
 - [Education](https://seekingalpha.com/education): Investing explainers
 - [Videos](https://seekingalpha.com/videos): Video hub
 - [Free Newsletters](https://seekingalpha.com/free-investing-newsletters): Newsletter sign-up
-- [RSS Feeds](https://about.seekingalpha.com/feeds): RSS feed list
+- [RSS Feeds](https://seekingalpha.com/about/feeds): RSS feed list
