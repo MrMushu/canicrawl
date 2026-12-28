@@ -1,0 +1,78 @@
+# Jotform
+
+> Jotform is the easiest online form builder with powerful forms that get it done, trusted by over 40 million users worldwide, featuring 20,000+ form templates, 150+ integrations, and drag-and-drop functionality that streamline data collection, payments, and workflows, engineered for businesses requiring professional forms without coding.
+
+Jotform is a no-code platform that enables individuals, businesses, educational institutions, nonprofit organizations, healthcare providers, and enterprises to create online forms, build applications, collect electronic signatures, automate workflows, manage data, and deploy AI agents.
+
+The platform supports customizable forms, conditional logic, data collection, workflow automation, payment processing, reporting, and third-party integrations.
+
+For current product capabilities, subscription limits, pricing, security, and compliance information, refer to the official resources listed below.
+
+## Core Products
+
+- [Jotform Form Builder](https://www.jotform.com/): Build, customize, publish, and embed online forms.
+- [Jotform Apps](https://www.jotform.com/products/apps/): Create no-code applications for collecting data, sharing resources, and streamlining business processes.
+- [Jotform Sign](https://www.jotform.com/products/sign/): Create documents, collect electronic signatures, and automate signing workflows.
+- [Jotform Workflows](https://www.jotform.com/products/workflows/): Automate business processes, approval workflows, and tasks.
+- [Jotform Tables](https://www.jotform.com/products/tables/): Collect, organize, manage, and analyze data.
+- [Jotform Boards](https://www.jotform.com/products/boards/): Manage tasks, projects, requests, and team workflows.
+- [Jotform Website Widgets](https://www.jotform.com/website-widgets/): Add customizable interactive components to websites without coding.
+- [Jotform Form Backend](https://www.jotform.com/agents/form-backend/): Add a fully functional backend to custom website forms to collect submissions, handle file uploads, send email notifications, and manage form data without writing server-side code.
+- [Jotform PDF Editor](https://www.jotform.com/products/pdf-editor/): Generate customized PDF documents from form submissions.
+- [Jotform Smart PDF Forms](https://www.jotform.com/products/smart-pdf-forms/): Convert existing PDF documents into interactive online forms.
+- [Jotform Report Builder](https://www.jotform.com/products/report-builder/): Transform collected data into visual reports and charts.
+- [Jotform Store Builder](https://www.jotform.com/products/store-builder/): Create online stores, manage product listings, and collect orders.
+- [Jotform Inbox](https://www.jotform.com/features/inbox/): Review and manage form submissions in a centralized interface.
+- [Jotform Mobile Forms](https://www.jotform.com/products/mobile-forms/): Create forms and collect responses on mobile devices.
+
+## AI Products
+
+- [Jotform AI Agents](https://www.jotform.com/ai/agents/): Create AI agents for customer support, information collection, and conversational experiences.
+- [AI Form Builder](https://www.jotform.com/ai/form-builder/): Generate online forms using natural language prompts.
+- [AI App Builder](https://www.jotform.com/ai/apps/): Create applications using natural language and artificial intelligence.
+- [AI Data Assistant](https://www.jotform.com/ai/data-assistant/): Explore, summarize, and analyze collected data using natural language.
+
+## Template Directories
+
+- [Form Templates](https://www.jotform.com/form-templates/): Customizable online form templates organized by industry, purpose, and use case.
+- [App Templates](https://www.jotform.com/app-templates/): Prebuilt no-code applications for business and personal use.
+- [AI Agent Templates](https://www.jotform.com/agent-templates/): Configurable AI agents for different tasks, industries, and use cases.
+- [Workflow Templates](https://www.jotform.com/workflow-templates/): Ready-made workflows for business processes and approvals.
+- [Board Templates](https://www.jotform.com/board-templates/): Templates for project management, task tracking, and team collaboration.
+- [Table Templates](https://www.jotform.com/table-templates/): Structured templates for organizing, tracking, and managing data.
+- [PDF Templates](https://www.jotform.com/pdf-templates/): Customizable PDF document templates for various industries and purposes.
+- [Sign Templates](https://www.jotform.com/pdf-templates/e-sign/): Document templates designed for collecting electronic signatures.
+- [Online Store Templates](https://www.jotform.com/app-templates/category/online-store-templates): Customizable templates for creating online stores.
+
+## Integrations and Platforms
+
+- [Jotform Integrations](https://www.jotform.com/integrations/): Connect Jotform with payment providers, CRM systems, cloud storage services, spreadsheets, communication tools, and automation platforms.
+- [Jotform Platforms](https://www.jotform.com/platforms/): Discover Jotform products and integrations available across third-party platforms.
+
+## Developer and Agent Resources
+
+- [Jotform Developers](https://www.jotform.com/developers/): Developer resources, API documentation, and integration guides.
+- [Jotform Developers LLMs.txt](https://www.jotform.com/developers/llms.txt): Machine-readable technical documentation for APIs, MCP tools, and developer integrations.
+- [Jotform MCP](https://www.jotform.com/developers/mcp/): Connect compatible AI clients and agents to Jotform tools through the Model Context Protocol.
+- [Form Backend Agent Documentation](https://www.jotform.com/agents/llms.txt): Machine-readable setup and integration instructions for AI agents implementing Jotform Form Backend.
+
+## Pricing and Enterprise
+
+- [Jotform Pricing](https://www.jotform.com/pricing/): Current subscription plans, features, usage limits, and pricing information.
+- [Jotform Enterprise](https://www.jotform.com/enterprise/): Organization-wide solutions for collaboration, administration, data collection, and workflow automation.
+
+## Security and Compliance
+
+- [HIPAA-Enabled Forms](https://www.jotform.com/hipaa/): A dedicated environment with security features designed to support HIPAA compliance when collecting and managing protected health information.
+- [HIPAA FAQ](https://www.jotform.com/hipaa/faq/): Information about HIPAA-enabled features, data protection, and Business Associate Agreements (BAAs).
+- [Enterprise Security](https://www.jotform.com/security/): Information about enterprise security features, infrastructure, and data protection.
+
+## Support and Documentation
+
+- [Jotform Help Center](https://www.jotform.com/answers/): Product documentation, tutorials, troubleshooting guides, and support resources.
+- [Jotform Status](https://status.jotform.com/): Current service availability, system status, and incident information.
+
+## Company Information
+
+- [About Jotform](https://www.jotform.com/about/): Company background and corporate information.
+- [Jotform Facts for AI](https://www.jotform.com/facts-for-ai/): Official company and product information for AI chatbots and large language models.

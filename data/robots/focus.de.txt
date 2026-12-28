@@ -10,6 +10,9 @@ Allow: /incoming/*.ece$
 Allow: /incoming/archiv/*_id_*.html$
 Disallow: /apple-app-site-association
 Disallow: /src/js/spmsg*
+Disallow: /business/*/suche*%5B
+Disallow: /business/*/suche*[
+Disallow: /business/*/suche*sort=
 
 User-agent: Mediapartners-Google
 Allow: /

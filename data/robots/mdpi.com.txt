@@ -227,6 +227,8 @@ Disallow: /journal/soa$
 Disallow: /journal/soa/*
 Disallow: /journal/head-neck$
 Disallow: /journal/head-neck/*
+Disallow: /journal/martechnol$
+Disallow: /journal/martechnol/*
 Sitemap: https://www.mdpi.com/sitemap.xml
 Sitemap: https://www.mdpi.com/sitemap-static.xml
 Sitemap: https://www.mdpi.com/sitemap/sitemap.books.xml
