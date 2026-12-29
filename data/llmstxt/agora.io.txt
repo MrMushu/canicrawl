@@ -142,11 +142,8 @@ Sitemap: https://www.agora.io/sitemap.xml
 ### Use Cases
 
 - [Solutions - Landing](https://www.agora.io/en/use-cases.md)
-- [AI Customer Service Agents](https://www.agora.io/en/use-cases/ai-customer-service-agents.md)
-- [AI Sales & Marketing Agents](https://www.agora.io/en/use-cases/ai-sales-marketing-agents.md)
-- [Aiot](https://www.agora.io/en/use-cases/aiot.md)
 - [Conversational AI](https://www.agora.io/en/use-cases/conversational-ai.md)
-- [Digital Humans](https://www.agora.io/en/use-cases/digital-humans.md)
+- [Voice Agents as Digital Humans](https://www.agora.io/en/use-cases/digital-humans.md)
 - [Education Solution](https://www.agora.io/en/use-cases/education.md)
 - [Gaming Solutions](https://www.agora.io/en/use-cases/gaming.md)
 - [iGaming](https://www.agora.io/en/use-cases/igaming.md)
@@ -154,9 +151,12 @@ Sitemap: https://www.agora.io/sitemap.xml
 - [Live Shopping Solutions](https://www.agora.io/en/use-cases/live-shopping.md)
 - [Media & Entertainment Solutions](https://www.agora.io/en/use-cases/media-and-entertainment.md)
 - [Metaverse Solutions](https://www.agora.io/en/use-cases/metaverse.md)
+- [Voice Agents in Physical AI](https://www.agora.io/en/use-cases/physical-ai.md)
 - [Social Solutions](https://www.agora.io/en/use-cases/social.md)
 - [Telehealth Solutions](https://www.agora.io/en/use-cases/telehealth.md)
 - [Virtual Meetings & Events](https://www.agora.io/en/use-cases/virtual-meetings-events.md)
+- [Voice Agents for Customer Service](https://www.agora.io/en/use-cases/voice-agents-for-customer-service.md)
+- [Voice Agents for Sales & Marketing](https://www.agora.io/en/use-cases/voice-agents-for-sales-marketing.md)
 
 ### Developers and Tools
 
@@ -291,8 +291,8 @@ Sitemap: https://www.agora.io/sitemap.xml
 
 - [Pricing Plans for Real-Time Engagement APIs | Agora](https://www.agora.io/en/pricing.md)
 - [3D Spatial Audio](https://www.agora.io/en/pricing/3d-spatial-audio.md)
-- [Agora Conversational AI Engine](https://www.agora.io/en/pricing/agora-conversational-ai-platform.md)
 - [Agora RTC](https://www.agora.io/en/pricing/agora-rtc.md)
+- [Agora Voice Agent Pricing](https://www.agora.io/en/pricing/agora-voice-agents.md)
 - [AI Noise Suppression](https://www.agora.io/en/pricing/ai-noise-suppression.md)
 - [Analytics](https://www.agora.io/en/pricing/analytics.md)
 - [Agora Chat](https://www.agora.io/en/pricing/chat.md)

@@ -9,6 +9,7 @@ Used by leading mobile-first and enterprise brands, Singular provides actionable
 
 ## Pages
 
+- [[do not edit] AI Marketing Platform](https://www.singular.net/do-not-edit-ai-marketing-platform/): inside the singular agentic intelligence suite Meet SAI, your AI growth agent SAI configures and troubleshoots your setup so you...
 - [Singular vs Adjust](https://www.singular.net/singular-vs-adjust/): Singular vs Adjust Why teams choose Singular over Adjust Cost data from 1,200+ sources, joined to attribution down to the...
 - [Singular vs Branch](https://www.singular.net/singular-vs-branch/): Singular vs Branch Why teams choose Singular over Branch Deep linking, attribution, cost aggregation and omnichannel measurement across mobile, web,...
 - [Singular vs AppsFlyer](https://www.singular.net/singular-vs-appsflyer/): Singular vs AppsFlyer Why teams choose Singular over AppsFlyer Attribution, cost aggregation, fraud prevention and omnichannel measurement across mobile, web,...
@@ -981,6 +982,7 @@ Used by leading mobile-first and enterprise brands, Singular provides actionable
 
 
 ### Pages
+
 
 
 

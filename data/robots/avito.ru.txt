@@ -289,6 +289,8 @@ Disallow: /*?iid=
 Disallow: /*&iid=
 Disallow: /*?profileSession=
 Disallow: /*&profileSession=
+Disallow: /*?ysclid=
+Disallow: /*&ysclid=
 Disallow: */category*/otzyvy*
 Sitemap: https://www.avito.ru/sitemap/index.xml
 Sitemap: https://www.avito.ru/sitemap/site/canonical_serp_detskaya_odezhda_i_obuv_29_8_0.xml.gz
