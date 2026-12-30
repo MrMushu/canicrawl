@@ -117,6 +117,7 @@ Used by leading mobile-first and enterprise brands, Singular provides actionable
 
 ## Posts
 
+- [How top gaming studios find and keep the players who pay](https://www.singular.net/blog/players-who-pay-mobile-game-ua/): Google, Snapchat, Gameloft, Turborilla, and FastSight. ai share how top gaming studios find, onboard, and keep the players who pay...
 - [Mobile ad fraud in the AI era: what to watch for and how to stop it](https://www.singular.net/blog/mobile-ad-fraud-in-ai-era/): AI is making mobile ad fraud harder to spot. Learn what to watch for next, how to detect ad fraud...
 - [Siri AI can now run your app, and Singular can measure it for you](https://www.singular.net/blog/measure-siri-ai-app-intents/): Siri AI can now act inside your app through App Intents. Learn why those sessions look organic and how to...
 - [Festive season app benchmarks 2026: 7 myths about where app spend goes](https://www.singular.net/blog/festive-season-app-benchmarks-2026/): See when app ad spend peaks, installs get cheaper, and new creative lands, from Diwali to Christmas, plus the KPIs...
@@ -617,7 +618,6 @@ Used by leading mobile-first and enterprise brands, Singular provides actionable
 - [Unify: Bringing the Marketing World Together](https://www.singular.net/blog/unify-bringing-marketing-world-together/): A little over a month ago we held our inaugural UNIFY conference. The dream for this conference started years ago....
 - [MAU Game Plan: How marketers can make the most of Grow.co Mobile Apps Unlocked 2018](https://www.singular.net/blog/mau-game-plan-2018/): Grow.co Mobile Apps Unlocked (MAU) is stacked up to be massive, complete with multiple content tracks, a huge expo floor, crazy parties & the top marketers
 - [Singular’s ROI Index Ranks the Top Mobile Media Sources](https://www.singular.net/blog/singular-roi-index-top-ad-channels/): We’re excited to announce the second edition of the The Singular ROI Index, ranking the top-performing ad channels driving the...
-- [Top Takeaways From Singular’s ‘Spot the Fraud’ Event](https://www.singular.net/blog/takeaways-singulars-spot-ad-fraud-event/): At Singular's “Spot the Fraud” event marketing leaders from Airbnb, Instacart, Postmates & N3TWORK discussed the future of mobile ad fraud prevention.
 
 
 ## Case Study
@@ -1069,6 +1069,9 @@ Used by leading mobile-first and enterprise brands, Singular provides actionable
 
 ### Posts
 
+Google, Snapchat, Gameloft, Turborilla, and FastSight.ai share how top gaming studios find, onboard, and keep the players who pay as install costs rise.
+
+
 AI is making mobile ad fraud harder to spot. Learn what to watch for next, how to detect ad fraud and click fraud, and how to keep it out of your attribution data.
 
 
@@ -1173,7 +1176,6 @@ Meet Singular AI, the next generation of AI marketing intelligence. Turn your da
 
 
 You can't win in the hyper-competitive mobile market without good mobile app retargeting. Get this guide now to up your game ...
-
 
 
 
