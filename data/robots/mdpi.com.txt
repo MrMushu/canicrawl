@@ -71,8 +71,6 @@ Disallow: /journal/drugreact$
 Disallow: /journal/drugreact/*
 Disallow: /journal/embodiedai$
 Disallow: /journal/embodiedai/*
-Disallow: /journal/etm$
-Disallow: /journal/etm/*
 Disallow: /journal/geochem$
 Disallow: /journal/geochem/*
 Disallow: /journal/pc$
@@ -229,6 +227,8 @@ Disallow: /journal/head-neck$
 Disallow: /journal/head-neck/*
 Disallow: /journal/martechnol$
 Disallow: /journal/martechnol/*
+Disallow: /journal/mpe$
+Disallow: /journal/mpe/*
 Sitemap: https://www.mdpi.com/sitemap.xml
 Sitemap: https://www.mdpi.com/sitemap-static.xml
 Sitemap: https://www.mdpi.com/sitemap/sitemap.books.xml

@@ -42,9 +42,9 @@ DigitalOcean is a cloud platform for building, deploying and scaling application
 - [Ubuntu](https://www.digitalocean.com/products/linux-distribution/ubuntu): Blazing fast and incredibly simple - Spin up Ubuntu hosting using our easy 1-click installer. Up and running in seconds.
 - [Load Balancers](https://www.digitalocean.com/products/load-balancers): Load balancing, simplified. Scale your apps and improve availability, security and performance across your infrastructure.
 - [Managed Agents](https://www.digitalocean.com/products/managed-agents)
-- [Managed Databases](https://www.digitalocean.com/products/managed-databases)
+- [Worry-Free Managed Database Hosting](https://www.digitalocean.com/products/managed-databases): Leave the complexity of database administration to us. We'll handle setting up, backing up, and updating — so you can focus on building great apps.
 - [Managed Apache Kafka as a Service](https://www.digitalocean.com/products/managed-databases-kafka): Build high-throughput, low-latency data streams with DigitalOcean Managed Kafka. Get started in minutes with automatic topic creation, scaling, and monitoring.
-- [Managed Databases MongoDB](https://www.digitalocean.com/products/managed-databases-mongodb): Managed MongoDB, a source-available, cross-platform document-oriented database for high-volume storage.
+- [Managed MongoDB Hosting](https://www.digitalocean.com/products/managed-databases-mongodb): Build scalable high performance apps using our MongoDB cloud service. We'll handle the heavy lifting, so you can focus on your apps.
 - [Worry-Free Managed MySQL Hosting](https://www.digitalocean.com/products/managed-databases-mysql): Leave the complexity of MySQL administration to us. Our managed MySQL hosting solution offers automatic updates, daily backups, and monitoring.
 - [Managed Databases OpenSearch](https://www.digitalocean.com/products/managed-databases-opensearch): Managed OpenSearch, an open-source search and analytics suite.
 - [Managed Databases PostgreSQL](https://www.digitalocean.com/products/managed-databases-postgresql): Managed PostgreSQL, an open source, object-relational database built with extensibility, data integrity and speed in mind.

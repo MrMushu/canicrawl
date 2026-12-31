@@ -53,7 +53,7 @@ Included volumes and pay-as-you-go rates are on the [pricing page](https://sentr
 - [Session Replay](https://sentry.io/product/session-replay.md): Replays of real user sessions on web and mobile, linked to errors, network requests, and traces.
 - [Profiling](https://sentry.io/product/profiling.md): Continuous and UI profiling that shows which functions are slow in backend, browser, and mobile code.
 - [Metrics](https://sentry.io/product/metrics.md): Trace-connected, high-cardinality counters, gauges, and distributions that drill into the traces behind a spike.
-- [Seer](https://sentry.io/product/seer.md): Sentry's AI debugging agent: root cause analysis, fixes as pull requests, code review, and plain-language questions about production.
+- [Seer](https://sentry.io/product/seer.md): Sentry's AI debugging agent: root cause analysis, fixes as pull requests, and plain-language questions about production.
 - [Uptime Monitoring](https://sentry.io/product/uptime-monitoring.md): Checks your URLs every minute and links downtime to the traces and errors behind it.
 - [Cron Monitoring](https://sentry.io/product/cron-monitoring.md): Alerts when a cron job or scheduled task fails, runs late, or never starts, and links to its errors.
 - [Size Analysis](https://sentry.io/product/size-analysis.md): Tracks mobile build size from CI, shows what's inside each build, and flags size regressions.
