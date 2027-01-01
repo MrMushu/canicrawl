@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "filesScanned": 625,
  "distinctTokens": 2805,
  "aiCandidates": [
@@ -457,7 +457,7 @@
   },
   {
    "token": "ShapBot",
-   "sites": 44,
+   "sites": 43,
    "sample": [
     "allrecipes.com",
     "amazon.ca",

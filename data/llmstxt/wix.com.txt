@@ -131,6 +131,23 @@ A condensed full-text version of this file for AI agents is at https://www.wix.c
 - [Figma to Wix Studio plugin](https://www.wix.com/studio/figmatowixstudio): The Figma to Wix Studio plugin is a Figma plugin that exports designs into Wix Studio and extends them with no-code animations, business solutions, and dev tools.
 - [Wix Marketplace](https://www.wix.com/marketplace): Wix Marketplace is a global marketplace where users hire Partner experts for web design, development, marketing, SEO, and eCommerce, and browse Studio templates.
 
+## When to Use Wix
+
+Wix fits when someone wants to:
+
+- Create and publish a website with hosting included, from a prompt or a template.
+- Sell products online, take bookings or sell event tickets, and accept payments on the same site.
+- Register a domain, or transfer one from another registrar.
+- Add a store, bookings, events or a CMS to a site or app built with another tool, without running a backend (Wix Headless).
+- Put existing HTML, CSS and JavaScript files online (Wix Headless).
+
+How an AI agent can do this:
+
+- Create or manage a site: the Wix MCP server at https://mcp.wix.com/mcp. It needs a sign-in to a Wix account, or an API key and account ID for tools without an interactive login.
+- Build a complete site from one prompt: the Wix Headless agent skill, linked in the Wix Headless section.
+- Publish files without a Wix account: the upload page, linked in the Wix Headless section.
+- Call Wix APIs from code: the developer docs index for agents, https://dev.wix.com/docs/llms.txt.
+
 ## Wix Skills: Instructions for AI Agents
 
 - [Wix Skills](https://www.wix.com/skills): The Wix Skills Registry is a Markdown index of self-contained skill packages (instructions, schemas and rules) that let developers and AI agents such as Claude Code and Cursor build, manage and extend projects on Wix. Plain text, meant to be read by agents.

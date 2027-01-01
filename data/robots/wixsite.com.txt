@@ -12,11 +12,6 @@ Disallow: /pro-gallery-webapp/v1/galleries/*
 User-agent: PetalBot
 Disallow: /
 
-# Crawl delay for ShapBot. It follows only this section, so repeat here any rule you add for all crawlers
-User-agent: ShapBot
-Crawl-delay: 1
-Disallow: *?lightbox=
-
 # Crawl delay for overly enthusiastic bots
 User-agent: dotbot
 Crawl-delay: 10
